@@ -1,0 +1,217 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-19T13:40:00Z",
+    "mode": "prep (bounded --pages)",
+    "sources": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/index.json#customProps",
+      "stardust/current/assets/css/*.css"
+    ]
+  },
+  "name": "Mia's Dino-Fakten (current state)",
+  "colors": {
+    "primary": "oklch(.57 .14 75)",
+    "page-bg": "oklch(.95 .01 75)",
+    "card-bg": "#ffffff",
+    "btn-content": "oklch(.55 .12 75)",
+    "btn-regular-bg": "oklch(.97 .025 75)",
+    "btn-plain-bg-hover": "oklch(.95 .025 75)",
+    "deep-text": "oklch(.25 .02 75)",
+    "title-active": "oklch(.6 .1 75)",
+    "text-90": "rgba(0,0,0,.9)",
+    "text-75": "rgba(0,0,0,.75)",
+    "text-50": "rgba(0,0,0,.5)",
+    "line-divider": "rgba(0,0,0,.08)",
+    "line-color": "rgba(0,0,0,.1)",
+    "meta-divider": "rgba(0,0,0,.2)"
+  },
+  "typography": {
+    "family": "Roboto, sans-serif",
+    "weights": [
+      400,
+      500,
+      700
+    ],
+    "h1": {
+      "fontSize": "40px",
+      "fontWeight": 700
+    },
+    "h2": {
+      "fontSize": "24px",
+      "fontWeight": 700
+    },
+    "h3": {
+      "fontSize": "18px",
+      "fontWeight": 700
+    },
+    "body": {
+      "fontSize": "16px",
+      "fontWeight": 400
+    },
+    "small": {
+      "fontSize": "14px"
+    },
+    "rootFontSize": "16px (html font-size scaled to 14px below lg in Fuwari — verified in Phase 3 lift)"
+  },
+  "rounded": {
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px (--radius-large 1rem)",
+    "pill": "9999px"
+  },
+  "spacing": {
+    "pageWidth": "75rem (--page-width)",
+    "bannerHeightHome": "65vh",
+    "navbarHeight": "4.5rem"
+  },
+  "components": {
+    "card-base": {
+      "background": "var(--card-bg)",
+      "radius": "var(--radius-large)"
+    },
+    "btn-plain": {
+      "radius": "8px",
+      "hoverBg": "var(--btn-plain-bg-hover)",
+      "color": "var(--btn-content)"
+    },
+    "btn-regular": {
+      "bg": "var(--btn-regular-bg)",
+      "color": "var(--btn-content)"
+    }
+  },
+  "extensions": {
+    "theme": "Astro + Fuwari blog theme, hue 75 (amber); light scheme default, dark scheme toggle",
+    "motifs": {
+      "radiusMode": "8px",
+      "areaRadiusMode": "16px",
+      "shadows": "none on cards; float-panel only",
+      "gradients": []
+    },
+    "voice": {
+      "language": "de",
+      "heroHeadline": "Mia's Dino-Fakten",
+      "heroLede": "Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+      "heroImage": "stardust/current/assets/media/hero-banner.Br4D7qVQ_1Ub9EV.webp"
+    },
+    "componentStyle": [
+      "sticky card navbar over a full-bleed banner image",
+      "left sidebar of profile/category/tag cards",
+      "post cards with title, tag meta, excerpt and right thumbnail"
+    ],
+    "modules": [
+      {
+        "name": "post-card",
+        "status": "candidate",
+        "instances": 8,
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "name": "sidebar-widget",
+        "status": "candidate",
+        "instances": 3,
+        "pages": [
+          "index"
+        ]
+      }
+    ],
+    "breakpoints": {
+      "containerMaxWidth": "872px",
+      "probeWidth": 2560,
+      "shellMaxWidth": "1200px",
+      "caps": [
+        {
+          "kind": "shell",
+          "px": 1200,
+          "via": "max-width",
+          "selector": "body.transition.enable-banner > div > div.w-full.absolute > div.relative.mx-auto",
+          "pages": [
+            "https://dino-fakten.de/"
+          ]
+        },
+        {
+          "kind": "content",
+          "px": 872,
+          "via": "fixed",
+          "selector": "#main-grid > main.col-span-2.overflow-hidden",
+          "pages": [
+            "https://dino-fakten.de/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 808,
+          "via": "fixed",
+          "selector": "#content-wrapper > div.col-span-2.footer > div.flex.items-center",
+          "pages": [
+            "https://dino-fakten.de/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 511,
+          "via": "fixed",
+          "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative",
+          "pages": [
+            "https://dino-fakten.de/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 349,
+          "via": "fixed",
+          "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > a.relative.overflow-hidden",
+          "pages": [
+            "https://dino-fakten.de/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 256,
+          "via": "fixed",
+          "selector": "div.w-full.relative > div.w-full.relative > div.flex.items-center > div.flex.items-center",
+          "pages": [
+            "https://dino-fakten.de/"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://dino-fakten.de/",
+          "section": 0,
+          "selector": "#content-wrapper > div.p-3.card-base",
+          "px": null
+        },
+        {
+          "url": "https://dino-fakten.de/",
+          "section": 1,
+          "selector": "#content-wrapper > div.p-3.card-base",
+          "px": null
+        },
+        {
+          "url": "https://dino-fakten.de/",
+          "section": 2,
+          "selector": "#content-wrapper > div.transition.flex",
+          "px": 511
+        },
+        {
+          "url": "https://dino-fakten.de/",
+          "section": 3,
+          "selector": "#content-wrapper > div.col-span-2.footer",
+          "px": 808
+        }
+      ],
+      "capRegister": [],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-11-19T13:35:46.720Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://dino-fakten.de/"
+        ]
+      }
+    }
+  }
+}

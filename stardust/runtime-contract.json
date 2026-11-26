@@ -1,0 +1,17 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "probedAt": "2026-11-19",
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "chrome": "header/footer blocks load /nav and /footer via loadFragment (metadata nav/footer override)",
+  "fontsLoader": "loadFonts() -> styles/fonts.css (eager at >=900px or fonts-loaded session flag, always in loadLazy)",
+  "autoBlocks": "buildAutoBlocks: fragment links + buildWidgetAutoBlocks (stock)",
+  "martech": "scripts/martech.js loadConsent() in loadEager; consent-check.js in loadDelayed (scaffold, routes disabled)",
+  "colorScheme": "scripts/scheme.js applyScheme() in loadEager before the body gate opens (html.dark)",
+  "documentLang": "de"
+}

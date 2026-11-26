@@ -1,0 +1,78 @@
+{
+  "types": {
+    "landing": {
+      "archetype": "index",
+      "url": "https://dino-fakten.de/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/index.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/chrome.js"
+      ],
+      "iterations": {
+        "360": 4,
+        "1440": 4
+      },
+      "gates": {
+        "360": {
+          "pixel": "0.00%",
+          "heightDelta": 0,
+          "contentDiff": "0 red / 0 nothing-lost",
+          "visualDiff": "2 advisory (lazy images below probe scroll, identical on source)",
+          "clip": 0,
+          "overflow": "ok",
+          "chromeParity": "regions header=#top-row + footer: exit 0 (default auto-detect residual accepted)",
+          "verdict": "PASS"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "heightDelta": 0,
+          "contentDiff": "0 red / 0 nothing-lost",
+          "visualDiff": "1 advisory (lazy image below probe scroll, identical on source)",
+          "clip": 0,
+          "overflow": "ok",
+          "chromeParity": "regions header=#top-row + footer: exit 0 (default auto-detect residual accepted)",
+          "verdict": "PASS"
+        },
+        "cap": {
+          "probeWidth": 2560,
+          "verdict": "PASS",
+          "rows": "0 of 6 failed"
+        }
+      },
+      "residuals": [
+        {
+          "id": "chrome-parity-default-region",
+          "detail": "gate.sh default chrome-parity auto-detects the live header as the page wrapper div (no <header> on live); region-scoped parity exits 0",
+          "decision": "accept-residual"
+        }
+      ],
+      "portations": [
+        {
+          "what": "chrome.js",
+          "why": "panel toggles, scheme switch, back-to-top >600px, banner fade-in — lifted from source Layout/LightDarkSwitch scripts"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "hover color/background on nav, tags, title links, banner credit",
+          "scheme switch click cycles light/dark/auto",
+          "scheme panel on hover (>=1024)",
+          "nav menu + search panels (float-panel-closed)",
+          "back-to-top shows past 600px",
+          "banner fade-in on load"
+        ],
+        "implemented": [
+          "all observed"
+        ],
+        "dead": [
+          "header scroll-morph (none on live)",
+          "categories hover diff not sampled (CSS hover kept from source classes)"
+        ]
+      },
+      "approvedBy": "hands-off"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-11-19T14:00:27.680Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-19T14:00:27.680Z",
+  "blocks": [
+    {
+      "id": "banner",
+      "label": "banner",
+      "kind": "module",
+      "signature": "module:banner",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "banner",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "categories",
+      "label": "categories",
+      "kind": "module",
+      "signature": "module:categories",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "categories",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "dino-of-month",
+      "label": "dino-of-month",
+      "kind": "module",
+      "signature": "module:dino-of-month",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "dino-of-month",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "intro",
+      "label": "intro",
+      "kind": "module",
+      "signature": "module:intro",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "intro",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "post-list",
+      "label": "post-list",
+      "kind": "module",
+      "signature": "module:post-list",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "post-list",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "tag-list",
+      "label": "tag-list",
+      "kind": "module",
+      "signature": "module:tag-list",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "tag-list",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

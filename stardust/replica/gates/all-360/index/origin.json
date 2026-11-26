@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://dino-fakten.de/",
+  "reference": {
+    "dir": "stardust/replica/gates/index-360",
+    "capturedAt": "2026-11-19T13:45:22.639Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/index-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-11-19T14:55:24.002Z"
+}

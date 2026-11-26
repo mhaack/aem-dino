@@ -1,0 +1,64 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-11-19T13:37:44.064Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "dino-fakten.de"
+ ],
+ "consent": {
+  "cmp": null,
+  "model": "none-on-source",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": null
+ },
+ "routes": [
+  {
+   "id": "pirsch-analytics",
+   "vendor": "Pirsch Analytics (first-party proxy p.dino-fakten.de)",
+   "src": "https://p.dino-fakten.de/static/files/pa.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false,
+   "sourceAttrs": {
+    "id": "pianjs",
+    "data-hit-endpoint": "https://p.dino-fakten.de/p/pv",
+    "data-event-endpoint": "https://p.dino-fakten.de/p/e",
+    "data-session-endpoint": "https://p.dino-fakten.de/p/s",
+    "defer": "defer"
+   }
+  },
+  {
+   "id": "cloudflare-web-analytics",
+   "vendor": "Cloudflare Web Analytics",
+   "src": "https://static.cloudflareinsights.com/beacon.min.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false,
+   "sourceAttrs": {
+    "data-cf-beacon": "{\"version\":\"2024.11.0\",\"token\":\"c445800e0f9f440f9ce9da476be179c0\",\"r\":1,\"spa\":2}",
+    "note": "injected by the Cloudflare edge on the source (not in the server HTML)"
+   }
+  }
+ ],
+ "otherTags": [],
+ "tagManagers": [],
+ "dataLayers": [],
+ "tagNotes": {
+  "source-consent": "The source runs no consent manager (no CMP, no banner); both tags load unconditionally there."
+ },
+ "rewrite": {
+  "library": null,
+  "rules": [],
+  "dataElements": [],
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": null
+}

@@ -1,20 +1,46 @@
 import { getMetadata } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
 
+/** EW4: presentational clones must not carry the workspace's instrumentation. */
+function stripInstrumentation(el) {
+  [el, ...el.querySelectorAll('*')].forEach((n) => {
+    [...n.attributes].forEach(({ name }) => {
+      if (name.startsWith('data-')) n.removeAttribute(name);
+    });
+  });
+  return el;
+}
+
 /**
- * loads and decorates the footer
+ * Loads and decorates the footer — template-slotted from the prototype's `.site-footer`:
+ * every authored paragraph of `/footer` moves, in order, into `.footer-inner`.
+ * Layout hook: when the page renders `main [data-footer-slot]` hosts (the source shows the
+ * footer inside its content grid), the footer moves into the first host and the others get
+ * presentational clones; otherwise it stays in `body > footer`.
  * @param {Element} block The footer block element
  */
 export default async function decorate(block) {
-  // load footer as fragment
   const footerMeta = getMetadata('footer');
   const footerPath = footerMeta ? new URL(footerMeta, window.location).pathname : '/footer';
   const fragment = await loadFragment(footerPath);
 
-  // decorate footer DOM
-  block.textContent = '';
-  const footer = document.createElement('div');
-  while (fragment.firstElementChild) footer.append(fragment.firstElementChild);
+  const root = document.createElement('div');
+  root.className = 'site-footer';
+  const inner = document.createElement('div');
+  inner.className = 'footer-inner';
+  root.append(inner);
+  if (fragment) {
+    fragment.querySelectorAll('.default-content-wrapper').forEach((wrapper) => {
+      inner.append(...wrapper.children);
+    });
+  }
 
-  block.append(footer);
+  block.textContent = '';
+  const slots = [...document.querySelectorAll('main [data-footer-slot]')];
+  if (slots.length) {
+    slots.slice(1).forEach((slot) => slot.append(stripInstrumentation(root.cloneNode(true))));
+    slots[0].append(root);
+  } else {
+    block.append(root);
+  }
 }

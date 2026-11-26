@@ -1,0 +1,460 @@
+{
+  "url": "https://dino-fakten.de/",
+  "width": 1440,
+  "headerTimeline": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "widgetSamples": [
+    {
+      "sel": "#scheme-switch",
+      "frames": [
+        {
+          "t": 15738.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 15943.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 16147.90000000014,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 16351.800000000047,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": "#navbar-wrapper a",
+      "changed": [
+        "self.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgba(0, 0, 0, 0.75)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": [
+          {
+            "el": "img.w-full.h-full",
+            "transform": "none",
+            "color": "oklch(0.57 0.14 75)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.57 0.14 75)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": [
+          {
+            "el": "img.w-full.h-full",
+            "transform": "none",
+            "color": "oklch(0.57 0.14 75)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": "#tags a",
+      "changed": [
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.55 0.12 75)",
+          "background": "oklch(0.97 0.025 75)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.55 0.12 75)",
+          "background": "oklch(0.9 0.05 75)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "#categories a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "#content-wrapper h3 a",
+      "changed": [
+        "self.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.57 0.14 75)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "#banner-credit",
+      "changed": [
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0.6)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0.7)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "background-color",
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "transform",
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "background-color",
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "transform",
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > a.btn-plain.rounded-lg.scale-animation",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > a.btn-plain.rounded-lg.scale-animation",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > a.btn-plain.rounded-lg.scale-animation",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > a.btn-plain.rounded-lg.scale-animation",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > a.btn-plain.rounded-lg.scale-animation",
+        "y": 728,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > a.btn-plain.rounded-lg.scale-animation",
+        "y": 728,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > a.btn-plain.rounded-lg.scale-animation",
+        "y": 728,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > a.btn-plain.rounded-lg.scale-animation",
+        "y": 728,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.w-full.flex.flex-col > widget-layout.pb-4.card-base.undefined > div.px-4.collapse-wrapper.overflow-hidden > div.flex.gap-2.flex-wrap > a.text-sm.rounded-lg.btn-regular",
+        "y": 728,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.w-full.flex.flex-col > widget-layout.pb-4.card-base.undefined > div.px-4.collapse-wrapper.overflow-hidden > div.flex.gap-2.flex-wrap > a.text-sm.rounded-lg.btn-regular",
+        "y": 528,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "padding-left",
+        "el": "div.w-full.flex.flex-col > widget-layout.pb-4.card-base.undefined > div.px-4.collapse-wrapper.overflow-hidden > a > button.w-full.dark:hover:text-[var(--primary)].hover:text-[var(--primary)]",
+        "y": 528,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.w-full.flex.flex-col > widget-layout.pb-4.card-base.undefined > div.px-4.collapse-wrapper.overflow-hidden > a > button.w-full.dark:hover:text-[var(--primary)].hover:text-[var(--primary)]",
+        "y": 528,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "div.w-full.flex.flex-col > widget-layout.pb-4.card-base.undefined > div.px-4.collapse-wrapper.overflow-hidden > a > button.w-full.dark:hover:text-[var(--primary)].hover:text-[var(--primary)]",
+        "y": 528,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "padding-left",
+        "el": "div.w-full.flex.flex-col > widget-layout.pb-4.card-base.undefined > div.px-4.collapse-wrapper.overflow-hidden > a > button.w-full.dark:hover:text-[var(--primary)].hover:text-[var(--primary)]",
+        "y": 430,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.w-full.flex.flex-col > widget-layout.pb-4.card-base.undefined > div.px-4.collapse-wrapper.overflow-hidden > a > button.w-full.dark:hover:text-[var(--primary)].hover:text-[var(--primary)]",
+        "y": 430,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "div.w-full.flex.flex-col > widget-layout.pb-4.card-base.undefined > div.px-4.collapse-wrapper.overflow-hidden > a > button.w-full.dark:hover:text-[var(--primary)].hover:text-[var(--primary)]",
+        "y": 430,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.w-full.relative.overflow-hidden > div.w-full.relative.md:pl-9 > h3 > a.transition.hover:text-[var(--primary)].dark:hover:text-[var(--primary)] > svg.transition.absolute.group-hover:opacity-100",
+        "y": 430,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.w-full.relative.overflow-hidden > div.w-full.relative.md:pl-9 > h3 > a.transition.hover:text-[var(--primary)].dark:hover:text-[var(--primary)] > svg.transition.absolute.group-hover:opacity-100",
+        "y": 430,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "div.transition.flex.bg-[var(--card-bg)] > div.w-full.relative.overflow-hidden > div.w-full.relative.md:pl-9 > h3 > a.transition.hover:text-[var(--primary)].dark:hover:text-[var(--primary)]",
+        "y": 430,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.w-full.relative.overflow-hidden > div.w-full.relative.md:pl-9 > h3 > a.transition.hover:text-[var(--primary)].dark:hover:text-[var(--primary)] > svg.transition.absolute.group-hover:opacity-100",
+        "y": 146,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.w-full.relative.overflow-hidden > div.w-full.relative.md:pl-9 > h3 > a.transition.hover:text-[var(--primary)].dark:hover:text-[var(--primary)] > svg.transition.absolute.group-hover:opacity-100",
+        "y": 146,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "div.transition.flex.bg-[var(--card-bg)] > div.w-full.relative.overflow-hidden > div.w-full.relative.md:pl-9 > h3 > a.transition.hover:text-[var(--primary)].dark:hover:text-[var(--primary)]",
+        "y": 146,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div.w-full.top-[30vh].absolute > div.relative.max-w-[var(--page-width)].mx-auto > div.transition.w-full.duration-700 > a.flex.items-center.justify-center",
+        "y": 146,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "padding-right",
+        "el": "div > div.w-full.top-[30vh].absolute > div.relative.max-w-[var(--page-width)].mx-auto > div.transition.w-full.duration-700 > a.flex.items-center.justify-center",
+        "y": 146,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.w-full.top-[30vh].absolute > div.relative.max-w-[var(--page-width)].mx-auto > div.transition.w-full.duration-700 > a.flex.items-center.justify-center > svg.transition.absolute.group-hover:opacity-100",
+        "y": 146,
+        "dur": "0.15s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "hidden"
+        ],
+        "el": "div > div.w-full.top-[30vh].absolute > div.relative.max-w-[var(--page-width)].mx-auto > div.lg:block.back-to-top-wrapper > div.transition.flex.items-center",
+        "y": 500
+      },
+      {
+        "added": [
+          "opacity-0"
+        ],
+        "el": "div.flex > astro-island > div.relative.z-50 > button.relative.btn-plain.scale-animation > div.absolute.opacity-0",
+        "y": 0
+      },
+      {
+        "added": [
+          "current-theme-btn"
+        ],
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0
+      },
+      {
+        "added": [
+          "hidden"
+        ],
+        "el": "div > div.w-full.top-[30vh].absolute > div.relative.max-w-[var(--page-width)].mx-auto > div.lg:block.back-to-top-wrapper > div.transition.flex.items-center",
+        "y": 528
+      }
+    ]
+  }
+}

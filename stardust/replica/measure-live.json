@@ -1,0 +1,3212 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/measure.mjs",
+    "writtenAt": "2026-11-19T13:40:15.067Z",
+    "urls": [
+      "https://dino-fakten.de/"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "selectors": [
+      "#banner-wrapper",
+      "#banner img",
+      "#top-row",
+      "#navbar-wrapper",
+      "#navbar > div",
+      "#navbar a[href='/']",
+      "#logo",
+      "#navbar .md\\:flex",
+      "#search-bar",
+      "#scheme-switch",
+      "#nav-menu-switch",
+      "#main-grid",
+      "#banner-credit",
+      "#sidebar",
+      "#sidebar widget-layout",
+      "#sidebar h3",
+      "#dotm img",
+      "#dotm p",
+      "#dotm span",
+      "#categories button",
+      "#categories button div div:last-child",
+      "#tags a",
+      "main",
+      "#content-wrapper > div:nth-child(1)",
+      "main h1",
+      "main h1 + div",
+      "main h1 + div + div",
+      "main h2",
+      "#content-wrapper > div:nth-child(3)",
+      "#content-wrapper > div:nth-child(3) > div",
+      "#content-wrapper h3 a",
+      ".meta-icon",
+      "#content-wrapper .line-clamp-3",
+      "#content-wrapper > div:nth-child(3) > div > a",
+      ".footer",
+      ".footer > div",
+      ".footer a",
+      "#back-to-top-btn"
+    ],
+    "props": [
+      "display",
+      "position",
+      "boxSizing",
+      "width",
+      "height",
+      "maxWidth",
+      "margin",
+      "padding",
+      "gap",
+      "backgroundColor",
+      "backgroundImage",
+      "color",
+      "fontFamily",
+      "fontSize",
+      "fontWeight",
+      "lineHeight",
+      "letterSpacing",
+      "textTransform",
+      "textAlign",
+      "borderRadius",
+      "border",
+      "boxShadow",
+      "opacity",
+      "objectFit"
+    ],
+    "allMatches": false,
+    "failed": [],
+    "warnings": []
+  },
+  "widths": [
+    1440,
+    360
+  ],
+  "selectors": [
+    "#banner-wrapper",
+    "#banner img",
+    "#top-row",
+    "#navbar-wrapper",
+    "#navbar > div",
+    "#navbar a[href='/']",
+    "#logo",
+    "#navbar .md\\:flex",
+    "#search-bar",
+    "#scheme-switch",
+    "#nav-menu-switch",
+    "#main-grid",
+    "#banner-credit",
+    "#sidebar",
+    "#sidebar widget-layout",
+    "#sidebar h3",
+    "#dotm img",
+    "#dotm p",
+    "#dotm span",
+    "#categories button",
+    "#categories button div div:last-child",
+    "#tags a",
+    "main",
+    "#content-wrapper > div:nth-child(1)",
+    "main h1",
+    "main h1 + div",
+    "main h1 + div + div",
+    "main h2",
+    "#content-wrapper > div:nth-child(3)",
+    "#content-wrapper > div:nth-child(3) > div",
+    "#content-wrapper h3 a",
+    ".meta-icon",
+    "#content-wrapper .line-clamp-3",
+    "#content-wrapper > div:nth-child(3) > div > a",
+    ".footer",
+    ".footer > div",
+    ".footer a",
+    "#back-to-top-btn"
+  ],
+  "root": {
+    "https://dino-fakten.de/": {
+      "360": {
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "scrollHeight": 4765,
+        "overflowX": 0
+      },
+      "1440": {
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 3447,
+        "overflowX": 0
+      }
+    }
+  },
+  "pages": {
+    "https://dino-fakten.de/": {
+      "360": {
+        "#banner-wrapper": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 315
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "315px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#banner img": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 315
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "315px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 240,
+              "naturalHeight": 339,
+              "currentSrc": "https://dino-fakten.de/_astro/hero-banner.Br4D7qVQ_1Ub9EV.webp"
+            }
+          }
+        ],
+        "#top-row": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 63
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Home Alle Dinos Dino …",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "63px",
+              "maxWidth": "1050px",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#navbar-wrapper": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 63
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Home Alle Dinos Dino …",
+            "props": {
+              "display": "block",
+              "position": "sticky",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "63px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#navbar > div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 63
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Home Alle Dinos Dino …",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "63px",
+              "maxWidth": "1050px",
+              "margin": "0px",
+              "padding": "0px 14px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px 0px 14px 14px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#navbar a[href='/']": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 14,
+              "y": 9,
+              "w": 189,
+              "h": 46
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "189.203px",
+              "height": "45.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 17.5px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "7px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#logo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 32,
+              "y": 12,
+              "w": 35,
+              "h": 35
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "35px",
+              "height": "35px",
+              "maxWidth": "none",
+              "margin": "0px 7px 3.5px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "oklch(0.57 0.14 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "24.5px",
+              "fontWeight": "700",
+              "lineHeight": "36.75px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#navbar .md\\:flex": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "HomeAlle DinosDino des MonatsFundorteÜb…",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#search-bar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "38.5px",
+              "maxWidth": "none",
+              "margin": "0px 7px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0.04)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "7px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#scheme-switch": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 269,
+              "y": 12,
+              "w": 39,
+              "h": 39
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "38.5px",
+              "height": "38.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "7px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#nav-menu-switch": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 308,
+              "y": 12,
+              "w": 39,
+              "h": 39
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "38.5px",
+              "height": "38.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "7px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#main-grid": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 270,
+              "w": 360,
+              "h": 4495
+            },
+            "visible": true,
+            "text": "sebastien ecosse Dino des Monats Coelop…",
+            "props": {
+              "display": "grid",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "4494.75px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "14px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#banner-credit": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 226,
+              "y": 225,
+              "w": 120,
+              "h": 32
+            },
+            "visible": true,
+            "text": "sebastien ecosse",
+            "props": {
+              "display": "flex",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "119.938px",
+              "height": "31.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 10.5px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0.6)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "9999px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#sidebar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 3981,
+              "w": 360,
+              "h": 590
+            },
+            "visible": true,
+            "text": "Dino des Monats Coelophysis bauri Novem…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "589.984px",
+              "maxWidth": "none",
+              "margin": "0px 0px 14px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#sidebar widget-layout": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 3981,
+              "w": 360,
+              "h": 240
+            },
+            "visible": true,
+            "text": "Dino des Monats Coelophysis bauri Novem…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "239.984px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 14px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "14px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#sidebar h3": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 28,
+              "y": 3995,
+              "w": 332,
+              "h": 25
+            },
+            "visible": true,
+            "text": "Dino des Monats",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "332px",
+              "height": "24.5px",
+              "maxWidth": "none",
+              "margin": "14px 0px 7px 28px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(23, 23, 23)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "15.75px",
+              "fontWeight": "700",
+              "lineHeight": "24.5px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#dotm img": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 60,
+              "y": 4027,
+              "w": 240,
+              "h": 135
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "239.984px",
+              "height": "134.984px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 240,
+              "naturalHeight": 126,
+              "currentSrc": "https://dino-fakten.de/_astro/coelophysis_jeff_martz.BqCe0iBP_1rXSgt.webp"
+            }
+          }
+        ],
+        "#dotm p": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 60,
+              "y": 4162,
+              "w": 240,
+              "h": 21
+            },
+            "visible": true,
+            "text": "Coelophysis bauri",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "239.984px",
+              "height": "21px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "500",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#dotm span": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 137,
+              "y": 4190,
+              "w": 87,
+              "h": 18
+            },
+            "visible": true,
+            "text": "November 2026",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "86.8438px",
+              "height": "17.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(82, 82, 82)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "12.25px",
+              "fontWeight": "400",
+              "lineHeight": "17.5px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#categories button": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 14,
+              "y": 4281,
+              "w": 332,
+              "h": 35
+            },
+            "visible": true,
+            "text": "Dinos 54",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "332px",
+              "height": "35px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 0px 7px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(64, 64, 64)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "7px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#categories button div div:last-child": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 311,
+              "y": 4286,
+              "w": 28,
+              "h": 25
+            },
+            "visible": true,
+            "text": "54",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "28px",
+              "height": "24.5px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 14px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "oklch(0.97 0.025 75)",
+              "backgroundImage": "none",
+              "color": "oklch(0.55 0.12 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "12.25px",
+              "fontWeight": "700",
+              "lineHeight": "17.5px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "7px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#tags a": [
+          {
+            "index": 0,
+            "of": 7,
+            "rect": {
+              "x": 14,
+              "y": 4459,
+              "w": 92,
+              "h": 28
+            },
+            "visible": true,
+            "text": "Herbivore 🌿",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "91.6562px",
+              "height": "28px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 10.5px",
+              "gap": "normal",
+              "backgroundColor": "oklch(0.97 0.025 75)",
+              "backgroundImage": "none",
+              "color": "oklch(0.55 0.12 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "12.25px",
+              "fontWeight": "400",
+              "lineHeight": "17.5px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "7px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 270,
+              "w": 360,
+              "h": 3697
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Mein kleines Dinosaur…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "3697.27px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper > div:nth-child(1)": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 270,
+              "w": 360,
+              "h": 116
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Mein kleines Dinosaur…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "115.5px",
+              "maxWidth": "none",
+              "margin": "0px 0px 14px",
+              "padding": "10.5px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "14px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main h1": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 18,
+              "y": 281,
+              "w": 325,
+              "h": 32
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "325px",
+              "height": "31.5px",
+              "maxWidth": "none",
+              "margin": "0px 0px 3.5px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.9)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "26.25px",
+              "fontWeight": "700",
+              "lineHeight": "31.5px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main h1 + div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 163,
+              "y": 316,
+              "w": 35,
+              "h": 4
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "35px",
+              "height": "3.5px",
+              "maxWidth": "none",
+              "margin": "0px 145px 7px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "oklch(0.57 0.14 75)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "9999px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main h1 + div + div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 18,
+              "y": 326,
+              "w": 325,
+              "h": 42
+            },
+            "visible": true,
+            "text": "Mein kleines Dinosaurier-Lexikon mit al…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "325px",
+              "height": "42px",
+              "maxWidth": "none",
+              "margin": "0px 0px 7px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(115, 115, 115)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main h2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 11,
+              "y": 410,
+              "w": 339,
+              "h": 28
+            },
+            "visible": true,
+            "text": "Neueste Dinosaurier",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "339px",
+              "height": "28px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.9)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "21px",
+              "fontWeight": "700",
+              "lineHeight": "28px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper > div:nth-child(3)": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 463,
+              "w": 360,
+              "h": 3491
+            },
+            "visible": true,
+            "text": "Ankylosaurus Herbivore 🌿 / Kreide 🦴 D…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "3490.77px",
+              "maxWidth": "none",
+              "margin": "0px 0px 14px",
+              "padding": "3.5px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "14px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper > div:nth-child(3) > div": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 466,
+              "w": 360,
+              "h": 320
+            },
+            "visible": true,
+            "text": "Ankylosaurus Herbivore 🌿 / Kreide 🦴 D…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "320.359px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "14px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper h3 a": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 21,
+              "y": 617,
+              "w": 318,
+              "h": 32
+            },
+            "visible": true,
+            "text": "Ankylosaurus",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "318px",
+              "height": "31.5px",
+              "maxWidth": "none",
+              "margin": "0px 0px 10.5px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.9)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "26.25px",
+              "fontWeight": "700",
+              "lineHeight": "31.5px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".meta-icon": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 21,
+              "y": 659,
+              "w": 28,
+              "h": 28
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "28px",
+              "height": "28px",
+              "maxWidth": "none",
+              "margin": "0px 7px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "oklch(0.97 0.025 75)",
+              "backgroundImage": "none",
+              "color": "oklch(0.55 0.12 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "5.25px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper .line-clamp-3": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 21,
+              "y": 701,
+              "w": 318,
+              "h": 63
+            },
+            "visible": true,
+            "text": "Der Ankylosaurus ist einer der bekannte…",
+            "props": {
+              "display": "flow-root",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "318px",
+              "height": "63px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 14px 0px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper > div:nth-child(3) > div > a": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 14,
+              "y": 480,
+              "w": 332,
+              "h": 102
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "332px",
+              "height": "102.359px",
+              "maxWidth": "none",
+              "margin": "14px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "© 2024 Mia's Dino-Fakten. All Rights Re…",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer > div": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "© 2024 Mia's Dino-Fakten. All Rights Re…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "35px 28px",
+              "padding": "21px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(64, 64, 64)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer a": [
+          {
+            "index": 0,
+            "of": 10,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Impressum",
+            "props": {
+              "display": "inline",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "-3.5px",
+              "padding": "3.5px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "oklch(0.57 0.14 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "12.25px",
+              "fontWeight": "500",
+              "lineHeight": "17.5px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "5.25px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#back-to-top-btn": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "none",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "oklch(0.57 0.14 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "31.5px",
+              "fontWeight": "700",
+              "lineHeight": "47.25px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "14px",
+              "border": "0px none oklch(0.57 0.14 75)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      },
+      "1440": {
+        "#banner-wrapper": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 90,
+              "w": 1440,
+              "h": 585
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "585px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#banner img": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 90,
+              "w": 1440,
+              "h": 585
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "585px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 720,
+              "naturalHeight": 1018,
+              "currentSrc": "https://dino-fakten.de/_astro/hero-banner.Br4D7qVQ_1Ub9EV.webp"
+            }
+          }
+        ],
+        "#top-row": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 120,
+              "y": 0,
+              "w": 1200,
+              "h": 72
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Home Alle Dinos Dino …",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1200px",
+              "height": "72px",
+              "maxWidth": "1200px",
+              "margin": "0px",
+              "padding": "0px 16px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#navbar-wrapper": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 136,
+              "y": 0,
+              "w": 1168,
+              "h": 72
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Home Alle Dinos Dino …",
+            "props": {
+              "display": "block",
+              "position": "sticky",
+              "boxSizing": "border-box",
+              "width": "1168px",
+              "height": "72px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#navbar > div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 136,
+              "y": 0,
+              "w": 1168,
+              "h": 72
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Home Alle Dinos Dino …",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1168px",
+              "height": "72px",
+              "maxWidth": "1200px",
+              "margin": "0px",
+              "padding": "0px 16px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px 0px 16px 16px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#navbar a[href='/']": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 152,
+              "y": 10,
+              "w": 216,
+              "h": 52
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "216.219px",
+              "height": "52px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 20px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "700",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "8px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#logo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 172,
+              "y": 14,
+              "w": 40,
+              "h": 40
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "40px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px 8px 4px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "oklch(0.57 0.14 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "28px",
+              "fontWeight": "700",
+              "lineHeight": "42px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#navbar .md\\:flex": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 435,
+              "y": 14,
+              "w": 574,
+              "h": 44
+            },
+            "visible": true,
+            "text": "Home Alle Dinos Dino des Monats Fundort…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "574.484px",
+              "height": "44px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#search-bar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1076,
+              "y": 14,
+              "w": 160,
+              "h": 44
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "160px",
+              "height": "44px",
+              "maxWidth": "none",
+              "margin": "0px 8px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0.04)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "8px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#scheme-switch": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1244,
+              "y": 14,
+              "w": 44,
+              "h": 44
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "44px",
+              "height": "44px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "8px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#nav-menu-switch": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "none",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "44px",
+              "height": "44px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "8px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#main-grid": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 120,
+              "y": 630,
+              "w": 1200,
+              "h": 2817
+            },
+            "visible": true,
+            "text": "sebastien ecosse Dino des Monats Coelop…",
+            "props": {
+              "display": "grid",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1200px",
+              "height": "2817px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 16px",
+              "gap": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#banner-credit": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1167,
+              "y": 578,
+              "w": 137,
+              "h": 36
+            },
+            "visible": true,
+            "text": "sebastien ecosse",
+            "props": {
+              "display": "flex",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "137.078px",
+              "height": "36px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 12px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0.6)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "9999px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#sidebar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 136,
+              "y": 630,
+              "w": 280,
+              "h": 2801
+            },
+            "visible": true,
+            "text": "Dino des Monats Coelophysis bauri Novem…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "280px",
+              "height": "2801px",
+              "maxWidth": "280px",
+              "margin": "0px 0px 16px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#sidebar widget-layout": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 136,
+              "y": 630,
+              "w": 280,
+              "h": 260
+            },
+            "visible": true,
+            "text": "Dino des Monats Coelophysis bauri Novem…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "280px",
+              "height": "259.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 16px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "16px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#sidebar h3": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 168,
+              "y": 646,
+              "w": 248,
+              "h": 28
+            },
+            "visible": true,
+            "text": "Dino des Monats",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "248px",
+              "height": "28px",
+              "maxWidth": "none",
+              "margin": "16px 0px 8px 32px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(23, 23, 23)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "18px",
+              "fontWeight": "700",
+              "lineHeight": "28px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#dotm img": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 152,
+              "y": 682,
+              "w": 248,
+              "h": 140
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "248px",
+              "height": "139.5px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 720,
+              "naturalHeight": 379,
+              "currentSrc": "https://dino-fakten.de/_astro/coelophysis_jeff_martz.BqCe0iBP_1rXSgt.webp"
+            }
+          }
+        ],
+        "#dotm p": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 152,
+              "y": 822,
+              "w": 248,
+              "h": 24
+            },
+            "visible": true,
+            "text": "Coelophysis bauri",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "248px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#dotm span": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 226,
+              "y": 854,
+              "w": 99,
+              "h": 20
+            },
+            "visible": true,
+            "text": "November 2026",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "99.25px",
+              "height": "20px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(82, 82, 82)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "20px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#categories button": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 152,
+              "y": 958,
+              "w": 248,
+              "h": 40
+            },
+            "visible": true,
+            "text": "Dinos 54",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "248px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 0px 8px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(64, 64, 64)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "8px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#categories button div div:last-child": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 360,
+              "y": 964,
+              "w": 32,
+              "h": 28
+            },
+            "visible": true,
+            "text": "54",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "32px",
+              "height": "28px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 16px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "oklch(0.97 0.025 75)",
+              "backgroundImage": "none",
+              "color": "oklch(0.55 0.12 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "20px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "8px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#tags a": [
+          {
+            "index": 0,
+            "of": 7,
+            "rect": {
+              "x": 152,
+              "y": 1162,
+              "w": 105,
+              "h": 32
+            },
+            "visible": true,
+            "text": "Herbivore 🌿",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "104.609px",
+              "height": "32px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 12px",
+              "gap": "normal",
+              "backgroundColor": "oklch(0.97 0.025 75)",
+              "backgroundImage": "none",
+              "color": "oklch(0.55 0.12 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "20px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "8px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 432,
+              "y": 630,
+              "w": 872,
+              "h": 2817
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Mein kleines Dinosaur…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "872px",
+              "height": "2817px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper > div:nth-child(1)": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 432,
+              "y": 630,
+              "w": 872,
+              "h": 116
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten Mein kleines Dinosaur…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "872px",
+              "height": "116px",
+              "maxWidth": "none",
+              "margin": "0px 0px 16px",
+              "padding": "12px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "16px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main h1": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 452,
+              "y": 642,
+              "w": 832,
+              "h": 44
+            },
+            "visible": true,
+            "text": "Mia's Dino-Fakten",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "832px",
+              "height": "44px",
+              "maxWidth": "none",
+              "margin": "0px 0px 4px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.9)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "40px",
+              "fontWeight": "700",
+              "lineHeight": "44px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main h1 + div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 848,
+              "y": 690,
+              "w": 40,
+              "h": 4
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "40px",
+              "height": "4px",
+              "maxWidth": "none",
+              "margin": "0px 396px 8px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "oklch(0.57 0.14 75)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "9999px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main h1 + div + div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 452,
+              "y": 702,
+              "w": 832,
+              "h": 24
+            },
+            "visible": true,
+            "text": "Mein kleines Dinosaurier-Lexikon mit al…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "832px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px 0px 8px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(115, 115, 115)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "main h2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 444,
+              "y": 774,
+              "w": 848,
+              "h": 32
+            },
+            "visible": true,
+            "text": "Neueste Dinosaurier",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "848px",
+              "height": "32px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.9)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "24px",
+              "fontWeight": "700",
+              "lineHeight": "32px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper > div:nth-child(3)": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 432,
+              "y": 834,
+              "w": 872,
+              "h": 2424
+            },
+            "visible": true,
+            "text": "Ankylosaurus Herbivore 🌿 / Kreide 🦴 D…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "872px",
+              "height": "2424px",
+              "maxWidth": "none",
+              "margin": "0px 0px 16px",
+              "padding": "0px",
+              "gap": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "16px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper > div:nth-child(3) > div": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 432,
+              "y": 834,
+              "w": 872,
+              "h": 280
+            },
+            "visible": true,
+            "text": "Ankylosaurus Herbivore 🌿 / Kreide 🦴 D…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "872px",
+              "height": "280px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "16px",
+              "border": "0px dashed rgba(0, 0, 0, 0.1)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper h3 a": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 468,
+              "y": 862,
+              "w": 467,
+              "h": 36
+            },
+            "visible": true,
+            "text": "Ankylosaurus",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "467.188px",
+              "height": "36px",
+              "maxWidth": "none",
+              "margin": "0px 0px 12px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.9)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "lineHeight": "36px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".meta-icon": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 468,
+              "y": 910,
+              "w": 32,
+              "h": 32
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "32px",
+              "height": "32px",
+              "maxWidth": "none",
+              "margin": "0px 8px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "oklch(0.97 0.025 75)",
+              "backgroundImage": "none",
+              "color": "oklch(0.55 0.12 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "6px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper .line-clamp-3": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 468,
+              "y": 958,
+              "w": 467,
+              "h": 96
+            },
+            "visible": true,
+            "text": "Der Ankylosaurus ist einer der bekannte…",
+            "props": {
+              "display": "flow-root",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "467.188px",
+              "height": "96px",
+              "maxWidth": "none",
+              "margin": "0px 0px 24px",
+              "padding": "0px 16px 0px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#content-wrapper > div:nth-child(3) > div > a": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 927,
+              "y": 862,
+              "w": 349,
+              "h": 224
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "348.797px",
+              "height": "224px",
+              "maxWidth": "none",
+              "margin": "16px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 432,
+              "y": 3298,
+              "w": 872,
+              "h": 109
+            },
+            "visible": true,
+            "text": "© 2024 Mia's Dino-Fakten. All Rights Re…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "872px",
+              "height": "109px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer > div": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 464,
+              "y": 3298,
+              "w": 808,
+              "h": 109
+            },
+            "visible": true,
+            "text": "© 2024 Mia's Dino-Fakten. All Rights Re…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "808px",
+              "height": "109px",
+              "maxWidth": "none",
+              "margin": "40px 32px",
+              "padding": "24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(64, 64, 64)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer a": [
+          {
+            "index": 0,
+            "of": 10,
+            "rect": {
+              "x": 764,
+              "y": 3341,
+              "w": 79,
+              "h": 24
+            },
+            "visible": true,
+            "text": "Impressum",
+            "props": {
+              "display": "inline",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "-4px",
+              "padding": "4px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "oklch(0.57 0.14 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "14px",
+              "fontWeight": "500",
+              "lineHeight": "20px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "6px",
+              "border": "0px solid rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#back-to-top-btn": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "none",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "oklch(0.57 0.14 75)",
+              "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+              "fontSize": "36px",
+              "fontWeight": "700",
+              "lineHeight": "54px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "16px",
+              "border": "0px none oklch(0.57 0.14 75)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "slug": "index",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "banner",
+    "intro",
+    "post-list",
+    "dino-of-month",
+    "categories",
+    "tag-list"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "div"
+  ],
+  "canonShas": {
+    "header": "063258322c5b",
+    "footer": null,
+    "css": "a8b3754262ab"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+    "description": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+    "description": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+    "url": "https://dino-fakten.de/"
+  },
+  "migratedAt": "2026-11-19T13:59:50Z",
+  "designMdSha": "bb72244b201b",
+  "designJsonSha": "cf5f92e37783",
+  "sourceCurrentSha": "bff7b99f478f",
+  "sourceProposedSha": "a58199a68cd3",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "archetype prototype carries captured strings verbatim; content-diff 0 red / 0 nothing-lost at 1440+360 (gates/index-*/iter4)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 41,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/dinos/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dino-des-monats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/map/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dino-des-monats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/map/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/coelophysis/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/category/dinos/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/category/meeressaurier/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/category/pterosaurier/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/herbivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/jura/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/karnivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/kreide/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/omnivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/piscivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/trias/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/ankylosaurus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/herbivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/kreide/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/ankylosaurus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/coelophysis/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/trias/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/jura/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/karnivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/coelophysis/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/chasmosaurus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/herbivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/kreide/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/chasmosaurus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/dracorex/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/herbivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/kreide/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/dracorex/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/leaellynasaura/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/herbivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/kreide/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/leaellynasaura/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/nanotyrannus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/karnivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/kreide/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/nanotyrannus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/einiosaurus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/herbivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/kreide/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/einiosaurus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/sinornithosaurus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/karnivore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tags/kreide/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dinos/sinornithosaurus/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/impressum/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/datenschutz/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rss.xml",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/impressum/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/datenschutz/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rss.xml",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "index.html",
+  "outputPathDefault": null,
+  "sidecar": "_meta.json",
+  "driverVersion": "1"
+}

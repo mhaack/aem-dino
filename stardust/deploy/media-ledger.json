@@ -1,0 +1,122 @@
+{
+  "media/chrome/logo.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/foundation/media/logo.webp",
+    "size": 1034,
+    "sha256": "e58b8eb8a591fc7ad8cd0b8a54e5531fa9a0c1cbc0c3ad841dc84f54aad65403",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/chrome/logo.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:03:37.557Z"
+  },
+  "media/index/ankylosaurus.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/archetype-index/media/ankylosaurus.webp",
+    "size": 209824,
+    "sha256": "46e8ec7b1cfa65e3955a07980047c335e91b8d9d5006fea68ec53ba1ff7eb676",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/index/ankylosaurus.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:23:16.179Z"
+  },
+  "media/index/dracorex.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/archetype-index/media/dracorex.webp",
+    "size": 26946,
+    "sha256": "a9160c9eec124c24a6660efaf81a5ccd251139463ae746ad9a7e42c160d91124",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/index/dracorex.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:23:16.792Z"
+  },
+  "media/index/einiosaurus.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/archetype-index/media/einiosaurus.webp",
+    "size": 16818,
+    "sha256": "06d30a10a50546496bd2f577ee1adbaba935257e75488ea83fc9958797c2b24b",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/index/einiosaurus.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:23:16.814Z"
+  },
+  "media/index/coelophysis.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/archetype-index/media/coelophysis.webp",
+    "size": 107424,
+    "sha256": "8105dcac4ea0255d8c925d83706568fc0f39c2753f055c2bf302aa64383dc5ab",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/index/coelophysis.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:23:16.836Z"
+  },
+  "media/index/chasmosaurus.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/archetype-index/media/chasmosaurus.webp",
+    "size": 47494,
+    "sha256": "902698c764b49d7de9cad4b23626d574887769737ec9badc85aace069de38230",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/index/chasmosaurus.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:23:16.870Z"
+  },
+  "media/index/nanotyrannus.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/archetype-index/media/nanotyrannus.webp",
+    "size": 21866,
+    "sha256": "73eff30bc448e3b0faec50224863fa6b2287a2c59aaf3888f6ac16776866f425",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/index/nanotyrannus.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:23:17.478Z"
+  },
+  "media/index/hero-banner.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/archetype-index/media/hero-banner.webp",
+    "size": 199524,
+    "sha256": "e298606d2af7f99d4fdf6071e60aafe0eb22b8b6fcce2c2b09267aa4299c680a",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/index/hero-banner.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:23:17.487Z"
+  },
+  "media/index/sinornithosaurus.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/archetype-index/media/sinornithosaurus.webp",
+    "size": 13834,
+    "sha256": "7e409376b96d39f48f1bd2fd56c62e23612c30ab2e4ed2cea5bca30d9bfc32a7",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/index/sinornithosaurus.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:23:17.543Z"
+  },
+  "media/index/leaellynasaura.webp": {
+    "status": "uploaded",
+    "file": "stardust/.work/archetype-index/media/leaellynasaura.webp",
+    "size": 56642,
+    "sha256": "3614cba3f0a7b5148f4030c1d6f6947a498136e0b5fc7f30928f1e5c4bc0a14e",
+    "contentType": "image/webp",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/5013c7aa/media/index/leaellynasaura.webp",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-11-19T14:23:17.553Z"
+  }
+}

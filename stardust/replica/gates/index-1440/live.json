@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://dino-fakten.de/",
+  "width": 1440,
+  "at": "2026-11-19T13:45:22.979Z",
+  "originBaseline": {
+    "capturedAt": "2026-11-19T13:45:22.979Z",
+    "height": 3447
+  }
+}

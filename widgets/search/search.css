@@ -1,0 +1,56 @@
+/* Search result rows inside the header's search panel (source: Fuwari/Pagefind rows) */
+.site-header .search-results .search-result {
+  display: block;
+  padding: .5rem .75rem;
+  border-radius: .75rem;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  transition: background-color .15s var(--ease);
+}
+
+.site-header .search-results .search-result:first-of-type {
+  margin-top: .5rem;
+}
+
+@media (width >= 1024px) {
+  .site-header .search-results .search-result:first-of-type {
+    margin-top: 0;
+  }
+}
+
+.site-header .search-results .search-result:hover {
+  background: var(--btn-plain-bg-hover);
+}
+
+.site-header .search-results .search-result:active {
+  background: var(--btn-plain-bg-active);
+}
+
+.site-header .search-results .search-result-title {
+  display: inline-flex;
+  font-weight: 700;
+  color: var(--text-90);
+  transition: color .15s var(--ease);
+}
+
+.site-header .search-results .search-result:hover .search-result-title {
+  color: var(--primary);
+}
+
+.site-header .search-results .search-result-title .icon {
+  width: .63em;
+  margin: auto 0;
+  color: var(--primary);
+  transform: translateX(.125rem);
+}
+
+.site-header .search-results .search-result-excerpt {
+  font-size: .875rem;
+  line-height: 1.25rem;
+  color: var(--text-50);
+}
+
+.site-header .search-results mark {
+  background: transparent;
+  color: var(--primary);
+}

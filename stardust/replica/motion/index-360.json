@@ -1,0 +1,234 @@
+{
+  "url": "https://dino-fakten.de/",
+  "width": 360,
+  "headerTimeline": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "widgetSamples": [
+    {
+      "sel": "#nav-menu-switch",
+      "frames": [
+        {
+          "t": 16169.90000000014,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 16374.800000000047,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 16580.200000000186,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 16784.700000000186,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#search-switch",
+      "frames": [
+        {
+          "t": 17802.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 18006.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 18210.40000000014,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 18416.600000000093,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#scheme-switch",
+      "frames": [
+        {
+          "t": 19433.90000000014,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 19638.800000000047,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 19844.90000000014,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 20051.40000000014,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "transform",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > div.transition-all.absolute.right-4",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > div.transition-all.absolute.right-4",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > div.transition-all.absolute.right-4",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > div.transition-all.absolute.right-4",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.z-50 > div.flex.items-center.justify-between > div.flex > astro-island > div.float-panel.search-panel.absolute",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.z-50 > div.flex.items-center.justify-between > div.flex > astro-island > div.float-panel.search-panel.absolute",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.z-50 > div.flex.items-center.justify-between > div.flex > astro-island > div.float-panel.search-panel.absolute",
+        "y": 0,
+        "dur": "0.15s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.z-50 > div.flex.items-center.justify-between > div.flex > astro-island > div.float-panel.search-panel.absolute",
+        "y": 0,
+        "dur": "0.15s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "hidden"
+        ],
+        "el": "div > div.w-full.top-[30vh].absolute > div.relative.max-w-[var(--page-width)].mx-auto > div.lg:block.back-to-top-wrapper > div.transition.flex.items-center",
+        "y": 500
+      },
+      {
+        "added": [
+          "float-panel-closed"
+        ],
+        "el": "div.relative.duration-700.max-w-[var(--page-width)] > div.transition-all.pointer-events-auto.sticky > div.z-50 > div.flex.items-center.justify-between > div.transition-all.absolute.right-4",
+        "y": 0
+      },
+      {
+        "added": [
+          "float-panel-closed"
+        ],
+        "el": "div.z-50 > div.flex.items-center.justify-between > div.flex > astro-island > div.float-panel.search-panel.absolute",
+        "y": 0
+      },
+      {
+        "added": [
+          "opacity-0"
+        ],
+        "el": "div.flex > astro-island > div.relative.z-50 > button.relative.btn-plain.scale-animation > div.absolute.opacity-0",
+        "y": 0
+      },
+      {
+        "added": [
+          "current-theme-btn"
+        ],
+        "el": "astro-island > div.relative.z-50 > div.hidden.lg:block.absolute > div.card-base.float-panel.p-2 > button.flex.transition.whitespace-nowrap",
+        "y": 0
+      }
+    ]
+  }
+}

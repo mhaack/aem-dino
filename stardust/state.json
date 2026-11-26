@@ -1,0 +1,128 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-11-19T14:00:09Z",
+    "stardustVersion": "0.41.0"
+  },
+  "site": {
+    "originUrl": "https://dino-fakten.de/",
+    "deployUrl": null,
+    "extractedAt": "2026-11-19T13:35:30.435Z",
+    "pageCap": 1,
+    "totalDiscovered": 1,
+    "crawled": 1
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-11-19T13:35:30.435Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://dino-fakten.de/",
+      "title": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-19T13:35:30.435Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-11-19T13:58:30Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-19T13:58:30Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-19T14:00:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": "stardust/migrated/index.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-11-19T13:59:50Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 41,
+    "bundledAssets": [
+      "css/canon.css",
+      "css/index.css",
+      "favicon.png",
+      "fonts/roboto-latin-400-normal.CNwBRw8h.woff2",
+      "fonts/roboto-latin-500-normal.CkrA1NAy.woff2",
+      "fonts/roboto-latin-700-normal.DZr4b_KL.woff2",
+      "js/chrome.js",
+      "media/ankylosaurus_udl.DHFGT-31_2bu58W.webp",
+      "media/ankylosaurus_udl.DHFGT-31_2x2bhu.webp",
+      "media/ankylosaurus_udl.DHFGT-31_Z1V4qC7.webp",
+      "media/ankylosaurus_udl.DHFGT-31_Z1w6c3Q.webp",
+      "media/chasmosaurus_in_the_mountains_by_microcosmicecology_d79v90n-pre.2fKWVVab_1NhTdF.webp",
+      "media/chasmosaurus_in_the_mountains_by_microcosmicecology_d79v90n-pre.2fKWVVab_Z1JSlCI.webp",
+      "media/chasmosaurus_in_the_mountains_by_microcosmicecology_d79v90n-pre.2fKWVVab_Z2aqQoQ.webp",
+      "media/chasmosaurus_in_the_mountains_by_microcosmicecology_d79v90n-pre.2fKWVVab_Z2gDWkT.webp",
+      "media/coelophysis_jeff_martz.BqCe0iBP_1rXSgt.webp",
+      "media/coelophysis_jeff_martz.BqCe0iBP_1wdCit.webp",
+      "media/coelophysis_jeff_martz.BqCe0iBP_ZCEmXa.webp",
+      "media/coelophysis_jeff_martz.BqCe0iBP_cPtIr.webp",
+      "media/dracorex_bw.C82wj2MC_10KFgW.webp",
+      "media/dracorex_bw.C82wj2MC_Z5bBnU.webp",
+      "media/dracorex_bw.C82wj2MC_ZNFBXu.webp",
+      "media/dracorex_bw.C82wj2MC_ZU8RgV.webp",
+      "media/einiosaurus.CNB844Ba_1lxu1P.webp",
+      "media/einiosaurus.CNB844Ba_Z2q3ImN.webp",
+      "media/einiosaurus.CNB844Ba_nU010.webp",
+      "media/hero-banner.Br4D7qVQ_1Ub9EV.webp",
+      "media/hero-banner.Br4D7qVQ_Z141DIV.webp",
+      "media/hero-banner.Br4D7qVQ_Z9tAG0.webp",
+      "media/hero-banner.Br4D7qVQ_Zr2Qpj.webp",
+      "media/leaellynasaura_1.BDKqozNn_1gESHQ.webp",
+      "media/leaellynasaura_1.BDKqozNn_1haycu.webp",
+      "media/leaellynasaura_1.BDKqozNn_2avuDz.webp",
+      "media/leaellynasaura_1.BDKqozNn_ZeyMpe.webp",
+      "media/logo.DA7imIqP_Z1y8C0K.webp",
+      "media/nanotyrannus-graphic.Bcwi1WCS_15TR4q.webp",
+      "media/nanotyrannus-graphic.Bcwi1WCS_NeWIV.webp",
+      "media/nanotyrannus-graphic.Bcwi1WCS_ZF3Gj6.webp",
+      "media/nanotyrannus-graphic.Bcwi1WCS_ZGqAsH.webp",
+      "media/sinornithosaurus.BYws2kmw_1hsEom.webp",
+      "media/sinornithosaurus.BYws2kmw_Z1WFqb8.webp"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 41
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-11-19T13:59:50Z",
+      "rendered": [
+        "index"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

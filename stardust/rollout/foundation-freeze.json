@@ -1,0 +1,31 @@
+{
+  "frozenAt": "2026-11-19T15:18:53.954Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "ad011cb22f5007414fea07610c5fb80acc6d29d4d0995f5e289fd3eb0ebd4feb",
+    "blocks/footer/footer.js": "662cbe815f4ac47faa20bc1e514987597723c529f6b0b24eaa246fda2f0b049d",
+    "blocks/header/header.css": "dc8941ba80cbe5e8e2b3c3cae080e0667b629032a3a7acbcd24619ba6668bf9d",
+    "blocks/header/header.js": "4e7b7e95844f0a94904233e1a7582c85879a9291be9da8f68152054ac3e5739e",
+    "fonts/roboto-latin-400-normal.woff2": "e44c11f4834bdd4d6b6da7b8ee5eaebc8acb41250cd6bce5cc82ea8262140eaa",
+    "fonts/roboto-latin-500-normal.woff2": "e5b29c36b2e7a2f4db58307359fa574004be43d39790e4b7a3cf80a7b16e8bb6",
+    "fonts/roboto-latin-700-normal.woff2": "cec2c772ade5fece795bb18eeeab86323471acbd93fe2639a40aba644f9f24db",
+    "head.html": "0f963b6378ffa7c27479f25b3c4ddbe93c448e71e4d35b4e464eed7eb00f57c2",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/consent-check.js": "5774ca341acde710323fd5246169287236b45f04049b3c97a759bf3e3d6b0a8c",
+    "scripts/consented.js": "8a6e80585bf898985ae3fa0012dc370a19f4e366ca6922d92b80b319bcf281aa",
+    "scripts/martech.js": "d616b5044c94c611fa614965cc5a14082d61ab05a8d5168fc09c3dddab9a0c63",
+    "scripts/scheme.js": "5924e66d90eab4023d972a1f535b744a98843eee8fa08877456959d082d9fe75",
+    "scripts/scripts.js": "2fa4044da38efb3552b22534019f18d1554ab617b5c795448cf97ab8e55f81f5",
+    "styles/fonts.css": "1e2a95d1244549400fa0992222367bbacfdbb697f016d5b3c65aa49ee4d9a1f5",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "f9aa7497adeb7e61e3ff4021ba6d90bdeb5098009e2cfd672f5fc669c44cc5f5"
+  }
+}

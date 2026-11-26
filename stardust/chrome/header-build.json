@@ -1,0 +1,801 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--5013c7aa--aemcoder.aem.live/",
+ "at": "2026-11-19T15:00:14.499Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "360": {
+   "root": "#top-row",
+   "controls": [
+    {
+     "name": "Mia's Dino-Fakten",
+     "key": "mias dinofakten",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navbar>nav>a",
+     "href": "https://main--5013c7aa--aemcoder.aem.live/",
+     "expanded": null,
+     "rect": [
+      14,
+      9,
+      189,
+      46
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search Panel",
+     "key": "search panel",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#search-switch",
+     "expanded": "false",
+     "rect": [
+      231,
+      12,
+      39,
+      39
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         14,
+         70,
+         332,
+         53
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        }
+       ],
+       "shot": "360-001-Search-Panel-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         14,
+         70,
+         332,
+         53
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        }
+       ],
+       "shot": "360-002-Search-Panel-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Suche",
+       "key": "suche",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search-bar-inside>input",
+       "expanded": null,
+       "rect": [
+        21,
+        77,
+        318,
+        39
+       ],
+       "actions": {},
+       "search": null,
+       "skipped": "typeahead-cap"
+      }
+     ]
+    },
+    {
+     "name": "Light/Dark Mode",
+     "key": "lightdark mode",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#scheme-switch",
+     "expanded": "false",
+     "rect": [
+      269,
+      12,
+      39,
+      39
+     ],
+     "actions": {
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Menu",
+     "key": "menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#nav-menu-switch",
+     "expanded": "false",
+     "rect": [
+      308,
+      12,
+      39,
+      39
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/"
+         },
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/dinos/"
+         },
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/dino-des-monats/"
+         },
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/map/"
+         },
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/about/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         167,
+         74,
+         179,
+         189
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        }
+       ],
+       "shot": "360-003-Menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/"
+         },
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/dinos/"
+         },
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/dino-des-monats/"
+         },
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/map/"
+         },
+         {
+          "text": "",
+          "href": "https://main--5013c7aa--aemcoder.aem.live/about/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         167,
+         74,
+         179,
+         189
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        }
+       ],
+       "shot": "360-004-Menu-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": []
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 63,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 63,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 63,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 63,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 4,
+   "truncated": null,
+   "loads": 1,
+   "requests": 42,
+   "maxRequests": 600,
+   "inputsSkipped": 1
+  },
+  "1440": {
+   "root": "#top-row",
+   "controls": [
+    {
+     "name": "Mia's Dino-Fakten",
+     "key": "mias dinofakten",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navbar>nav>a",
+     "href": "https://main--5013c7aa--aemcoder.aem.live/",
+     "expanded": null,
+     "rect": [
+      152,
+      10,
+      216,
+      52
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Home",
+     "key": "home",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navbar>nav>div:nth-of-type(1)>a:nth-of-type(1)",
+     "href": "https://main--5013c7aa--aemcoder.aem.live/",
+     "expanded": null,
+     "rect": [
+      435,
+      14,
+      83,
+      44
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Alle Dinos",
+     "key": "alle dinos",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navbar>nav>div:nth-of-type(1)>a:nth-of-type(2)",
+     "href": "https://main--5013c7aa--aemcoder.aem.live/dinos/",
+     "expanded": null,
+     "rect": [
+      518,
+      14,
+      113,
+      44
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Dino des Monats",
+     "key": "dino des monats",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navbar>nav>div:nth-of-type(1)>a:nth-of-type(3)",
+     "href": "https://main--5013c7aa--aemcoder.aem.live/dino-des-monats/",
+     "expanded": null,
+     "rect": [
+      630,
+      14,
+      161,
+      44
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Fundorte",
+     "key": "fundorte",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navbar>nav>div:nth-of-type(1)>a:nth-of-type(4)",
+     "href": "https://main--5013c7aa--aemcoder.aem.live/map/",
+     "expanded": null,
+     "rect": [
+      791,
+      14,
+      105,
+      44
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Über mich",
+     "key": "über mich",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navbar>nav>div:nth-of-type(1)>a:nth-of-type(5)",
+     "href": "https://main--5013c7aa--aemcoder.aem.live/about/",
+     "expanded": null,
+     "rect": [
+      896,
+      14,
+      113,
+      44
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Suche",
+     "key": "suche",
+     "role": "input",
+     "kind": "search",
+     "sel": "#search-bar>input",
+     "expanded": null,
+     "rect": [
+      1076,
+      14,
+      160,
+      44
+     ],
+     "actions": {},
+     "search": null,
+     "skipped": "typeahead-cap"
+    },
+    {
+     "name": "Light/Dark Mode",
+     "key": "lightdark mode",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#scheme-switch",
+     "expanded": "false",
+     "rect": [
+      1244,
+      14,
+      44,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Hell",
+         "Dunkel",
+         "System"
+        ],
+        "options": 0,
+        "rect": [
+         1170,
+         78,
+         126,
+         130
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "div.thumb"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        }
+       ],
+       "shot": "1440-001-Light-Dark-Mode-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Hell",
+         "Dunkel",
+         "System"
+        ],
+        "options": 0,
+        "rect": [
+         1170,
+         78,
+         126,
+         130
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "button.btn-plain"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "div.float-panel"
+        }
+       ],
+       "shot": "1440-002-Light-Dark-Mode-click.png"
+      },
+      "key": null
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Hell",
+       "key": "hell",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#light-dark-panel>button:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        1178,
+        86,
+        110,
+        36
+       ],
+       "actions": {
+        "hover": {
+         "opened": false,
+         "hides": 3
+        },
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Dunkel",
+       "key": "dunkel",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#light-dark-panel>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        1178,
+        124,
+        110,
+        36
+       ],
+       "actions": {
+        "hover": {
+         "opened": false,
+         "hides": 3
+        },
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "System",
+       "key": "system",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#light-dark-panel>button:nth-of-type(3)",
+       "expanded": null,
+       "rect": [
+        1178,
+        162,
+        110,
+        36
+       ],
+       "actions": {
+        "hover": {
+         "opened": false,
+         "hides": 3
+        },
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 72,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 72,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 2,
+   "truncated": null,
+   "loads": 1,
+   "requests": 42,
+   "maxRequests": 600,
+   "inputsSkipped": 1
+  }
+ },
+ "probe": null
+}

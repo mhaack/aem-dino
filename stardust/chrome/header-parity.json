@@ -1,0 +1,37 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-11-19T15:01:50.412Z",
+ "source": "https://dino-fakten.de/",
+ "build": "https://main--5013c7aa--aemcoder.aem.live/",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  360,
+  1440
+ ],
+ "counts": {
+  "error": 1,
+  "warn": 1,
+  "decided": 0
+ },
+ "findings": [
+  {
+   "key": "motion@1440 Light/Dark Mode [hover]",
+   "width": 1440,
+   "path": "Light/Dark Mode",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates background-color; the build does not"
+  },
+  {
+   "key": "panel-visual@1440 Light/Dark Mode [hover]",
+   "width": 1440,
+   "path": "Light/Dark Mode",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 18.3% (bar 2%; source 126×148, build 126×130; texture 31% thick)"
+  }
+ ]
+}

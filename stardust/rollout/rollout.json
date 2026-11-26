@@ -1,0 +1,42 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-19T14:00:20.881Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://dino-fakten.de/",
+    "da": {
+      "org": "aemcoder",
+      "site": "5013c7aa",
+      "ref": "main"
+    },
+    "liveHost": "main--5013c7aa--aemcoder.aem.live",
+    "site": "5013c7aa"
+  },
+  "scope": {
+    "pages": 1,
+    "discovered": 1,
+    "capped": false,
+    "pageCap": 1
+  },
+  "lastRun": {
+    "at": "2026-11-19T15:19:10.708Z",
+    "pages": {
+      "total": 1,
+      "verified": 1,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 6,
+      "converted": 0,
+      "pending": 6
+    },
+    "verifyFailures": 0
+  }
+}

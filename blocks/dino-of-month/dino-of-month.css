@@ -1,0 +1,109 @@
+/* dino-of-month — values lifted from stardust/prototypes/css/index.css (.widget, .dotm) */
+.dino-of-month .widget {
+  padding-bottom: 1rem;
+}
+
+.dino-of-month .widget-title :is(h2, h3, h4) {
+  position: relative;
+  margin: 1rem 0 .5rem 2rem;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  color: var(--heading-fg);
+}
+
+.dino-of-month .widget-title :is(h2, h3, h4)::before {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: 5.5px;
+  width: .25rem;
+  height: 1rem;
+  border-radius: .375rem;
+  background: var(--primary);
+}
+
+.dino-of-month .widget-body {
+  padding: 0 1rem;
+  overflow: hidden;
+}
+
+.dino-of-month .dotm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .5rem;
+}
+
+/* The source's srcset `sizes` (240px ≤360, 540px ≤720, 720px ≤1600) sets the shrink-to-fit
+   width of the centred feature link; mirrored as caps */
+.dino-of-month .dotm-link {
+  max-width: 240px;
+}
+
+@media (width >= 361px) {
+  .dino-of-month .dotm-link {
+    max-width: 540px;
+  }
+}
+
+@media (width >= 721px) {
+  .dino-of-month .dotm-link {
+    max-width: 720px;
+  }
+}
+
+@media (width >= 1601px) {
+  .dino-of-month .dotm-link {
+    max-width: none;
+  }
+}
+
+.dino-of-month .thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: .5rem;
+}
+
+.dino-of-month .thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: .5rem;
+  transition: background-color .15s var(--ease);
+  pointer-events: none;
+}
+
+.dino-of-month .dotm-link:hover .thumb::after {
+  background: rgb(0 0 0 / 30%);
+}
+
+.dino-of-month .thumb picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.dino-of-month .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dino-of-month .date p {
+  font-size: .875rem;
+  line-height: 1.25rem;
+  color: var(--muted-fg);
+}
+
+.dino-of-month .dotm-name p {
+  text-align: center;
+  font-weight: 500;
+  transition: color .15s var(--ease);
+}
+
+.dino-of-month .dotm-name p:hover {
+  color: var(--primary);
+}

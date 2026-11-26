@@ -1,0 +1,82 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "index"
+      ],
+      "pages": 0,
+      "startedAt": "2026-11-19T14:01:22Z",
+      "blocks": 2,
+      "endedAt": "2026-11-19T14:17:40Z",
+      "gates": {
+        "chrome": "chrome-compare on preview shell: keyboard 360 fixed; 2 open 1440 hover-panel findings measured on 404 shell (body-less) — re-measured on the delivered page in archetype-index; 1 motion 🟡",
+        "pixel": "no page yet — shell pixel at 1440/360 runs with the archetype on the preview URL"
+      },
+      "verdict": "foundation: files 23, lint clean, nav+footer live yes, code pushed feb87df"
+    },
+    "archetype-index": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "index"
+      ],
+      "pages": 1,
+      "startedAt": "2026-11-19T14:17:48Z",
+      "blocks": 6,
+      "endedAt": "2026-11-19T14:51:46Z",
+      "gates": {
+        "360": {
+          "archetype": "0.88% Δh-2"
+        },
+        "1440": {
+          "archetype": "0.15% Δh0"
+        },
+        "crop": "header 0.00% / footer 0.00%",
+        "chrome": "chrome-compare 2 errors / 1 warning (scheme hover panel @1440) — foundation request queued"
+      },
+      "verdict": "archetype-index: pages 1/1 live, blocks 6, gate 1440 0.15% / 360 0.88%, requests 2"
+    },
+    "index": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "index"
+      ],
+      "pages": 0,
+      "verdict": "index: 0 siblings — cluster empty (archetype is the only page in scope)",
+      "endedAt": "2026-11-19T14:51:46Z"
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "index"
+      ],
+      "pages": 1,
+      "startedAt": "2026-11-19T14:51:54Z",
+      "endedAt": "2026-11-19T14:53:17Z",
+      "verdict": "gate-all: 1440 1/1 PASS, 360 1/1 PASS (published-origin, preview host)"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "index"
+      ],
+      "startedAt": "2026-11-19T14:54:00Z",
+      "endedAt": "2026-11-19T15:08:55Z",
+      "gates": {
+        "360": {
+          "archetype": "0.88% Δh-2"
+        },
+        "1440": {
+          "archetype": "0.15% Δh0"
+        },
+        "chrome": "chrome-compare (preview) 0 errors / 1 motion warning"
+      },
+      "verdict": "final: freeze check ok, 2 foundation requests applied, archetype re-gated PASS at 1440/360, header contract 0 errors"
+    }
+  }
+}

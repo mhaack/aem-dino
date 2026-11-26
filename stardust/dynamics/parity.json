@@ -1,0 +1,231 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics",
+  "writtenAt": "2026-11-19T15:16:02.035Z",
+  "phase": "replica rollout D2",
+  "inputs": [
+   "stardust/dynamic-features.md",
+   "stardust/dynamic-features-plan.md",
+   "stardust/martech-contract.json"
+  ]
+ },
+ "method": "home page / only; content rows (1,2,4) are settled snapshots authored into the page; chrome (7-9) is header block runtime; search (3) is widgets/search over /query-index.json (helix-query.yaml in code branch, live-indexed); tags (5,6) scaffolded off in scripts/martech.js per the martech contract",
+ "features": [
+  {
+   "id": "cr-client-framework-astro",
+   "feature": "Astro islands (settled DOM)",
+   "class": "CR",
+   "pages": 1,
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "server-rendered content present: hero + 8 post cards on /; no page errors",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "main h1",
+     "min": 1
+    },
+    {
+     "type": "no-page-errors",
+     "paths": [
+      "/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-api-iconify-design",
+   "feature": "icon fetch from api.iconify.design",
+   "class": "A",
+   "pages": 1,
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "icons inlined as SVG; header carries ≥ 5 inline svg.icon; no runtime iconify fetch",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "header svg.icon",
+     "min": 5
+    },
+    {
+     "type": "consent-gate",
+     "path": "/",
+     "forbiddenHosts": [
+      "api.iconify.design"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-first-party-data-file-get-pagefind-pagefind-entry-json",
+   "feature": "header search (Pagefind typeahead panel)",
+   "class": "D",
+   "pages": 1,
+   "disposition": "index-backed",
+   "reproducibility": "needs-business-decision",
+   "status": "done",
+   "decision": "search corpus = migrated pages only (owner)",
+   "owner": "search corpus: on the new host search covers the migrated pages only (currently /); the remaining articles stay searchable on the source until migrated",
+   "verifiedBy": "/query-index.json 200 · 1 row (/) · \"dino\" → 1 result row (title + chevron + excerpt with <mark>), computed styles equal to source rows (18px/700 title, 14px excerpt, 12px radius, 8px 12px padding) · desktop panel opens only with results; empty query clears and closes",
+   "notes": "source (Pagefind, whole site, 1440) for \"dino\": 59 results; top 3: Datenschutzerklärung | Dracorex hogwartsia | Impressum (home page not in the Pagefind corpus). Target corpus = migrated pages only, so expectations are set to the in-scope index: 1 result (/). The widget also honours ?q=<term> (deep link used by the replay).",
+   "sourceSnapshot": {
+    "term": "dino",
+    "count": 59,
+    "topTitles": [
+     "Datenschutzerklärung",
+     "Dracorex hogwartsia",
+     "Impressum"
+    ],
+    "capturedAt": "2026-11-19"
+   },
+   "checks": [
+    {
+     "type": "fetch-json",
+     "url": "/query-index.json",
+     "minRows": 1,
+     "expectKeys": [
+      "data"
+     ]
+    },
+    {
+     "type": "search-query",
+     "path": "/",
+     "param": "q",
+     "term": "dino",
+     "resultSelector": "#search-panel .search-result",
+     "titleSelector": ".search-result-title",
+     "expectCount": 1,
+     "expectTitles": [
+      "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest."
+     ],
+     "expectIncludes": "Dinosaurier-Lexikon"
+    }
+   ]
+  },
+  {
+   "id": "l-listing-candidate-transition-flex-8-cards",
+   "feature": "\"Neueste Dinosaurier\" post cards",
+   "class": "L",
+   "pages": 1,
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-business-decision",
+   "status": "interim",
+   "owner": "listing: index-driven or editorially curated? interim = authored rows (document-first)",
+   "verifiedBy": "8 authored post cards on /",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "main .post-list article.post-card",
+     "min": 8
+    }
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-cloudflareinsights-com",
+   "feature": "Cloudflare Web Analytics beacon",
+   "class": "T",
+   "pages": 1,
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "owner": "enable route cloudflare-web-analytics in stardust/martech-contract.json (+ Cloudflare hostname) when the new host goes live",
+   "verifiedBy": "route disabled in contract; no request to static.cloudflareinsights.com",
+   "checks": [
+    {
+     "type": "martech",
+     "path": "/",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "static.cloudflareinsights.com"
+     ],
+     "productionHosts": [
+      "dino-fakten.de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t-pirsch-analytics",
+   "feature": "Pirsch analytics via p.dino-fakten.de proxy",
+   "class": "T",
+   "pages": 1,
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "owner": "enable route pirsch-analytics in stardust/martech-contract.json (+ data attributes) when the new host goes live",
+   "verifiedBy": "route disabled in contract; no request to p.dino-fakten.de",
+   "checks": [
+    {
+     "type": "martech",
+     "path": "/",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "p.dino-fakten.de"
+     ],
+     "productionHosts": [
+      "dino-fakten.de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chrome-scheme-switch",
+   "feature": "light / dark / system colour-scheme switch",
+   "class": "CR",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "1440: click #scheme-switch opens #light-dark-panel (3 buttons); \"dark\" sets html.dark",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "#light-dark-panel button[data-scheme]",
+     "min": 3
+    }
+   ]
+  },
+  {
+   "id": "chrome-mobile-menu",
+   "feature": "mobile nav menu panel",
+   "class": "CR",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "390: click #nav-menu-switch opens #nav-menu-panel with 5 links; Escape closes",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "#nav-menu-panel a",
+     "min": 5
+    }
+   ]
+  },
+  {
+   "id": "chrome-back-to-top",
+   "feature": "back-to-top button",
+   "class": "CR",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "1440: shown after scroll 1500 (>600), click returns scrollY 1500 → 0; hidden < 1024 as on source",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "#back-to-top-btn button",
+     "min": 1
+    }
+   ]
+  }
+ ]
+}

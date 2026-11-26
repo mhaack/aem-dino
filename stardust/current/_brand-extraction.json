@@ -1,0 +1,16 @@
+{
+  "_provenance": {"writtenBy": "stardust:extract", "writtenAt": "2026-11-19T13:43:00Z", "sources": ["_computed-styles.json", "pages/index.json"]},
+  "origins": [{"origin": "https://dino-fakten.de", "role": "primary", "pages": 1}],
+  "logo": {"path": "stardust/current/assets/logo.webp", "source": "img", "selector": "#logo img", "url": "https://dino-fakten.de/_astro/logo.DA7imIqP_Z1y8C0K.webp"},
+  "favicon": {"path": "stardust/current/assets/favicon.png"},
+  "palette": {"background": "oklch(.95 .01 75)", "surface": "#ffffff", "text": "rgba(0,0,0,.9)", "primary": "oklch(.57 .14 75)", "accent": "oklch(.55 .12 75)", "source": "pages/index.json#customProps"},
+  "type": {"heading": "Roboto", "body": "Roboto", "files": [
+    {"path": "stardust/current/assets/fonts/roboto-latin-400-normal.CNwBRw8h.woff2", "weight": 400, "license": "Apache-2.0 (open)"},
+    {"path": "stardust/current/assets/fonts/roboto-latin-500-normal.CkrA1NAy.woff2", "weight": 500, "license": "Apache-2.0 (open)"},
+    {"path": "stardust/current/assets/fonts/roboto-latin-700-normal.DZr4b_KL.woff2", "weight": 700, "license": "Apache-2.0 (open)"}],
+    "scaleAudit": {"kind": "ad-hoc"}},
+  "motifs": {"radius": "8px / 16px", "shadows": [], "gradients": []},
+  "voice": {"heroHeadline": "Mia's Dino-Fakten", "heroLede": "Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.", "heroImage": "https://dino-fakten.de/_astro/hero-banner.Br4D7qVQ_1Ub9EV.webp", "heroMedium": null, "ctas": ["Home", "Alle Dinos", "Dino des Monats"]},
+  "iconFont": null,
+  "systemComponents": [{"name": "site-header", "selector": "#navbar"}, {"name": "site-footer", "selector": "footer area (Impressum / Datenschutz / RSS)"}, {"name": "sidebar", "selector": "#sidebar"}]
+}

@@ -1,0 +1,21 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://dino-fakten.de/
+  shell     1200px  max-width body.transition.enable-banner > div > div.w-full.absolute > div.relative.mx-auto  (tier -2, holds 100% of the text)
+  content    872px  fixed     #main-grid > main.col-span-2.overflow-hidden  (tier 0, holds 100% of the text)
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 1200px #top-row
+  modules  4 sections: capped 808 ×1, 511 ×1 · full-bleed ×2
+  contentMaxWidth 872px (content) · shellMaxWidth 1200px · root #main-grid > main.col-span-2.overflow-hidden
+build  http://localhost:8791/index-proposed.html
+  shell     1200px  max-width body > div.page-body > div.shell  (tier -2, holds 100% of the text)
+  content    872px  fixed     #main-grid > main.main  (tier 0, holds 100% of the text)
+  other    1 capped box(es) outside the section tier (in the JSON) — e.g. 280px #sidebar
+  modules  4 sections: capped 808 ×1, 511 ×1 · full-bleed ×2
+  contentMaxWidth 872px (content) · shellMaxWidth 1200px · root #main-grid > main.main
+rows
+  ✓ wrapper cap: live 872px = build 872px (±20)
+  ⚠ outer shell: live 1200px (body.transition.enable-banner > div > div.w-full.absolute > div.relative.mx-auto) encloses the 872px wrapper cap — informational, no content bound of its own
+  ✓ module 1/4: full-bleed on both
+  ✓ module 2/4: full-bleed on both
+  ✓ module 3/4: 511px = 511px
+  ✓ module 4/4: 808px = 808px
+cap-probe: PASS at 2560 — 0 of 6 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

@@ -1,0 +1,626 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-19T13:52:44.671Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://dino-fakten.de/",
+      "http://localhost:8791/index-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://dino-fakten.de/",
+    "http://localhost:8791/index-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main-grid > main.col-span-2.overflow-hidden",
+      "isBody": false,
+      "leaves": 53,
+      "w2": 872
+    },
+    "origins": [
+      {
+        "kind": "other",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "#top-row",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "shell",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "body.transition.enable-banner > div > div.w-full.absolute > div.relative.mx-auto",
+        "tier": -2,
+        "share": 1,
+        "section": -1,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "other",
+        "px": 280,
+        "via": "max-width",
+        "selector": "#sidebar",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 280,
+        "maxWidth": "280px"
+      },
+      {
+        "kind": "content",
+        "px": 872,
+        "via": "fixed",
+        "selector": "#main-grid > main.col-span-2.overflow-hidden",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 872,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > a.relative.overflow-hidden",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative",
+        "tier": 4,
+        "share": 0.13,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div.w-full.relative > div.w-full.relative > div.flex.items-center > div.flex.items-center",
+        "tier": 6,
+        "share": 0.09,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > a.relative.overflow-hidden",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > a.relative.overflow-hidden",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > a.relative.overflow-hidden",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > a.relative.overflow-hidden",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > a.relative.overflow-hidden",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > a.relative.overflow-hidden",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.transition.flex > div.w-full.relative > a.relative.overflow-hidden",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 808,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.col-span-2.footer > div.flex.items-center",
+        "tier": 3,
+        "share": 0.15,
+        "section": 3,
+        "w1": 808,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#content-wrapper > div.p-3.card-base",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#content-wrapper > div.p-3.card-base",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#content-wrapper > div.transition.flex",
+        "px": 511,
+        "capSelector": "#content-wrapper > div.transition.flex > div.w-full.relative > div.w-full.relative"
+      },
+      {
+        "index": 3,
+        "selector": "#content-wrapper > div.col-span-2.footer",
+        "px": 808,
+        "capSelector": "#content-wrapper > div.col-span-2.footer > div.flex.items-center"
+      }
+    ],
+    "shellMaxWidth": 1200,
+    "contentMaxWidth": 872,
+    "contentFrom": "content",
+    "maxCap": 1200,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 136
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main-grid > main.main",
+      "isBody": false,
+      "leaves": 53,
+      "w2": 872
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "body > div.page-body > div.shell",
+        "tier": -2,
+        "share": 1,
+        "section": -1,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "other",
+        "px": 280,
+        "via": "max-width",
+        "selector": "#sidebar",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 280,
+        "maxWidth": "280px"
+      },
+      {
+        "kind": "content",
+        "px": 872,
+        "via": "fixed",
+        "selector": "#main-grid > main.main",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 872,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > div.post-text",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > a.post-cover",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > div.post-text",
+        "tier": 4,
+        "share": 0.13,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "article.card.post-card > div.post-text > div.post-meta > div.tags",
+        "tier": 6,
+        "share": 0.09,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > a.post-cover",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > div.post-text",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > a.post-cover",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > div.post-text",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > a.post-cover",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > div.post-text",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > a.post-cover",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > div.post-text",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > a.post-cover",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > div.post-text",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > a.post-cover",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > div.post-text",
+        "tier": 4,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.post-list > article.card.post-card > a.post-cover",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 808,
+        "via": "fixed",
+        "selector": "#content-wrapper > div.site-footer > div.footer-inner",
+        "tier": 3,
+        "share": 0.15,
+        "section": 3,
+        "w1": 808,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#content-wrapper > div.card.intro",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#content-wrapper > div.card.section-title",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#content-wrapper > div.post-list",
+        "px": 511,
+        "capSelector": "#content-wrapper > div.post-list > article.card.post-card > div.post-text"
+      },
+      {
+        "index": 3,
+        "selector": "#content-wrapper > div.site-footer",
+        "px": 808,
+        "capSelector": "#content-wrapper > div.site-footer > div.footer-inner"
+      }
+    ],
+    "shellMaxWidth": 1200,
+    "contentMaxWidth": 872,
+    "contentFrom": "content",
+    "maxCap": 1200,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 133
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 872px = build 872px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "outer shell",
+        "detail": "live 1200px (body.transition.enable-banner > div > div.w-full.absolute > div.relative.mx-auto) encloses the 872px wrapper cap — informational, no content bound of its own",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/4",
+        "detail": "511px = 511px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/4",
+        "detail": "808px = 808px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/index-2560/cap-iter.json"
+}

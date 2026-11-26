@@ -1,0 +1,167 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-11-19T15:17:10.141Z",
+  "origin": "https://main--5013c7aa--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "Astro islands (settled DOM)",
+   "id": "cr-client-framework-astro",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × main h1 (min 1)",
+   "thirdParty": "",
+   "ms": 2303,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Astro islands (settled DOM)",
+   "id": "cr-client-framework-astro",
+   "class": "CR",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 1 page(s)",
+   "thirdParty": "",
+   "ms": 2077,
+   "environmentLimit": null
+  },
+  {
+   "feature": "icon fetch from api.iconify.design",
+   "id": "a-unknown-third-party-host-api-iconify-design",
+   "class": "A",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "16 × header svg.icon (min 5)",
+   "thirdParty": "",
+   "ms": 2070,
+   "environmentLimit": null
+  },
+  {
+   "feature": "icon fetch from api.iconify.design",
+   "id": "a-unknown-third-party-host-api-iconify-design",
+   "class": "A",
+   "status": "done",
+   "type": "consent-gate",
+   "pass": true,
+   "detail": "no request to 1 gated host pattern(s) before consent",
+   "thirdParty": "",
+   "ms": 6035,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header search (Pagefind typeahead panel)",
+   "id": "d-first-party-data-file-get-pagefind-pagefind-entry-json",
+   "class": "D",
+   "status": "done",
+   "type": "fetch-json",
+   "pass": true,
+   "detail": "200 · 1 rows · keys columns,data,offset,limit,total,:type",
+   "thirdParty": "",
+   "ms": 2130,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header search (Pagefind typeahead panel)",
+   "id": "d-first-party-data-file-get-pagefind-pagefind-entry-json",
+   "class": "D",
+   "status": "done",
+   "type": "search-query",
+   "pass": false,
+   "detail": "0 results (source 1) · no results · expected \"Dinosaurier-Lexikon\" MISSING · count 0 vs source 1 · top-1 titles differ — source: mia's dino-fakten - mein kleines dinosaurier-lexikon mit allen infos die du schon immer über dino's wissen wolltest. · here: (none)",
+   "thirdParty": "",
+   "ms": 17093,
+   "environmentLimit": null
+  },
+  {
+   "feature": "\"Neueste Dinosaurier\" post cards",
+   "id": "l-listing-candidate-transition-flex-8-cards",
+   "class": "L",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "8 × main .post-list article.post-card (min 8)",
+   "thirdParty": "",
+   "ms": 2064,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Cloudflare Web Analytics beacon",
+   "id": "t-unknown-third-party-host-static-cloudflareinsights-com",
+   "class": "T",
+   "status": "scaffolded-awaiting-owner",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (1 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6271,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Pirsch analytics via p.dino-fakten.de proxy",
+   "id": "t-pirsch-analytics",
+   "class": "T",
+   "status": "scaffolded-awaiting-owner",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (1 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6267,
+   "environmentLimit": null
+  },
+  {
+   "feature": "light / dark / system colour-scheme switch",
+   "id": "chrome-scheme-switch",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "3 × #light-dark-panel button[data-scheme] (min 3)",
+   "thirdParty": "",
+   "ms": 2056,
+   "environmentLimit": null
+  },
+  {
+   "feature": "mobile nav menu panel",
+   "id": "chrome-mobile-menu",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "5 × #nav-menu-panel a (min 5)",
+   "thirdParty": "",
+   "ms": 2041,
+   "environmentLimit": null
+  },
+  {
+   "feature": "back-to-top button",
+   "id": "chrome-back-to-top",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × #back-to-top-btn button (min 1)",
+   "thirdParty": "",
+   "ms": 2044,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (2 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6245,
+   "environmentLimit": null
+  }
+ ]
+}

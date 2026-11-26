@@ -1,0 +1,414 @@
+{
+ "source": "file:///workspace/5013c7aa/stardust/.work/archetype-index/index-schema.html",
+ "width": 1440,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "banner",
+   "items": [],
+   "imgCount": 1,
+   "editableTexts": 0,
+   "repeats": []
+  },
+  {
+   "section": "dino-of-month",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Dino des Monats"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Coelophysis bauri",
+     "href": "/dinos/coelophysis/"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "November 2026"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "categories",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Kategorien"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Dinos 54",
+     "href": "/category/dinos/"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Meeressaurier 1",
+     "href": "/category/meeressaurier/"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Pterosaurier 1",
+     "href": "/category/pterosaurier/"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "A.",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "tag-list",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Tags"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Herbivore 🌿",
+     "href": "/tags/herbivore/"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Jura 🦴",
+     "href": "/tags/jura/"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Karnivore 🥩",
+     "href": "/tags/karnivore/"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Kreide 🦴",
+     "href": "/tags/kreide/"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Omnivore 🍪",
+     "href": "/tags/omnivore/"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Piscivore 🐟",
+     "href": "/tags/piscivore/"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Trias 🦴",
+     "href": "/tags/trias/"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "intro",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Mia's Dino-Fakten"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "post-list",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Neueste Dinosaurier"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Ankylosaurus",
+     "href": "/dinos/ankylosaurus/"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Herbivore 🌿",
+     "href": "/tags/herbivore/"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "/"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Kreide 🦴",
+     "href": "/tags/kreide/"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Der Ankylosaurus ist einer der bekanntesten gepanzerten Dinosaurier. Er lebte vor 70-66 Millionen Jahren, am Ende der Kreidezeit und teilte sich seinen Lebensraum mit berühmten Zeitgenossen wie Tyrannosaurus rex und Triceratops."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Coelophysis",
+     "href": "/dinos/coelophysis/"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Trias 🦴",
+     "href": "/tags/trias/"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "/"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Jura 🦴",
+     "href": "/tags/jura/"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "/"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "Karnivore 🥩",
+     "href": "/tags/karnivore/"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Der Coelophysis ist einer der bekanntesten Dinosaurier aus dem Trias. Um genau zu sein lebte er vor 225-204 Millionen Jahren und war somit Teil zweier Perioden, der Obertrias und der Unterjura. Der Coelophysis war ein relativ kleiner Dinosaurier. Mit seinen bis zu 3m und seinen 20-30kg war er in etwa so groß wie ein kleines Auto und wog nur so viel wie ein 8-jähriges Kind. Der Coelophysis hatte einen sehr biegsamen, s-förmigen Hals, mit dem er schnell nach, am Boden liegenden Reptilien oder vor ihm in der Luft fliegenden Insekten schnappen konnte. Wenn er auf der Jagt nach kleinen Insekten und Reptilien oder auf der Flucht vor größeren Räubern war, konnte er bis zu 48km/h erreichen. Sein langer, dünner Schwanz half ihm dabei das Gleichgewicht zu wahren."
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Chasmosaurus",
+     "href": "/dinos/chasmosaurus/"
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "Herbivore 🌿",
+     "href": "/tags/herbivore/"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "/"
+    },
+    {
+     "role": "cta",
+     "order": 16,
+     "text": "Kreide 🦴",
+     "href": "/tags/kreide/"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "D er Chasmosaurus war ein relativ langsames Herdentier, aber durch sein gigantisches Nackenschild größer und bedeutsamer wirkte. Der Name Chasmosaurus bedeutet “Lochechse” und bezieht sich auf die zwei großen Löcher in seinem Nackenschild. Trotzdem wird er meistens ohne dargestellt. Das Schild diente vermutlich dazu, den Hals und die Schultern vor Angriffen zu schützen oder aber auch um Feinde abzuschrecken und Weibchen anzulocken."
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "Dracorex",
+     "href": "/dinos/dracorex/"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "Herbivore 🌿",
+     "href": "/tags/herbivore/"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "/"
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "Kreide 🦴",
+     "href": "/tags/kreide/"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Dracorex war ein mittelgroßer Herbivore, der vor etwa 66 Millionen Jahren in Nordamerika lebte. Er wurde erstmals von den drei Fossilensammlern Brian Buckmeier und den Brüdern Steve und Pat Saulsbury in der Hell-Creek-Formation im US-Bundesstaat South Dakota entdeckt. Die drei Hobbypaläontologen entschieden, die Fossilien an das Children’s Museum of Indianapolis zu stiften. Der Schädel wurde noch vor der Benennung ausgestellt. Viele der Besucher glaubten einen Drachen vor sich zu haben, was Robert T. Bakker bei der Untersuchung ebenfalls berücksichtigte. Er entschied sich, zu Ehren der Schriftstellerin Joanne K. Rowling, für das nachgestellte Art-Epitheton „hogwartsia“ als eine Hommage an die Drachen in den Harry Potter-Romanen."
+    },
+    {
+     "role": "cta",
+     "order": 23,
+     "text": "Leaellynasaura",
+     "href": "/dinos/leaellynasaura/"
+    },
+    {
+     "role": "cta",
+     "order": 24,
+     "text": "Herbivore 🌿",
+     "href": "/tags/herbivore/"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "/"
+    },
+    {
+     "role": "cta",
+     "order": 26,
+     "text": "Kreide 🦴",
+     "href": "/tags/kreide/"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Der Leaellynasaura war ein kleiner Dinosaurier der in Australien von dem Ehepaar Thomas H. Rich und Patricia Vickers-Rich gefunden wurde. 1989 veröffentlichten sie die wissenschaftliche Erstbeschreibung. Das Ehepaar benannte ihn nach ihrer Tochter Leaellyn Rich."
+    },
+    {
+     "role": "cta",
+     "order": 28,
+     "text": "Nanotyrannus",
+     "href": "/dinos/nanotyrannus/"
+    },
+    {
+     "role": "cta",
+     "order": 29,
+     "text": "Karnivore 🥩",
+     "href": "/tags/karnivore/"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "/"
+    },
+    {
+     "role": "cta",
+     "order": 31,
+     "text": "Kreide 🦴",
+     "href": "/tags/kreide/"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Der Nanotyrannus war ein kleiner Tyrannosaurier, oft wird er als der kleine Bruder vom Tyrannosaurus Rex bezeichnet. Er lebte vor etwa 80 Millionen Jahren während der Kreidezeit im heutigen Nordamerika."
+    },
+    {
+     "role": "cta",
+     "order": 33,
+     "text": "Einiosaurus",
+     "href": "/dinos/einiosaurus/"
+    },
+    {
+     "role": "cta",
+     "order": 34,
+     "text": "Herbivore 🌿",
+     "href": "/tags/herbivore/"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "/"
+    },
+    {
+     "role": "cta",
+     "order": 36,
+     "text": "Kreide 🦴",
+     "href": "/tags/kreide/"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "Der Einiosaurus war ein pflanzenfressender Ceratopsier aus der Familie der Ceratopsidae. Das erste Exemplar wurde 1985 von Jack Horner in Montana gefunden. Die Ausgrabung dauerte mehrere Jahre und es wurde eine komplette, kleine Herde von mindestens 15 Individuen entdeckt. Erst 1994 wurde der Name Einiosaurus procurvicornis erstmalig vom kanadischen Paläontologen Scott Donald Sampson auf der jährlichen Society of Vertebrate Paleontology Konferenz verwendet."
+    },
+    {
+     "role": "cta",
+     "order": 38,
+     "text": "Sinornithosaurus",
+     "href": "/dinos/sinornithosaurus/"
+    },
+    {
+     "role": "cta",
+     "order": 39,
+     "text": "Karnivore 🥩",
+     "href": "/tags/karnivore/"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "/"
+    },
+    {
+     "role": "cta",
+     "order": 41,
+     "text": "Kreide 🦴",
+     "href": "/tags/kreide/"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "Der Sinornithosaurus war ein recht kleiner Dromaeosaurier und hatte wahrscheinlich Federn, ähnlich wie bei dem Microraptor oder dem Archaeopterix. Er war jedoch vermutlich flugunfähig. Der Sinornithosaurus ist einer der bekanntesten Dinosaurier, die eng mit unseren heutigen Vögeln verwand waren."
+    }
+   ],
+   "imgCount": 8,
+   "editableTexts": 17,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.card",
+     "count": 8,
+     "unit": {
+      "headings": 1,
+      "ctas": 3,
+      "imgs": 1,
+      "textRuns": 5
+     },
+     "uniform": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/index-360/vdiff-pub1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3696,
+  "textLen": 3840,
+  "images": [
+   {
+    "src": "hero-banner.Br4D7qVQ_Z9tAG0.webp",
+    "natural": "240x340",
+    "rendered": "360x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo.DA7imIqP_Z1y8C0K.webp",
+    "natural": "239x239",
+    "rendered": "35x35",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "coelophysis_jeff_martz.BqCe0iBP_1wdCit.webp",
+    "natural": "240x126",
+    "rendered": "240x135",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ankylosaurus_udl.DHFGT-31_Z1w6c3Q.webp",
+    "natural": "240x74",
+    "rendered": "332x102",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "coelophysis_jeff_martz.BqCe0iBP_1wdCit.webp",
+    "natural": "240x126",
+    "rendered": "332x174",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "chasmosaurus_in_the_mountains_by_microcosmicecology_d79v90n-pre.2fKWVVab_Z2gDWkT.webp",
+    "natural": "240x310",
+    "rendered": "332x429",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dracorex_bw.C82wj2MC_10KFgW.webp",
+    "natural": "240x179",
+    "rendered": "332x248",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leaellynasaura_1.BDKqozNn_ZeyMpe.webp",
+    "natural": "240x160",
+    "rendered": "332x221",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nanotyrannus-graphic.Bcwi1WCS_ZGqAsH.webp",
+    "natural": "240x135",
+    "rendered": "332x187",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "einiosaurus.CNB844Ba_Z2q3ImN.webp",
+    "natural": "0x0",
+    "rendered": "332x187",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "sinornithosaurus.BYws2kmw_Z1WFqb8.webp",
+    "natural": "0x0",
+    "rendered": "332x191",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Mia's Dino-Fakten",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "fontSize": "26.25px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Neueste Dinosaurier",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "fontSize": "21px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Ankylosaurus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Coelophysis",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Chasmosaurus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Dracorex",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Leaellynasaura",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Nanotyrannus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Einiosaurus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Sinornithosaurus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "text-center",
+    "width": 339,
+    "left": 11
+   },
+   {
+    "sel": "p-3",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "w-full",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "w-full",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "w-full",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "w-full",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "w-full",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "w-full",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "w-full",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "w-full",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4495,
+  "textLen": 4178,
+  "images": [
+   {
+    "src": "media_1b476c502c9ea771c9893b1e31ec513cc91c0bd53.webp?width=750&format=webply&optimize=medium",
+    "natural": "64x64",
+    "rendered": "35x35",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b4b65a3bd28b1098b14c42bd65b92e6995678e67.webp?width=750&format=webply&optimize=medium",
+    "natural": "750x1061",
+    "rendered": "360x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_149e996e174ee20797961a1415e956bd19954f41f.webp?width=750&format=webply&optimize=medium",
+    "natural": "750x395",
+    "rendered": "240x135",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1205f808260b78ead7c7a7dd6fd27890c350b539c.webp?width=750&format=webply&optimize=medium",
+    "natural": "750x231",
+    "rendered": "332x102",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_149e996e174ee20797961a1415e956bd19954f41f.webp?width=750&format=webply&optimize=medium",
+    "natural": "750x395",
+    "rendered": "332x175",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_186bcc270c5ebbd97be94ef525ec8f30569313dc4.webp?width=750&format=webply&optimize=medium",
+    "natural": "750x970",
+    "rendered": "332x429",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_167d041aded8b9df72c305a7e8e6c2454eb328faf.webp?width=750&format=webply&optimize=medium",
+    "natural": "750x559",
+    "rendered": "332x247",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_10c0288fac60f3fb649c5673e76318893ca90f7d5.webp?width=750&format=webply&optimize=medium",
+    "natural": "750x501",
+    "rendered": "332x222",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_10054fcf5f6f245701739a526f5c16ddc146394e5.webp?width=750&format=webply&optimize=medium",
+    "natural": "750x422",
+    "rendered": "332x187",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_19f4d404f0af35e813d597ff0c2351c4e6c4f246f.webp?width=750&format=webply&optimize=medium",
+    "natural": "600x338",
+    "rendered": "332x187",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1f74a2ffc2a9047268c3c55257378f01553c3fdfb.webp?width=750&format=webply&optimize=medium",
+    "natural": "500x288",
+    "rendered": "332x191",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Dino des Monats",
+    "color": "rgb(23, 23, 23)",
+    "fontSize": "15.75px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Kategorien",
+    "color": "rgb(23, 23, 23)",
+    "fontSize": "15.75px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Tags",
+    "color": "rgb(23, 23, 23)",
+    "fontSize": "15.75px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h1",
+    "text": "Mia's Dino-Fakten",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "fontSize": "26.25px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Neueste Dinosaurier",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "fontSize": "21px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Ankylosaurus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Coelophysis",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Chasmosaurus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Dracorex",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Leaellynasaura",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Nanotyrannus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Einiosaurus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Sinornithosaurus",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "banner",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "widget-title",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "dotm-name",
+    "width": 240,
+    "left": 60
+   },
+   {
+    "sel": "widget-title",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "cat",
+    "width": 332,
+    "left": 14
+   },
+   {
+    "sel": "cat",
+    "width": 332,
+    "left": 14
+   },
+   {
+    "sel": "cat",
+    "width": 332,
+    "left": 14
+   },
+   {
+    "sel": "widget-title",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "intro-title",
+    "width": 325,
+    "left": 18
+   },
+   {
+    "sel": "intro-lede",
+    "width": 325,
+    "left": 18
+   },
+   {
+    "sel": "post-title",
+    "width": 318,
+    "left": 21
+   },
+   {
+    "sel": "post-meta",
+    "width": 318,
+    "left": 21
+   }
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+/* banner — home banner image + credit pill; template shell (page grid) for pages with a banner.
+   Values lifted from stardust/prototypes/css/canon.css (Banner) + css/index.css (layout). */
+
+/* ---------- Page shell: the source's .page-body > .shell > .main-grid, on <main> ---------- */
+main:has(.banner) {
+  display: grid;
+  grid-template-columns: 17.5rem auto;
+  grid-template-rows: auto 1fr auto;
+  gap: 1rem;
+  width: 100%;
+  max-width: var(--page-width);
+  margin: calc(30vh - var(--nav-height)) auto 0;
+  padding: 0;
+}
+
+main:has(.banner) > .section,
+main:has(.banner) > .page-footer {
+  position: relative;
+  grid-column: span 2 / span 2;
+  min-width: 0;
+}
+
+/* The banner section stays out of the grid: the banner is positioned on the page */
+main:has(.banner) > .section.banner-container,
+main:has(.banner) > .section.banner-container > .banner-wrapper {
+  display: contents;
+}
+
+/* Main column (intro, listing): every section that is neither banner nor sidebar */
+main:has(.banner) > .section:not(.banner-container, :has(.dino-of-month, .categories, .tag-list)) {
+  grid-row: 1;
+  overflow: hidden;
+}
+
+/* Sidebar: the dino-of-the-month group, then the sticky categories + tags group */
+main:has(.banner) > .section:has(.dino-of-month, .categories, .tag-list) {
+  width: 100%;
+}
+
+main:has(.banner) > .section:has(.categories, .tag-list) {
+  position: sticky;
+  top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+main:has(.banner) > .page-footer {
+  display: block;
+}
+
+main:has(.banner) > .section:has(.categories, .tag-list) > div {
+  width: 100%;
+}
+
+@media (width >= 768px) {
+  main:has(.banner) {
+    padding: 0 1rem;
+  }
+}
+
+@media (width >= 1024px) {
+  main:has(.banner) {
+    margin-top: calc(70vh - var(--nav-height));
+  }
+
+  main:has(.banner) > .section:not(.banner-container, :has(.dino-of-month, .categories, .tag-list)) {
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+  }
+
+  main:has(.banner) > .section:has(.dino-of-month, .categories, .tag-list) {
+    grid-column: 1 / 2;
+    grid-row: 1;
+    align-self: start;
+    max-width: 17.5rem;
+  }
+
+  main:has(.banner) > .section:has(.categories, .tag-list) {
+    grid-row: 2;
+    margin-bottom: 0;
+  }
+
+  /* The source renders the desktop footer inside the main column (margins collapse there) */
+  main:has(.banner) > .page-footer {
+    grid-column: 2 / 3;
+    grid-row: 3;
+    margin-top: -2rem;
+  }
+}
+
+/* ---------- Banner ---------- */
+.banner {
+  position: absolute;
+  top: -30vh;
+  left: 0;
+  width: 100%;
+  height: var(--banner-height);
+  overflow: hidden;
+  transform: translateY(30vh);
+}
+
+.banner .banner-inner {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  transition: opacity .7s var(--ease), transform .7s var(--ease);
+}
+
+.banner .banner-inner.entering {
+  opacity: 0;
+  transform: scale(1.05);
+}
+
+.banner .banner-inner picture {
+  display: block;
+  height: 100%;
+}
+
+.banner .banner-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Credit pill: the source anchors it 3.25rem above the content grid, 1rem in from the shell edge */
+.banner .banner-credit {
+  position: absolute;
+  top: calc(30vh - 3.25rem);
+  right: calc(max(0px, (100% - var(--page-width)) / 2) + 1rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.25rem;
+  padding: 0 .75rem;
+  border-radius: 9999px;
+  background: rgb(0 0 0 / 60%);
+  transition: all .15s var(--ease);
+}
+
+.banner .banner-credit:hover {
+  padding-right: 2.25rem;
+  background: rgb(0 0 0 / 70%);
+}
+
+.banner .banner-credit .icon {
+  margin-right: .25rem;
+  color: rgb(255 255 255 / 75%);
+  font-size: 1rem;
+}
+
+.banner .credit-label p {
+  font-size: .75rem;
+  line-height: 1rem;
+  color: rgb(255 255 255 / 75%);
+}
+
+.banner .banner-credit .out {
+  position: absolute;
+  right: 1.25rem;
+  margin: 0;
+  font-size: .5rem;
+  opacity: 0;
+  color: oklch(75% .14 var(--hue));
+}
+
+.banner .banner-credit:hover .out {
+  opacity: 1;
+}
+
+@media (width >= 1024px) {
+  .banner {
+    height: var(--banner-height-home);
+    transform: translateY(40vh);
+  }
+
+  .banner .banner-inner img {
+    object-position: center 55%;
+  }
+
+  .banner .banner-credit {
+    top: calc(60vh - 3.25rem);
+  }
+}

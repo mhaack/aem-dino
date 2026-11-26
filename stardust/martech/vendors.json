@@ -1,0 +1,23 @@
+{
+ "pages": 1,
+ "vendors": [
+  {
+   "host": "p.dino-fakten.de",
+   "pages": 1,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "dino-fakten.de",
+   "pages": 1,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {},
+ "cspHosts": []
+}

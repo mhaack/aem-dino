@@ -1,0 +1,30 @@
+[live-session] waiting to pace live navigations to dino-fakten.de (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 774 ms
+content-presence @ 1440px (chrome) — origin https://dino-fakten.de/ (docH 3447, 97 items, HTTP 200) vs served https://main--5013c7aa--aemcoder.aem.page/ (docH 3447, 95 items, HTTP 200)
+scope: main.col-span-2.lg:col-span-1 vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/1 | 0/0 | 0/0 | 0/1 | EXTRA LINK |
+| 1 | mia's dino-fakten | 0/1 | 0/0 | 1/1 | 0/1 | EXTRA LINK |
+| 2 | neueste dinosaurier | 0/0 | 0/0 | 0/1 | 0/0 | - |
+| 3 | ankylosaurus | 4/7 | 0/0 | 1/1 | 1/1 | EXTRA LINK |
+| 4 | coelophysis | 5/12 | 0/0 | 1/1 | 1/1 | EXTRA LINK |
+| 5 | chasmosaurus | 4/4 | 0/0 | 1/1 | 1/1 | - |
+| 6 | dracorex | 4/4 | 0/0 | 1/1 | 1/1 | - |
+| 7 | leaellynasaura | 4/4 | 0/0 | 1/1 | 1/1 | - |
+| 8 | nanotyrannus | 4/4 | 0/0 | 1/1 | 1/1 | - |
+| 9 | einiosaurus | 4/4 | 0/0 | 1/1 | 1/1 | - |
+| 10 | sinornithosaurus | 9/9 | 0/0 | 4/4 | 1/1 | - |
+  🟡 EXTRA HEADING: served h3 "dino des monats" (y 646) has no origin heading
+  🟡 EXTRA HEADING: served h3 "kategorien" (y 922) has no origin heading
+  🟡 EXTRA HEADING: served h3 "tags" (y 1126) has no origin heading
+  🟡 EXTRA LINK: "sebastien ecosse" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "coelophysis bauri" served in band "mia's dino-fakten", no origin link or button
+  🟡 EXTRA LINK: "dinos 54" served in band "ankylosaurus", no origin link or button
+  🟡 EXTRA LINK: "meeressaurier 1" served in band "ankylosaurus", no origin link or button
+  🟡 EXTRA LINK: "pterosaurier 1" served in band "ankylosaurus", no origin link or button
+  🟡 EXTRA LINK: "omnivore 🍪" served in band "coelophysis", no origin link or button
+  🟡 EXTRA LINK: "piscivore 🐟" served in band "coelophysis", no origin link or button
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 0 hidden 0 / moved 0 extra 7 / count deltas 0
+Findings: 10 (0 structural 🔴)
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/index-1440/content-presence-pub1.json

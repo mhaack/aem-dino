@@ -1,0 +1,88 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/index-360/diff-iter1.png",
+    "json": "stardust/replica/gates/index-360/pixel-iter1.json",
+    "pct": 3.88,
+    "alignedPct": 2.59,
+    "alignedUsed": true,
+    "totalShift": 59,
+    "steps": [
+      {
+        "y": 1330,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1661,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 1898,
+        "shift": -1,
+        "cumulative": 1
+      },
+      {
+        "y": 2566,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 2803,
+        "shift": -1,
+        "cumulative": 1
+      },
+      {
+        "y": 4119,
+        "shift": 52,
+        "cumulative": 53
+      },
+      {
+        "y": 4216,
+        "shift": 1,
+        "cumulative": 54
+      },
+      {
+        "y": 4762,
+        "shift": -1,
+        "cumulative": 53
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": "offsets: 8 step(s), 59px total — +1px at y=1330, +1px at y=1661, −1px at y=1898, +1px at y=2566, −1px at y=2803, +52px at y=4119, … 2 more (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-11-19T13:45:22.639Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/index-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/clip-iter1.txt"
+    }
+  },
+  "structural": 14,
+  "nothingLost": 0,
+  "at": "2026-11-19T13:46:30.712Z"
+}

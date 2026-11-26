@@ -1,0 +1,40 @@
+{"ts":"2026-11-19T13:33:49Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"extract --prep --dynamics --pages https://dino-fakten.de/ (1 page in scope)"}
+{"ts":"2026-11-19T13:36:46Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"1/1 live (Provenance 1/1); type landing; uncaptured first-level targets: none"}
+{"ts":"2026-11-19T13:36:58Z","skill":"stardust:replica","phase":"preserve-direction","event":"start","detail":"verbatim promotion of current spec; empty register; dynamics triage + martech"}
+{"ts":"2026-11-19T13:39:06Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"verbatim promotion; register empty (pure replica); dynamics 9 rows dispositioned; martech scaffolded, all parts disabled"}
+{"ts":"2026-11-19T13:39:17Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"archetype index (landing) — https://dino-fakten.de/"}
+{"ts":"2026-11-19T13:58:41Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"index (landing) 1440+360 + cap row"}
+{"ts":"2026-11-19T13:58:41Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"index: 1440 pixel 0.00% Δh0 · 360 pixel 0.00% Δh0 · content-diff 0🔴 both · clip 0 · cap-probe PASS@2560 · chrome-parity regions exit 0 (default auto-detect residual accepted) · motion parity 11/6"}
+{"ts":"2026-11-19T13:58:41Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"1 archetype (index/landing) gated at 1440+360: pixel 0.00%, Δh 0, cap PASS; approved hands-off"}
+{"ts":"2026-11-19T13:59:25Z","skill":"stardust:replica","phase":"handoff","event":"start","detail":"Phase 5: migrate (archetype only) → deploy → rollout C-deliver; publish decided"}
+{"ts":"2026-11-19T13:59:46Z","skill":"stardust:migrate","phase":"plan","event":"start","detail":"1 page in scope (index, archetype)"}
+{"ts":"2026-11-19T13:59:50Z","skill":"stardust:migrate","phase":"plan","event":"end","detail":"1 page: index archetype (branch A), 0 siblings"}
+{"ts":"2026-11-19T13:59:50Z","skill":"stardust:migrate","phase":"render","event":"start","detail":"render index (archetype)"}
+{"ts":"2026-11-19T14:00:03Z","skill":"stardust:migrate","phase":"render","event":"end","detail":"rendered 1, unchanged 0, refused 0, passthrough 0"}
+{"ts":"2026-11-19T14:00:09Z","skill":"stardust:migrate","phase":"state-and-report","event":"start","detail":"advance index to migrated"}
+{"ts":"2026-11-19T14:00:09Z","skill":"stardust:migrate","phase":"state-and-report","event":"end","detail":"1/1 migrated (archetype)"}
+{"ts":"2026-11-19T14:00:20Z","skill":"stardust:rollout","phase":"A-inventory","event":"start","detail":"inventory migrated tree"}
+{"ts":"2026-11-19T14:00:27Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"1 page, 1 template (index)","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-11-19T14:00:27Z","skill":"stardust:rollout","phase":"B-block","event":"start","detail":"block dedup + plan"}
+{"ts":"2026-11-19T14:00:31Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"6 distinct blocks, 1 page; plan: index converts all","artifact":"stardust/rollout/plan.json"}
+{"ts":"2026-11-19T14:00:36Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"start","detail":"re-verify dynamic surface against fresh evidence"}
+{"ts":"2026-11-19T14:01:01Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"end","detail":"fresh detect 5 findings ⊂ 9 curated rows; no new surface"}
+{"ts":"2026-11-19T14:01:22Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"units: foundation, archetype index, cluster landing, gate-all, final"}
+{"ts":"2026-11-19T15:08:55Z","skill":"stardust:rollout","phase":"C-deliver","event":"end","detail":"1/1 page live; gate-all 1440+360 PASS; foundation requests applied at C-final"}
+{"ts":"2026-11-19T15:09:06Z","skill":"stardust:rollout","phase":"D-site","event":"start","detail":"sitemap, robots, redirects, root"}
+{"ts":"2026-11-19T15:09:18Z","skill":"stardust:rollout","phase":"D-site","event":"end","detail":"sitemap served 1 = assembled 1; redirects: 0 rows needed; / 200","artifact":"stardust/rollout/site/sitemap.xml"}
+{"ts":"2026-11-19T15:09:26Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"start","detail":"search widget over query-index; martech + parity checks"}
+{"ts":"2026-11-19T15:18:54Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"end","detail":"parity 9 rows; dynamics-check preview 13/13, live 12/13 (stale CDN scripts.js, re-run pending); query-index live","artifact":"stardust/dynamics/parity.json"}
+{"ts":"2026-11-19T15:19:03Z","skill":"stardust:rollout","phase":"E-full-site","event":"start","detail":"verify.mjs on live"}
+{"ts":"2026-11-19T15:19:10Z","skill":"stardust:rollout","phase":"E-full-site","event":"end","detail":"1/1 verified on live; gate rows PASS 1440/360"}
+{"ts":"2026-11-19T15:19:10Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"start","detail":"localize-links + href audit"}
+{"ts":"2026-11-19T15:19:55Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"end","detail":"29 hrefs: 0 internal 404; out-of-scope targets repointed to source (nav/footer re-published)"}
+{"ts":"2026-11-19T15:19:55Z","skill":"stardust:rollout","phase":"F-optimize","event":"start","detail":"optimize on live"}
+{"ts":"2026-11-19T15:20:01Z","skill":"stardust:rollout","phase":"F-optimize","event":"end","detail":"health 100/100; open P1 0/P2 0/P3 0; 2 source-parity notes","artifact":"stardust/rollout/optimize/scorecard.json"}
+{"ts":"2026-11-19T15:20:01Z","skill":"stardust:rollout","phase":"G-aem","event":"start","detail":"autofix dry-run"}
+{"ts":"2026-11-19T15:20:04Z","skill":"stardust:rollout","phase":"G-aem","event":"end","detail":"0 candidates"}
+{"ts":"2026-11-19T15:20:04Z","skill":"stardust:rollout","phase":"H-report","event":"start","detail":"summary + learnings"}
+{"ts":"2026-11-19T15:20:11Z","skill":"stardust:rollout","phase":"H-report","event":"end","detail":"1/1 verified live; 6 blocks; health 100; gate 1440 0.15% / 360 0.88%","artifact":"stardust/learnings.md"}
+{"ts":"2026-11-19T15:20:11Z","skill":"stardust:rollout","phase":"I-dashboard","event":"start","detail":"dashboard"}
+{"ts":"2026-11-19T15:20:14Z","skill":"stardust:rollout","phase":"I-dashboard","event":"end","detail":"dashboard written","artifact":"stardust/rollout/dashboard/index.html"}
+{"ts":"2026-11-19T15:20:31Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"1 page delivered; published-origin gate PASS 1440 0.15% / 360 0.88%; done-check complete","artifact":"stardust/rollout/"}

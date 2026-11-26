@@ -1,0 +1,9 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://dino-fakten.de/ (live side from cache stardust/replica/gates/index-1440/chrome-live-regions.json, probed 2026-11-19T13:47:59.339Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: ✓ parity — 14 paired of 14/14 texts, 13/13 icons
+
+■ footer: ✓ parity — 8 paired of 8/8 texts, 0/0 icons
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

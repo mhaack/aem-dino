@@ -1,0 +1,4 @@
+clip-probe https://main--5013c7aa--aemcoder.aem.page/ @ 360px — docH 4765, 75 text nodes, 54 controls (HTTP 200, chrome)
+  (none)
+Clipped: 0 (text clipped 0, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 8, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/index-360/clip-pub2.json

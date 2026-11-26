@@ -1,0 +1,5 @@
+{
+  "accepted": [
+    { "probe": "chrome-parity", "kind": "ICON", "root": "header", "reason": "Same Material Symbols glyphs lifted verbatim from the source; the source encodes repeats as <symbol>/<use> (signature 'viewBox=- paths=0/1'), the build inlines each path. Only the markup signature differs on icons hidden in the closed menu panel at 360 (0x0, no pixels to compare); visible icons pair by pixels." }
+  ]
+}

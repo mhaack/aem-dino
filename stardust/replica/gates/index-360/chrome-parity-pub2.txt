@@ -1,0 +1,93 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://dino-fakten.de/ (live side from cache stardust/replica/gates/index-360/chrome-live.json, probed 2026-11-19T13:46:25.801Z — delete the file to re-probe)
+  build: https://main--5013c7aa--aemcoder.aem.page/
+
+■ header: 82 delta(s) — 6 paired of 78/6 texts, 48/12 icons
+  (live has no <header>: auto-detected div — pass --region header=<liveSel>|<buildSel> to override)
+  MISSING      "sebastien ecosse"  live <div> "sebastien ecosse" has no build element with the same text
+  MISSING      "Dino des Monats"  live <h3> "Dino des Monats" has no build element with the same text
+  MISSING      "Coelophysis bauri"  live <p> "Coelophysis bauri" has no build element with the same text
+  MISSING      "November 2026"  live <span> "November 2026" has no build element with the same text
+  MISSING      "Kategorien"  live <h3> "Kategorien" has no build element with the same text
+  MISSING      "Dinos"  live <div> "Dinos" has no build element with the same text
+  MISSING      "54"  live <div> "54" has no build element with the same text
+  MISSING      "Meeressaurier"  live <div> "Meeressaurier" has no build element with the same text
+  MISSING      "1"  live <div> "1" has no build element with the same text
+  MISSING      "Pterosaurier"  live <div> "Pterosaurier" has no build element with the same text
+  MISSING      "1"  live <div> "1" has no build element with the same text
+  MISSING      "Tags"  live <h3> "Tags" has no build element with the same text
+  MISSING      "Herbivore 🌿"  live <a> "Herbivore 🌿" has no build element with the same text
+  MISSING      "Jura 🦴"  live <a> "Jura 🦴" has no build element with the same text
+  MISSING      "Karnivore 🥩"  live <a> "Karnivore 🥩" has no build element with the same text
+  MISSING      "Kreide 🦴"  live <a> "Kreide 🦴" has no build element with the same text
+  MISSING      "Omnivore 🍪"  live <a> "Omnivore 🍪" has no build element with the same text
+  MISSING      "Piscivore 🐟"  live <a> "Piscivore 🐟" has no build element with the same text
+  MISSING      "Trias 🦴"  live <a> "Trias 🦴" has no build element with the same text
+  MISSING      "Mia's Dino-Fakten"  live <h1> "Mia's Dino-Fakten" has no build element with the same text
+  MISSING      "Mein kleines Dinosaurier-Lexikon mit all"  live <div> "Mein kleines Dinosaurier-Lexikon mit allen Infos" has no build element with the same text
+  MISSING      "Neueste Dinosaurier"  live <h2> "Neueste Dinosaurier" has no build element with the same text
+  MISSING      "Ankylosaurus"  live <a> "Ankylosaurus" has no build element with the same text
+  MISSING      "Herbivore 🌿"  live <a> "Herbivore 🌿" has no build element with the same text
+  MISSING      "/"  live <div> "/" has no build element with the same text
+  MISSING      "Kreide 🦴"  live <a> "Kreide 🦴" has no build element with the same text
+  MISSING      "Der Ankylosaurus ist einer der bekanntes"  live <div> "Der Ankylosaurus ist einer der bekanntesten gepa" has no build element with the same text
+  MISSING      "Coelophysis"  live <a> "Coelophysis" has no build element with the same text
+  MISSING      "Trias 🦴"  live <a> "Trias 🦴" has no build element with the same text
+  MISSING      "/"  live <div> "/" has no build element with the same text
+  MISSING      "Jura 🦴"  live <a> "Jura 🦴" has no build element with the same text
+  MISSING      "/"  live <div> "/" has no build element with the same text
+  MISSING      "Karnivore 🥩"  live <a> "Karnivore 🥩" has no build element with the same text
+  MISSING      "Der Coelophysis ist einer der bekanntest"  live <div> "Der Coelophysis ist einer der bekanntesten Dinos" has no build element with the same text
+  MISSING      "Chasmosaurus"  live <a> "Chasmosaurus" has no build element with the same text
+  MISSING      "Herbivore 🌿"  live <a> "Herbivore 🌿" has no build element with the same text
+  MISSING      "/"  live <div> "/" has no build element with the same text
+  MISSING      "Kreide 🦴"  live <a> "Kreide 🦴" has no build element with the same text
+  MISSING      "D er Chasmosaurus war ein relativ langsa"  live <div> "D er Chasmosaurus war ein relativ langsames Herd" has no build element with the same text
+  MISSING      "Dracorex"  live <a> "Dracorex" has no build element with the same text
+  MISSING      "Herbivore 🌿"  live <a> "Herbivore 🌿" has no build element with the same text
+  MISSING      "/"  live <div> "/" has no build element with the same text
+  MISSING      "Kreide 🦴"  live <a> "Kreide 🦴" has no build element with the same text
+  MISSING      "Dracorex war ein mittelgroßer Herbivore,"  live <div> "Dracorex war ein mittelgroßer Herbivore, der vor" has no build element with the same text
+  MISSING      "Leaellynasaura"  live <a> "Leaellynasaura" has no build element with the same text
+  MISSING      "Herbivore 🌿"  live <a> "Herbivore 🌿" has no build element with the same text
+  MISSING      "/"  live <div> "/" has no build element with the same text
+  MISSING      "Kreide 🦴"  live <a> "Kreide 🦴" has no build element with the same text
+  MISSING      "Der Leaellynasaura war ein kleiner Dinos"  live <div> "Der Leaellynasaura war ein kleiner Dinosaurier d" has no build element with the same text
+  MISSING      "Nanotyrannus"  live <a> "Nanotyrannus" has no build element with the same text
+  MISSING      "Karnivore 🥩"  live <a> "Karnivore 🥩" has no build element with the same text
+  MISSING      "/"  live <div> "/" has no build element with the same text
+  MISSING      "Kreide 🦴"  live <a> "Kreide 🦴" has no build element with the same text
+  MISSING      "Der Nanotyrannus war ein kleiner Tyranno"  live <div> "Der Nanotyrannus war ein kleiner Tyrannosaurier," has no build element with the same text
+  MISSING      "Einiosaurus"  live <a> "Einiosaurus" has no build element with the same text
+  MISSING      "Herbivore 🌿"  live <a> "Herbivore 🌿" has no build element with the same text
+  MISSING      "/"  live <div> "/" has no build element with the same text
+  MISSING      "Kreide 🦴"  live <a> "Kreide 🦴" has no build element with the same text
+  MISSING      "Der Einiosaurus war ein pflanzenfressend"  live <div> "Der Einiosaurus war ein pflanzenfressender Cerat" has no build element with the same text
+  MISSING      "Sinornithosaurus"  live <a> "Sinornithosaurus" has no build element with the same text
+  MISSING      "Karnivore 🥩"  live <a> "Karnivore 🥩" has no build element with the same text
+  MISSING      "/"  live <div> "/" has no build element with the same text
+  MISSING      "Kreide 🦴"  live <a> "Kreide 🦴" has no build element with the same text
+  MISSING      "Der Sinornithosaurus war ein recht klein"  live <div> "Der Sinornithosaurus war ein recht kleiner Droma" has no build element with the same text
+  MISSING      "© 2024 Mia's Dino-Fakten. All Rights Res"  live <div> "© 2024 Mia's Dino-Fakten. All Rights Reserved." has no build element with the same text
+  MISSING      "/ /"  live <div> "/ /" has no build element with the same text
+  MISSING      "Impressum"  live <a> "Impressum" has no build element with the same text
+  MISSING      "Datenschutz"  live <a> "Datenschutz" has no build element with the same text
+  MISSING      "RSS"  live <a> "RSS" has no build element with the same text
+  MISSING      "Powered by &"  live <div> "Powered by &" has no build element with the same text
+  MISSING      "Astro"  live <a> "Astro" has no build element with the same text
+  MISSING      "Fuwari"  live <a> "Fuwari" has no build element with the same text
+  ICONS        48 live vs 12 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+  ICON         icon #0: Δw -325px (360→35); Δh -280px (315→35); signature "hero-banner.Br4D7qVQ_Z9tAG0.webp" → "media_1b476c502c9ea771c9893b1e31ec513cc9"
+  ICON         "Mia's Dino-Fakten"  icon #1 near "Mia's Dino-Fakten": Δw -17px (35→18); Δh -17px (35→18); signature "logo.DA7imIqP_Z1y8C0K.webp" → "viewBox=0 0 24 24 paths=1"
+  ICON         "Search Panel"  icon #2 near "Search Panel": signature "viewBox=0 0 24 24 paths=0" → "viewBox=0 0 24 24 paths=1"
+  ICON         icon #3: signature "viewBox=- paths=1" → "viewBox=0 0 24 24 paths=1"
+  ICON         "Menu"  icon #7 near "Menu": signature "viewBox=- paths=1" → "viewBox=0 0 24 24 paths=1"
+  ICON         "Home"  icon #8 near "Home": signature "viewBox=- paths=1" → "viewBox=0 0 24 24 paths=1"
+  ICON         "Alle Dinos"  icon #9 near "Alle Dinos": signature "viewBox=0 0 24 24 paths=0" → "viewBox=0 0 24 24 paths=1"
+  ICON         "Dino des Monats"  icon #10 near "Dino des Monats": signature "viewBox=0 0 24 24 paths=0" → "viewBox=0 0 24 24 paths=1"
+  ICON         "Fundorte"  icon #11 near "Fundorte": signature "viewBox=0 0 24 24 paths=0" → "viewBox=0 0 24 24 paths=1"
+
+■ footer: 1 delta(s)
+  REGION       live: no element matches "footer" — pass --region footer=<liveSel>|<buildSel>
+
+✗ 83 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

@@ -1,20 +1,32 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/* Footer chrome — template-slotted from the prototype's .site-footer (canon.css § Footer).
+   Scoped on the emitted root class so it still applies when a layout block hosts it
+   (main [data-footer-slot], see footer.js). */
+.site-footer .footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 2.5rem 2rem;
+  padding: 1.5rem;
+  border-top: 1px dashed var(--dash);
+  color: var(--list-fg);
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+.site-footer p {
+  font-size: .875rem;
+  line-height: 1.25rem;
 }
 
-footer .footer p {
-  margin: 0;
+.site-footer a {
+  position: relative;
+  margin: -.25rem;
+  padding: .25rem;
+  border-radius: .375rem;
+  color: var(--primary);
+  font-weight: 500;
+  transition: background-color .15s var(--ease);
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
-  }
+.site-footer a:hover {
+  background: var(--btn-plain-bg-hover);
 }

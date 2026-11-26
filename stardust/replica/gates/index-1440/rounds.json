@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-19T13:46:33.200Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-19T13:49:48.123Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-19T13:50:35.979Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-11-19T13:57:38.955Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "Instrument defect: stardust/replica/gates/index-1440/chrome-parity-iter3.txt — gate.sh's chrome-parity auto-detects the live header as the page-wide wrapper div (live has no <header>), so every page text reads MISSING; region-scoped run stardust/replica/gates/index-1440/chrome-parity-regions.txt (header=#top-row, footer) exits 0. content-diff reds in iter3 were icon-encoding only (symbol/use), fixed.",
+          "at": "2026-11-19T13:57:00.552Z",
+          "counted": 3
+        },
+        {
+          "decision": "accept-residual",
+          "reason": "Only residual is gate.sh's default-region chrome-parity (chrome-parity-iter4.txt): live has no <header>, so its header is auto-detected as the page-wide wrapper div and all page text reads MISSING. Region-scoped parity (chrome-parity-regions.txt, header=#top-row, footer) exits 0. Pixel 0.00%, height delta 0, content-diff 0 red / 0 nothing-lost, clip 0, overflow ok, cap-probe PASS.",
+          "at": "2026-11-19T13:57:47.451Z",
+          "counted": 4
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-19T14-35-10-630Z",
+          "at": "2026-11-19T14:35:10.630Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-19T14-39-46-575Z",
+          "at": "2026-11-19T14:39:46.576Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-19T14-47-43-763Z",
+          "at": "2026-11-19T14:47:43.764Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-19T14-55-19-758Z",
+          "at": "2026-11-19T14:55:19.759Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "pub1",
+          "at": "2026-11-19T14:41:09.096Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "pub2",
+          "at": "2026-11-19T14:45:11.777Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

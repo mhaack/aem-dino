@@ -1,0 +1,2251 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-19T13:34:42.908Z",
+    "script": "style-census.mjs",
+    "readArtifacts": [
+      "https://dino-fakten.de/"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "userAgent": "browser-default",
+    "synthesizedInputs": [],
+    "failed": []
+  },
+  "pages": {
+    "https://dino-fakten.de/": {
+      "360": {
+        "title": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 413,
+          "visible": 239
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "Dino des Monats",
+            "selector": "#sidebar > div:nth-of-type(1) > widget-layout > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "15.75px",
+            "fontWeight": "700",
+            "lineHeight": "24.5px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(23, 23, 23)"
+          },
+          {
+            "tag": "h3",
+            "text": "Kategorien",
+            "selector": "#sidebar-sticky > widget-layout:nth-of-type(1) > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "15.75px",
+            "fontWeight": "700",
+            "lineHeight": "24.5px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(23, 23, 23)"
+          },
+          {
+            "tag": "h3",
+            "text": "Tags",
+            "selector": "#sidebar-sticky > widget-layout:nth-of-type(2) > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "15.75px",
+            "fontWeight": "700",
+            "lineHeight": "24.5px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(23, 23, 23)"
+          },
+          {
+            "tag": "h1",
+            "text": "Mia's Dino-Fakten",
+            "selector": "#content-wrapper > div:nth-of-type(1) > div > h1",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "26.25px",
+            "fontWeight": "700",
+            "lineHeight": "31.5px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgba(0, 0, 0, 0.9)"
+          },
+          {
+            "tag": "h2",
+            "text": "Neueste Dinosaurier",
+            "selector": "#content-wrapper > div:nth-of-type(2) > h2",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "21px",
+            "fontWeight": "700",
+            "lineHeight": "28px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgba(0, 0, 0, 0.9)"
+          },
+          {
+            "tag": "h3",
+            "text": "Ankylosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Coelophysis",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Chasmosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(3) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Dracorex",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(4) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Leaellynasaura",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(5) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Nanotyrannus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(6) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Einiosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(7) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Sinornithosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(8) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [],
+        "buttons": [
+          {
+            "text": "sebastien ecosse",
+            "selector": "#banner-credit",
+            "count": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0.6)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "9999px",
+            "padding": "0px 10.5px",
+            "border": "0px solid rgb(229, 231, 235)",
+            "borderColor": "rgb(229, 231, 235)",
+            "boxShadow": "none",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0.7)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Herbivore 🌿",
+            "selector": "#tags > div > a:nth-of-type(1)",
+            "count": 7,
+            "backgroundColor": "oklch(0.97 0.025 75)",
+            "color": "oklch(0.55 0.12 75)",
+            "borderRadius": "7px",
+            "padding": "0px 10.5px",
+            "border": "0px solid rgb(229, 231, 235)",
+            "borderColor": "rgb(229, 231, 235)",
+            "boxShadow": "none",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "12.25px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "oklch(0.9 0.05 75)",
+              "color": "oklch(0.55 0.12 75)",
+              "borderColor": "rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "links": [
+          {
+            "text": "Ankylosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3 > a",
+            "count": 8,
+            "color": "rgba(0, 0, 0, 0.9)",
+            "textDecoration": "none",
+            "fontWeight": "700",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "oklch(0.57 0.14 75)",
+              "borderColor": "rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Herbivore 🌿",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 17,
+            "color": "rgb(115, 115, 115)",
+            "textDecoration": "none",
+            "fontWeight": "500",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "oklch(0.57 0.14 75)",
+              "borderColor": "rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 0,
+              "y": 270,
+              "w": 360,
+              "h": 3695
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#content-wrapper",
+            "rect": {
+              "x": 0,
+              "y": 270,
+              "w": 360,
+              "h": 3681
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "5.25px",
+            "count": 30,
+            "area": 45388,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(1)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "7px",
+            "count": 24,
+            "area": 159489,
+            "sources": [
+              "#navbar > div > a",
+              "#search-switch",
+              "#scheme-switch"
+            ]
+          },
+          {
+            "value": "10.5px",
+            "count": 17,
+            "area": 1166815,
+            "sources": [
+              "#search-bar-inside",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > a > div:nth-of-type(1)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > a > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "14px",
+            "count": 14,
+            "area": 2770965,
+            "sources": [
+              "#sidebar > div:nth-of-type(1) > widget-layout",
+              "#sidebar-sticky > widget-layout:nth-of-type(1)",
+              "#sidebar-sticky > widget-layout:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "9999px",
+            "count": 2,
+            "area": 3901,
+            "sources": [
+              "#banner-credit",
+              "#content-wrapper > div:nth-of-type(1) > div > div:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "0px 0px 14px 14px",
+            "count": 1,
+            "area": 22680,
+            "sources": [
+              "#navbar > div"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [],
+        "bgColors": [
+          {
+            "value": "oklch(0.97 0.025 75)",
+            "count": 18,
+            "area": 24156,
+            "sources": [
+              "#categories > a:nth-of-type(1) > button > div > div:nth-of-type(2)",
+              "#categories > a:nth-of-type(2) > button > div > div:nth-of-type(2)",
+              "#categories > a:nth-of-type(3) > button > div > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 15,
+            "area": 2793645,
+            "sources": [
+              "#navbar > div",
+              "#sidebar > div:nth-of-type(1) > widget-layout",
+              "#sidebar-sticky > widget-layout:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "oklch(0.95 0.01 75)",
+            "count": 1,
+            "area": 324000,
+            "sources": [
+              ""
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.04)",
+            "count": 1,
+            "area": 12243,
+            "sources": [
+              "#search-bar-inside"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.6)",
+            "count": 1,
+            "area": 3778,
+            "sources": [
+              "#banner-credit"
+            ]
+          },
+          {
+            "value": "oklch(0.57 0.14 75)",
+            "count": 1,
+            "area": 123,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(1) > div > div:nth-of-type(1)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(115, 115, 115)",
+            "count": 18,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(1) > div > div:nth-of-type(2)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.75)",
+            "count": 13,
+            "sources": [
+              "#nav-menu-panel > a:nth-of-type(1) > div",
+              "#nav-menu-panel > a:nth-of-type(2) > div",
+              "#nav-menu-panel > a:nth-of-type(3) > div"
+            ]
+          },
+          {
+            "value": "oklch(0.55 0.12 75)",
+            "count": 10,
+            "sources": [
+              "#categories > a:nth-of-type(1) > button > div > div:nth-of-type(2)",
+              "#categories > a:nth-of-type(2) > button > div > div:nth-of-type(2)",
+              "#categories > a:nth-of-type(3) > button > div > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.9)",
+            "count": 10,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(1) > div > h1",
+              "#content-wrapper > div:nth-of-type(2) > h2",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3 > a"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.2)",
+            "count": 9,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "oklch(0.57 0.14 75)",
+            "count": 6,
+            "sources": [
+              "#navbar > div > a > div",
+              "#main-grid > div:nth-of-type(2) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+              "#main-grid > div:nth-of-type(2) > div > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(64, 64, 64)",
+            "count": 6,
+            "sources": [
+              "#categories > a:nth-of-type(1) > button > div > div:nth-of-type(1)",
+              "#categories > a:nth-of-type(2) > button > div > div:nth-of-type(1)",
+              "#categories > a:nth-of-type(3) > button > div > div:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(23, 23, 23)",
+            "count": 3,
+            "sources": [
+              "#sidebar > div:nth-of-type(1) > widget-layout > h3",
+              "#sidebar-sticky > widget-layout:nth-of-type(1) > h3",
+              "#sidebar-sticky > widget-layout:nth-of-type(2) > h3"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 1,
+            "sources": [
+              "#dotm > div > a > p"
+            ]
+          },
+          {
+            "value": "rgb(82, 82, 82)",
+            "count": 1,
+            "sources": [
+              "#dotm > div > span"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.75)",
+            "count": 1,
+            "sources": [
+              "#banner-credit > div"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgba(0, 0, 0, 0.1)",
+            "count": 8,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(3)"
+            ]
+          }
+        ],
+        "customProps": {
+          "--radius-large": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--banner-height-home": {
+            "declared": "65vh",
+            "computed": "65vh"
+          },
+          "--banner-height": {
+            "declared": "35vh",
+            "computed": "35vh"
+          },
+          "--primary": {
+            "declared": "#277bc6",
+            "computed": "oklch(.57 .14 75)"
+          },
+          "--page-bg": {
+            "declared": "#eaeff5",
+            "computed": "oklch(.95 .01 75)"
+          },
+          "--card-bg": {
+            "declared": "white",
+            "computed": "white"
+          },
+          "--btn-content": {
+            "declared": "#3275b4",
+            "computed": "oklch(.55 .12 75)"
+          },
+          "--btn-regular-bg": {
+            "declared": "#e9f7ff",
+            "computed": "oklch(.97 .025 75)"
+          },
+          "--btn-regular-bg-hover": {
+            "declared": "#c6e1ff",
+            "computed": "oklch(.9 .05 75)"
+          },
+          "--btn-regular-bg-active": {
+            "declared": "#a6d2ff",
+            "computed": "oklch(.85 .08 75)"
+          },
+          "--btn-plain-bg-hover": {
+            "declared": "#e2f0ff",
+            "computed": "oklch(.95 .025 75)"
+          },
+          "--btn-plain-bg-active": {
+            "declared": "#f4f9ff",
+            "computed": "oklch(.98 .01 75)"
+          },
+          "--btn-card-bg-hover": {
+            "declared": "#f6f9fc",
+            "computed": "oklch(.98 .005 75)"
+          },
+          "--btn-card-bg-active": {
+            "declared": "#d0e0f2",
+            "computed": "oklch(.9 .03 75)"
+          },
+          "--enter-btn-bg": {
+            "declared": "var(--btn-regular-bg)",
+            "computed": "oklch(.97 .025 75)"
+          },
+          "--enter-btn-bg-hover": {
+            "declared": "var(--btn-regular-bg-hover)",
+            "computed": "oklch(.9 .05 75)"
+          },
+          "--enter-btn-bg-active": {
+            "declared": "var(--btn-regular-bg-active)",
+            "computed": "oklch(.85 .08 75)"
+          },
+          "--deep-text": {
+            "declared": "#1a222b",
+            "computed": "oklch(.25 .02 75)"
+          },
+          "--title-active": {
+            "declared": "#4f84ba",
+            "computed": "oklch(.6 .1 75)"
+          },
+          "--line-divider": {
+            "declared": "rgba(0,0,0,.08)",
+            "computed": "rgba(0,0,0,.08)"
+          },
+          "--line-color": {
+            "declared": "rgba(0,0,0,.1)",
+            "computed": "rgba(0,0,0,.1)"
+          },
+          "--meta-divider": {
+            "declared": "rgba(0,0,0,.2)",
+            "computed": "rgba(0,0,0,.2)"
+          },
+          "--inline-code-bg": {
+            "declared": "var(--btn-regular-bg)",
+            "computed": "oklch(.97 .025 75)"
+          },
+          "--inline-code-color": {
+            "declared": "var(--btn-content)",
+            "computed": "oklch(.55 .12 75)"
+          },
+          "--selection-bg": {
+            "declared": "#c6e1ff",
+            "computed": "oklch(.9 .05 75)"
+          },
+          "--codeblock-selection": {
+            "declared": "#224a71",
+            "computed": "oklch(.4 .08 75)"
+          },
+          "--codeblock-bg": {
+            "declared": "#11171d",
+            "computed": "oklch(.2 .015 75)"
+          },
+          "--license-block-bg": {
+            "declared": "rgba(0,0,0,.03)",
+            "computed": "rgba(0,0,0,.03)"
+          },
+          "--link-underline": {
+            "declared": "#d4ebff",
+            "computed": "oklch(.93 .04 75)"
+          },
+          "--link-hover": {
+            "declared": "#e2f0ff",
+            "computed": "oklch(.95 .025 75)"
+          },
+          "--link-active": {
+            "declared": "#c6e1ff",
+            "computed": "oklch(.9 .05 75)"
+          },
+          "--float-panel-bg": {
+            "declared": "white",
+            "computed": "white"
+          },
+          "--color-selection-bar": {
+            "declared": "linear-gradient(to right, oklch(.8 .1 0), oklch(.8 .1 30), oklch(.8 .1 60), oklch(.8 .1 90), oklch(.8 .1 120), oklch(.8 .1 150), oklch(.8 .1 180), oklch(.8 .1 210), oklch(.8 .1 240), oklch(.8 .1 270), oklch(.8 .1 300), oklch(.8 .1 330), oklch(.8 .1 360))",
+            "computed": "linear-gradient(to right, oklch(.8 .1 0), oklch(.8 .1 30), oklch(.8 .1 60), oklch(.8 .1 90), oklch(.8 .1 120), oklch(.8 .1 150), oklch(.8 .1 180), oklch(.8 .1 210), oklch(.8 .1 240), oklch(.8 .1 270), oklch(.8 .1 300), oklch(.8 .1 330), oklch(.8 .1 360))"
+          },
+          "--display-light-icon": {
+            "declared": "1",
+            "computed": "1"
+          },
+          "--display-dark-icon": {
+            "declared": "0",
+            "computed": "0"
+          },
+          "--admonitions-color-tip": {
+            "declared": "#53a3f2",
+            "computed": "oklch(.7 .14 180)"
+          },
+          "--admonitions-color-note": {
+            "declared": "#53a3f2",
+            "computed": "oklch(.7 .14 250)"
+          },
+          "--admonitions-color-important": {
+            "declared": "#53a3f2",
+            "computed": "oklch(.7 .14 310)"
+          },
+          "--admonitions-color-warning": {
+            "declared": "#53a3f2",
+            "computed": "oklch(.7 .14 60)"
+          },
+          "--admonitions-color-caution": {
+            "declared": "#0081f1",
+            "computed": "oklch(.6 .2 25)"
+          },
+          "--hue": {
+            "declared": "75",
+            "computed": "75"
+          },
+          "--page-width": {
+            "declared": "75rem",
+            "computed": "75rem"
+          },
+          "--configHue": {
+            "declared": "75",
+            "computed": "75"
+          }
+        },
+        "fonts": [
+          {
+            "family": "Roboto",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "500",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://dino-fakten.de/"
+      },
+      "1440": {
+        "title": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 413,
+          "visible": 252
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "Dino des Monats",
+            "selector": "#sidebar > div:nth-of-type(1) > widget-layout > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "28px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(23, 23, 23)"
+          },
+          {
+            "tag": "h3",
+            "text": "Kategorien",
+            "selector": "#sidebar-sticky > widget-layout:nth-of-type(1) > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "28px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(23, 23, 23)"
+          },
+          {
+            "tag": "h3",
+            "text": "Tags",
+            "selector": "#sidebar-sticky > widget-layout:nth-of-type(2) > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "28px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(23, 23, 23)"
+          },
+          {
+            "tag": "h1",
+            "text": "Mia's Dino-Fakten",
+            "selector": "#content-wrapper > div:nth-of-type(1) > div > h1",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "44px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgba(0, 0, 0, 0.9)"
+          },
+          {
+            "tag": "h2",
+            "text": "Neueste Dinosaurier",
+            "selector": "#content-wrapper > div:nth-of-type(2) > h2",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgba(0, 0, 0, 0.9)"
+          },
+          {
+            "tag": "h3",
+            "text": "Ankylosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Coelophysis",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Chasmosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(3) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Dracorex",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(4) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Leaellynasaura",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(5) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Nanotyrannus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(6) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Einiosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(7) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Sinornithosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(8) > div > h3",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [],
+        "buttons": [
+          {
+            "text": "sebastien ecosse",
+            "selector": "#banner-credit",
+            "count": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0.6)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "9999px",
+            "padding": "0px 12px",
+            "border": "0px solid rgb(229, 231, 235)",
+            "borderColor": "rgb(229, 231, 235)",
+            "boxShadow": "none",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0.7)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Herbivore 🌿",
+            "selector": "#tags > div > a:nth-of-type(1)",
+            "count": 7,
+            "backgroundColor": "oklch(0.97 0.025 75)",
+            "color": "oklch(0.55 0.12 75)",
+            "borderRadius": "8px",
+            "padding": "0px 12px",
+            "border": "0px solid rgb(229, 231, 235)",
+            "borderColor": "rgb(229, 231, 235)",
+            "boxShadow": "none",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "oklch(0.9 0.05 75)",
+              "color": "oklch(0.55 0.12 75)",
+              "borderColor": "rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "links": [
+          {
+            "text": "Ankylosaurus",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3 > a",
+            "count": 8,
+            "color": "rgba(0, 0, 0, 0.9)",
+            "textDecoration": "none",
+            "fontWeight": "700",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "oklch(0.57 0.14 75)",
+              "borderColor": "rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Herbivore 🌿",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 17,
+            "color": "rgb(115, 115, 115)",
+            "textDecoration": "none",
+            "fontWeight": "500",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "oklch(0.57 0.14 75)",
+              "borderColor": "rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Impressum",
+            "selector": "#content-wrapper > div:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 5,
+            "color": "oklch(0.57 0.14 75)",
+            "textDecoration": "none",
+            "fontWeight": "500",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "oklch(0.57 0.14 75)",
+              "borderColor": "rgb(229, 231, 235)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 432,
+              "y": 630,
+              "w": 872,
+              "h": 2817
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#content-wrapper",
+            "rect": {
+              "x": 432,
+              "y": 630,
+              "w": 872,
+              "h": 2777
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Roboto, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "8px",
+            "count": 31,
+            "area": 217343,
+            "sources": [
+              "#navbar > div > a",
+              "#navbar > div > div:nth-of-type(1) > a:nth-of-type(1)",
+              "#navbar > div > div:nth-of-type(1) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "6px",
+            "count": 30,
+            "area": 59214,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(1)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "12px",
+            "count": 16,
+            "area": 1300316,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > a > div:nth-of-type(1)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > a > div:nth-of-type(3)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2) > a > div:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "16px",
+            "count": 15,
+            "area": 4482752,
+            "sources": [
+              "#light-dark-panel > div",
+              "#sidebar > div:nth-of-type(1) > widget-layout",
+              "#sidebar-sticky > widget-layout:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "9999px",
+            "count": 2,
+            "area": 5095,
+            "sources": [
+              "#banner-credit",
+              "#content-wrapper > div:nth-of-type(1) > div > div:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "0px 0px 16px 16px",
+            "count": 1,
+            "area": 84096,
+            "sources": [
+              "#navbar > div"
+            ]
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+            "count": 1,
+            "sources": [
+              "#light-dark-panel > div"
+            ]
+          }
+        ],
+        "gradients": [],
+        "bgColors": [
+          {
+            "value": "oklch(0.97 0.025 75)",
+            "count": 18,
+            "area": 31522,
+            "sources": [
+              "#categories > a:nth-of-type(1) > button > div > div:nth-of-type(2)",
+              "#categories > a:nth-of-type(2) > button > div > div:nth-of-type(2)",
+              "#categories > a:nth-of-type(3) > button > div > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 15,
+            "area": 2453120,
+            "sources": [
+              "#navbar > div",
+              "#light-dark-panel > div",
+              "#sidebar > div:nth-of-type(1) > widget-layout"
+            ]
+          },
+          {
+            "value": "oklch(0.95 0.01 75)",
+            "count": 1,
+            "area": 1296000,
+            "sources": [
+              ""
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.04)",
+            "count": 1,
+            "area": 7040,
+            "sources": [
+              "#search-bar"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.6)",
+            "count": 1,
+            "area": 4935,
+            "sources": [
+              "#banner-credit"
+            ]
+          },
+          {
+            "value": "oklch(0.57 0.14 75)",
+            "count": 1,
+            "area": 160,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(1) > div > div:nth-of-type(1)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgba(0, 0, 0, 0.75)",
+            "count": 20,
+            "sources": [
+              "#navbar > div > div:nth-of-type(1) > a:nth-of-type(1) > div",
+              "#navbar > div > div:nth-of-type(1) > a:nth-of-type(2) > div",
+              "#navbar > div > div:nth-of-type(1) > a:nth-of-type(3) > div"
+            ]
+          },
+          {
+            "value": "rgb(115, 115, 115)",
+            "count": 18,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(1) > div > div:nth-of-type(2)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "oklch(0.55 0.12 75)",
+            "count": 10,
+            "sources": [
+              "#categories > a:nth-of-type(1) > button > div > div:nth-of-type(2)",
+              "#categories > a:nth-of-type(2) > button > div > div:nth-of-type(2)",
+              "#categories > a:nth-of-type(3) > button > div > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.9)",
+            "count": 10,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(1) > div > h1",
+              "#content-wrapper > div:nth-of-type(2) > h2",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3 > a"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.2)",
+            "count": 9,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+              "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "oklch(0.57 0.14 75)",
+            "count": 7,
+            "sources": [
+              "#navbar > div > a > div",
+              "#light-dark-panel > div > button:nth-of-type(3)",
+              "#content-wrapper > div:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(64, 64, 64)",
+            "count": 6,
+            "sources": [
+              "#categories > a:nth-of-type(1) > button > div > div:nth-of-type(1)",
+              "#categories > a:nth-of-type(2) > button > div > div:nth-of-type(1)",
+              "#categories > a:nth-of-type(3) > button > div > div:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(23, 23, 23)",
+            "count": 3,
+            "sources": [
+              "#sidebar > div:nth-of-type(1) > widget-layout > h3",
+              "#sidebar-sticky > widget-layout:nth-of-type(1) > h3",
+              "#sidebar-sticky > widget-layout:nth-of-type(2) > h3"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 1,
+            "sources": [
+              "#dotm > div > a > p"
+            ]
+          },
+          {
+            "value": "rgb(82, 82, 82)",
+            "count": 1,
+            "sources": [
+              "#dotm > div > span"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.75)",
+            "count": 1,
+            "sources": [
+              "#banner-credit > div"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgba(0, 0, 0, 0.1)",
+            "count": 1,
+            "sources": [
+              "#content-wrapper > div:nth-of-type(4) > div"
+            ]
+          }
+        ],
+        "customProps": {
+          "--radius-large": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--banner-height-home": {
+            "declared": "65vh",
+            "computed": "65vh"
+          },
+          "--banner-height": {
+            "declared": "35vh",
+            "computed": "35vh"
+          },
+          "--primary": {
+            "declared": "#277bc6",
+            "computed": "oklch(.57 .14 75)"
+          },
+          "--page-bg": {
+            "declared": "#eaeff5",
+            "computed": "oklch(.95 .01 75)"
+          },
+          "--card-bg": {
+            "declared": "white",
+            "computed": "white"
+          },
+          "--btn-content": {
+            "declared": "#3275b4",
+            "computed": "oklch(.55 .12 75)"
+          },
+          "--btn-regular-bg": {
+            "declared": "#e9f7ff",
+            "computed": "oklch(.97 .025 75)"
+          },
+          "--btn-regular-bg-hover": {
+            "declared": "#c6e1ff",
+            "computed": "oklch(.9 .05 75)"
+          },
+          "--btn-regular-bg-active": {
+            "declared": "#a6d2ff",
+            "computed": "oklch(.85 .08 75)"
+          },
+          "--btn-plain-bg-hover": {
+            "declared": "#e2f0ff",
+            "computed": "oklch(.95 .025 75)"
+          },
+          "--btn-plain-bg-active": {
+            "declared": "#f4f9ff",
+            "computed": "oklch(.98 .01 75)"
+          },
+          "--btn-card-bg-hover": {
+            "declared": "#f6f9fc",
+            "computed": "oklch(.98 .005 75)"
+          },
+          "--btn-card-bg-active": {
+            "declared": "#d0e0f2",
+            "computed": "oklch(.9 .03 75)"
+          },
+          "--enter-btn-bg": {
+            "declared": "var(--btn-regular-bg)",
+            "computed": "oklch(.97 .025 75)"
+          },
+          "--enter-btn-bg-hover": {
+            "declared": "var(--btn-regular-bg-hover)",
+            "computed": "oklch(.9 .05 75)"
+          },
+          "--enter-btn-bg-active": {
+            "declared": "var(--btn-regular-bg-active)",
+            "computed": "oklch(.85 .08 75)"
+          },
+          "--deep-text": {
+            "declared": "#1a222b",
+            "computed": "oklch(.25 .02 75)"
+          },
+          "--title-active": {
+            "declared": "#4f84ba",
+            "computed": "oklch(.6 .1 75)"
+          },
+          "--line-divider": {
+            "declared": "rgba(0,0,0,.08)",
+            "computed": "rgba(0,0,0,.08)"
+          },
+          "--line-color": {
+            "declared": "rgba(0,0,0,.1)",
+            "computed": "rgba(0,0,0,.1)"
+          },
+          "--meta-divider": {
+            "declared": "rgba(0,0,0,.2)",
+            "computed": "rgba(0,0,0,.2)"
+          },
+          "--inline-code-bg": {
+            "declared": "var(--btn-regular-bg)",
+            "computed": "oklch(.97 .025 75)"
+          },
+          "--inline-code-color": {
+            "declared": "var(--btn-content)",
+            "computed": "oklch(.55 .12 75)"
+          },
+          "--selection-bg": {
+            "declared": "#c6e1ff",
+            "computed": "oklch(.9 .05 75)"
+          },
+          "--codeblock-selection": {
+            "declared": "#224a71",
+            "computed": "oklch(.4 .08 75)"
+          },
+          "--codeblock-bg": {
+            "declared": "#11171d",
+            "computed": "oklch(.2 .015 75)"
+          },
+          "--license-block-bg": {
+            "declared": "rgba(0,0,0,.03)",
+            "computed": "rgba(0,0,0,.03)"
+          },
+          "--link-underline": {
+            "declared": "#d4ebff",
+            "computed": "oklch(.93 .04 75)"
+          },
+          "--link-hover": {
+            "declared": "#e2f0ff",
+            "computed": "oklch(.95 .025 75)"
+          },
+          "--link-active": {
+            "declared": "#c6e1ff",
+            "computed": "oklch(.9 .05 75)"
+          },
+          "--float-panel-bg": {
+            "declared": "white",
+            "computed": "white"
+          },
+          "--color-selection-bar": {
+            "declared": "linear-gradient(to right, oklch(.8 .1 0), oklch(.8 .1 30), oklch(.8 .1 60), oklch(.8 .1 90), oklch(.8 .1 120), oklch(.8 .1 150), oklch(.8 .1 180), oklch(.8 .1 210), oklch(.8 .1 240), oklch(.8 .1 270), oklch(.8 .1 300), oklch(.8 .1 330), oklch(.8 .1 360))",
+            "computed": "linear-gradient(to right, oklch(.8 .1 0), oklch(.8 .1 30), oklch(.8 .1 60), oklch(.8 .1 90), oklch(.8 .1 120), oklch(.8 .1 150), oklch(.8 .1 180), oklch(.8 .1 210), oklch(.8 .1 240), oklch(.8 .1 270), oklch(.8 .1 300), oklch(.8 .1 330), oklch(.8 .1 360))"
+          },
+          "--display-light-icon": {
+            "declared": "1",
+            "computed": "1"
+          },
+          "--display-dark-icon": {
+            "declared": "0",
+            "computed": "0"
+          },
+          "--admonitions-color-tip": {
+            "declared": "#53a3f2",
+            "computed": "oklch(.7 .14 180)"
+          },
+          "--admonitions-color-note": {
+            "declared": "#53a3f2",
+            "computed": "oklch(.7 .14 250)"
+          },
+          "--admonitions-color-important": {
+            "declared": "#53a3f2",
+            "computed": "oklch(.7 .14 310)"
+          },
+          "--admonitions-color-warning": {
+            "declared": "#53a3f2",
+            "computed": "oklch(.7 .14 60)"
+          },
+          "--admonitions-color-caution": {
+            "declared": "#0081f1",
+            "computed": "oklch(.6 .2 25)"
+          },
+          "--hue": {
+            "declared": "75",
+            "computed": "75"
+          },
+          "--page-width": {
+            "declared": "75rem",
+            "computed": "75rem"
+          },
+          "--configHue": {
+            "declared": "75",
+            "computed": "75"
+          }
+        },
+        "fonts": [
+          {
+            "family": "Roboto",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "500",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://dino-fakten.de/"
+      }
+    }
+  },
+  "aggregate": {
+    "counts": {
+      "pages": 1,
+      "widths": [
+        360,
+        1440
+      ],
+      "measurements": 2
+    },
+    "colors": [
+      {
+        "hex": "#737373",
+        "values": [
+          "rgb(115, 115, 115)"
+        ],
+        "weight": 70,
+        "by": {
+          "text": 36,
+          "link": 34
+        },
+        "roles": [
+          "text"
+        ],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(1) > div > div:nth-of-type(2)",
+            "prop": "text"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "link"
+          }
+        ]
+      },
+      {
+        "hex": "#000000e6",
+        "values": [
+          "rgba(0, 0, 0, 0.9)"
+        ],
+        "weight": 40,
+        "by": {
+          "text": 20,
+          "link": 16,
+          "heading": 4
+        },
+        "roles": [
+          "accent"
+        ],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(1) > div > h1",
+            "prop": "text"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3 > a",
+            "prop": "link"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(1) > div > h1",
+            "prop": "heading"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(2) > h2",
+            "prop": "heading"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "values": [
+          "rgb(255, 255, 255)"
+        ],
+        "weight": 30,
+        "bgArea": 5246765,
+        "by": {
+          "background": 30
+        },
+        "roles": [
+          "background"
+        ],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#navbar > div",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "values": [
+          "rgb(0, 0, 0)"
+        ],
+        "weight": 20,
+        "by": {
+          "button-text": 2,
+          "heading": 16,
+          "text": 2
+        },
+        "roles": [
+          "heading"
+        ],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#banner-credit",
+            "prop": "button-text"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3",
+            "prop": "heading"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2) > div > h3",
+            "prop": "heading"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(3) > div > h3",
+            "prop": "heading"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(4) > div > h3",
+            "prop": "heading"
+          }
+        ]
+      },
+      {
+        "hex": "#0000001a",
+        "values": [
+          "rgba(0, 0, 0, 0.1)"
+        ],
+        "weight": 9,
+        "by": {
+          "border": 9
+        },
+        "roles": [
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1)",
+            "prop": "border"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(4) > div",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#00000099",
+        "values": [
+          "rgba(0, 0, 0, 0.6)"
+        ],
+        "weight": 4,
+        "bgArea": 8713,
+        "by": {
+          "background": 2,
+          "button-background": 2
+        },
+        "roles": [
+          "primary"
+        ],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#banner-credit",
+            "prop": "background"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#banner-credit",
+            "prop": "button-background"
+          }
+        ]
+      },
+      {
+        "hex": "#0000000a",
+        "values": [
+          "rgba(0, 0, 0, 0.04)"
+        ],
+        "weight": 2,
+        "bgArea": 19283,
+        "by": {
+          "background": 2
+        },
+        "roles": [
+          "surface"
+        ],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#search-bar-inside",
+            "prop": "background"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#search-bar",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#000000bf",
+        "values": [
+          "rgba(0, 0, 0, 0.75)"
+        ],
+        "weight": 33,
+        "by": {
+          "text": 33
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#navbar > div > div:nth-of-type(1) > a:nth-of-type(1) > div",
+            "prop": "text"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#nav-menu-panel > a:nth-of-type(1) > div",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#00000033",
+        "values": [
+          "rgba(0, 0, 0, 0.2)"
+        ],
+        "weight": 18,
+        "by": {
+          "text": 18
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#e5e7eb",
+        "values": [
+          "rgb(229, 231, 235)"
+        ],
+        "weight": 16,
+        "by": {
+          "button-border": 16
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#tags > div > a:nth-of-type(1)",
+            "prop": "button-border"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#banner-credit",
+            "prop": "button-border"
+          }
+        ]
+      },
+      {
+        "hex": "#171717",
+        "values": [
+          "rgb(23, 23, 23)"
+        ],
+        "weight": 12,
+        "by": {
+          "text": 6,
+          "heading": 6
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#sidebar > div:nth-of-type(1) > widget-layout > h3",
+            "prop": "text"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#sidebar > div:nth-of-type(1) > widget-layout > h3",
+            "prop": "heading"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#sidebar-sticky > widget-layout:nth-of-type(1) > h3",
+            "prop": "heading"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#sidebar-sticky > widget-layout:nth-of-type(2) > h3",
+            "prop": "heading"
+          }
+        ]
+      },
+      {
+        "hex": "#404040",
+        "values": [
+          "rgb(64, 64, 64)"
+        ],
+        "weight": 12,
+        "by": {
+          "text": 12
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#categories > a:nth-of-type(1) > button > div > div:nth-of-type(1)",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#525252",
+        "values": [
+          "rgb(82, 82, 82)"
+        ],
+        "weight": 2,
+        "by": {
+          "text": 2
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#dotm > div > span",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffffbf",
+        "values": [
+          "rgba(255, 255, 255, 0.75)"
+        ],
+        "weight": 2,
+        "by": {
+          "text": 2
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#banner-credit > div",
+            "prop": "text"
+          }
+        ]
+      }
+    ],
+    "type": {
+      "families": [
+        {
+          "family": "Roboto",
+          "count": 42,
+          "headings": 26,
+          "text": 0,
+          "buttons": 16
+        }
+      ],
+      "headingFamily": "Roboto",
+      "bodyFamily": "Roboto",
+      "sizes": [
+        {
+          "px": 40,
+          "count": 1,
+          "headings": 1,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 26.25,
+          "count": 1,
+          "headings": 1,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 24,
+          "count": 1,
+          "headings": 1,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 21,
+          "count": 1,
+          "headings": 1,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 18,
+          "count": 3,
+          "headings": 3,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 16,
+          "count": 9,
+          "headings": 8,
+          "text": 0,
+          "buttons": 1
+        },
+        {
+          "px": 15.75,
+          "count": 3,
+          "headings": 3,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 14,
+          "count": 16,
+          "headings": 8,
+          "text": 0,
+          "buttons": 8
+        },
+        {
+          "px": 12.25,
+          "count": 7,
+          "headings": 0,
+          "text": 0,
+          "buttons": 7
+        }
+      ],
+      "weights": [
+        {
+          "weight": "400",
+          "count": 32,
+          "headings": 16,
+          "text": 0,
+          "buttons": 16
+        },
+        {
+          "weight": "700",
+          "count": 10,
+          "headings": 10,
+          "text": 0,
+          "buttons": 0
+        }
+      ],
+      "levels": {
+        "h1": {
+          "fontSize": 40,
+          "fontWeight": "700",
+          "count": 1,
+          "score": 70
+        },
+        "h2": {
+          "fontSize": 24,
+          "fontWeight": "700",
+          "count": 1,
+          "score": 42
+        },
+        "h3": {
+          "fontSize": 18,
+          "fontWeight": "700",
+          "count": 3,
+          "score": 54.56
+        }
+      }
+    },
+    "motifs": {
+      "radius": {
+        "mode": "8px",
+        "areaMode": "16px",
+        "pill": "9999px",
+        "values": [
+          {
+            "value": "8px",
+            "count": 31,
+            "area": 217343,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#navbar > div > a"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#navbar > div > div:nth-of-type(1) > a:nth-of-type(1)"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#navbar > div > div:nth-of-type(1) > a:nth-of-type(2)"
+              }
+            ]
+          },
+          {
+            "value": "5.25px",
+            "count": 30,
+            "area": 45388,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(1)"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(2)"
+              }
+            ]
+          },
+          {
+            "value": "6px",
+            "count": 30,
+            "area": 59214,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(1)"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(2)"
+              }
+            ]
+          },
+          {
+            "value": "7px",
+            "count": 24,
+            "area": 159489,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#navbar > div > a"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#search-switch"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#scheme-switch"
+              }
+            ]
+          },
+          {
+            "value": "10.5px",
+            "count": 17,
+            "area": 1166815,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#search-bar-inside"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > a > div:nth-of-type(1)"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > a > div:nth-of-type(3)"
+              }
+            ]
+          },
+          {
+            "value": "12px",
+            "count": 16,
+            "area": 1300316,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > a > div:nth-of-type(1)"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > a > div:nth-of-type(3)"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(2) > a > div:nth-of-type(1)"
+              }
+            ]
+          },
+          {
+            "value": "16px",
+            "count": 15,
+            "area": 4482752,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#light-dark-panel > div"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#sidebar > div:nth-of-type(1) > widget-layout"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#sidebar-sticky > widget-layout:nth-of-type(1)"
+              }
+            ]
+          },
+          {
+            "value": "14px",
+            "count": 14,
+            "area": 2770965,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#sidebar > div:nth-of-type(1) > widget-layout"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#sidebar-sticky > widget-layout:nth-of-type(1)"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#sidebar-sticky > widget-layout:nth-of-type(2)"
+              }
+            ]
+          },
+          {
+            "value": "9999px",
+            "count": 4,
+            "area": 8996,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#banner-credit"
+              },
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#content-wrapper > div:nth-of-type(1) > div > div:nth-of-type(1)"
+              }
+            ]
+          },
+          {
+            "value": "0px 0px 14px 14px",
+            "count": 1,
+            "area": 22680,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#navbar > div"
+              }
+            ]
+          },
+          {
+            "value": "0px 0px 16px 16px",
+            "count": 1,
+            "area": 84096,
+            "sources": [
+              {
+                "url": "https://dino-fakten.de/",
+                "selector": "#navbar > div"
+              }
+            ]
+          }
+        ]
+      },
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+          "count": 1,
+          "sources": [
+            {
+              "url": "https://dino-fakten.de/",
+              "selector": "#light-dark-panel > div"
+            }
+          ]
+        }
+      ],
+      "gradients": []
+    },
+    "hover": [
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "oklch(0.97 0.025 75)"
+        },
+        "to": {
+          "backgroundColor": "oklch(0.9 0.05 75)"
+        },
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#tags > div > a:nth-of-type(1)"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#tags > div > a:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0.6)"
+        },
+        "to": {
+          "backgroundColor": "rgba(0, 0, 0, 0.7)"
+        },
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#banner-credit"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#banner-credit"
+          }
+        ]
+      },
+      {
+        "kind": "link",
+        "from": {
+          "color": "rgba(0, 0, 0, 0.9)"
+        },
+        "to": {
+          "color": "oklch(0.57 0.14 75)"
+        },
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3 > a"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > h3 > a"
+          }
+        ]
+      },
+      {
+        "kind": "link",
+        "from": {
+          "color": "rgb(115, 115, 115)"
+        },
+        "to": {
+          "color": "oklch(0.57 0.14 75)"
+        },
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)"
+          },
+          {
+            "url": "https://dino-fakten.de/",
+            "selector": "#content-wrapper > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)"
+          }
+        ]
+      }
+    ],
+    "logo": {
+      "source": "none",
+      "url": null,
+      "selector": null
+    },
+    "iconFont": null
+  }
+}

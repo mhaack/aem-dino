@@ -1,0 +1,84 @@
+/* categories — values lifted from stardust/prototypes/css/index.css (.widget, .categories) */
+.categories .widget {
+  padding-bottom: 1rem;
+}
+
+.categories .widget-title :is(h2, h3, h4) {
+  position: relative;
+  margin: 1rem 0 .5rem 2rem;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  color: var(--heading-fg);
+}
+
+.categories .widget-title :is(h2, h3, h4)::before {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: 5.5px;
+  width: .25rem;
+  height: 1rem;
+  border-radius: .375rem;
+  background: var(--primary);
+}
+
+.categories .widget-body {
+  padding: 0 1rem;
+  overflow: hidden;
+}
+
+.categories .categories-list a {
+  display: block;
+}
+
+.categories .cat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 2.5rem;
+  padding-left: .5rem;
+  padding-right: .5rem;
+  border-radius: .5rem;
+  color: var(--list-fg);
+  transition: all .15s var(--ease);
+}
+
+.categories .cat:hover {
+  padding-left: .75rem;
+  color: var(--primary);
+  background: var(--btn-plain-bg-hover);
+}
+
+.categories .cat p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.categories .cat-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.categories .count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  height: 1.75rem;
+  margin-left: 1rem;
+  border-radius: .5rem;
+  background: var(--btn-regular-bg);
+  color: var(--btn-content);
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-weight: 700;
+}
+
+.dark .categories .count {
+  background: var(--primary);
+  color: var(--deep-text);
+}

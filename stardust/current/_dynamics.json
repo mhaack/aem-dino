@@ -1,0 +1,230 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-11-19T13:37:18.194Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://dino-fakten.de/"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://dino-fakten.de/",
+   "status": 200,
+   "host": "dino-fakten.de",
+   "title": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "de",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {},
+   "framework": "astro",
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "transition flex",
+     "cards": 8,
+     "sameSite": 8,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 7,
+   "inlineFetch": false,
+   "mainText": 3943,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "dino-fakten.de": 36,
+    "static.cloudflareinsights.com": 1,
+    "p.dino-fakten.de": 2,
+    "api.iconify.design": 1
+   },
+   "thirdPartyHosts": [
+    "static.cloudflareinsights.com",
+    "api.iconify.design"
+   ],
+   "scripts": [
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://p.dino-fakten.de/static/files/pa.js",
+    "https://dino-fakten.de/_astro/Layout.astro_astro_type_script_index_0_lang.CzxwqBOP.js",
+    "https://dino-fakten.de/_astro/Layout.astro_astro_type_script_index_1_lang.DAhjLRRu.js",
+    "https://dino-fakten.de/_astro/client.svelte.14fmElSq.js",
+    "https://dino-fakten.de/_astro/Search.CDRpWt_k.js",
+    "https://dino-fakten.de/pagefind/pagefind.js",
+    "https://dino-fakten.de/_astro/LightDarkSwitch.DQtTVuCS.js",
+    "https://dino-fakten.de/_astro/render.DyXJxUlY.js",
+    "https://dino-fakten.de/_astro/setting-utils.BT3VxfZs.js",
+    "https://dino-fakten.de/_astro/lifecycle.DuLB04F8.js",
+    "https://dino-fakten.de/_astro/photoswipe.esm.CKV1Bsxh.js",
+    "https://dino-fakten.de/_astro/slot.Dx4RtEmr.js",
+    "https://dino-fakten.de/_astro/translation.QEDCgtrS.js",
+    "https://dino-fakten.de/_astro/props.DmMR1HQQ.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "dino-fakten.de",
+     "path": "/pagefind/pagefind-entry.json",
+     "query": [
+      "ts"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://dino-fakten.de/pagefind/pagefind-entry.json"
+    },
+    {
+     "method": "GET",
+     "host": "p.dino-fakten.de",
+     "path": "/p/pv",
+     "query": [
+      "code",
+      "h",
+      "nc",
+      "ref",
+      "t",
+      "url",
+      "w"
+     ],
+     "status": 200,
+     "contentType": "",
+     "example": "https://p.dino-fakten.de/p/pv"
+    },
+    {
+     "method": "POST",
+     "host": "dino-fakten.de",
+     "path": "/cdn-cgi/rum",
+     "query": [],
+     "status": 204,
+     "contentType": "text/plain",
+     "example": "https://dino-fakten.de/cdn-cgi/rum"
+    },
+    {
+     "method": "GET",
+     "host": "dino-fakten.de",
+     "path": "/pagefind/pagefind.de_eb8c7b4681.pf_meta",
+     "query": [],
+     "status": 200,
+     "contentType": "application/octet-stream",
+     "example": "https://dino-fakten.de/pagefind/pagefind.de_eb8c7b4681.pf_meta"
+    },
+    {
+     "method": "GET",
+     "host": "dino-fakten.de",
+     "path": "/pagefind/wasm.de.pagefind",
+     "query": [],
+     "status": 200,
+     "contentType": "application/octet-stream",
+     "example": "https://dino-fakten.de/pagefind/wasm.de.pagefind"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET api.iconify.design/material-symbols.json"
+   ],
+   "postBodies": [
+    {
+     "url": "https://dino-fakten.de/cdn-cgi/rum?",
+     "body": "{\"startTime\":1795095438361,\"pageloadId\":\"29a71d49-02df-4dc3-b8db-834f8be56195\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://dino-fakten.de/\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"159\",\"bv\":\"159\"},\"memory\":{\"totalJSHeapSize\":4700926,\"usedJSHeapSize\":3405726,\"jsHeapSizeLimit\":4395630592},\"firstPaint\":408,\"firstContentfulPaint\":408,\"timingsV2\":{\"nex"
+    }
+   ],
+   "textAtLoad": 3943,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-api-iconify-design",
+   "class": "A",
+   "feature": "unknown third-party host api.iconify.design",
+   "hint": "inspect",
+   "evidence": [
+    "api.iconify.design"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "cr-client-framework-astro",
+   "class": "CR",
+   "feature": "client framework astro",
+   "hint": "framework",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "d-first-party-data-file-get-pagefind-pagefind-entry-json",
+   "class": "D",
+   "feature": "first-party data file GET /pagefind/pagefind-entry.json",
+   "api": {
+    "method": "GET",
+    "path": "/pagefind/pagefind-entry.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /pagefind/pagefind-entry.json?ts → 200"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 1
+   }
+  },
+  {
+   "id": "l-listing-candidate-transition-flex-8-cards",
+   "class": "L",
+   "feature": "listing candidate transition flex (8 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-cloudflareinsights-com",
+   "class": "T",
+   "feature": "unknown third-party host static.cloudflareinsights.com",
+   "hint": "inspect",
+   "evidence": [
+    "static.cloudflareinsights.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 1,
+  "of": 1,
+  "endpoints": {
+   "GET dino-fakten.de/pagefind/pagefind-entry.json": 1,
+   "POST dino-fakten.de/cdn-cgi/rum": 1,
+   "GET api.iconify.design/material-symbols.json": 1,
+   "GET dino-fakten.de/pagefind/pagefind.de_eb8c7b4681.pf_meta": 1,
+   "GET dino-fakten.de/pagefind/wasm.de.pagefind": 1,
+   "GET p.dino-fakten.de/p/pv": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 0,
+  "triggerPages": {}
+ }
+}

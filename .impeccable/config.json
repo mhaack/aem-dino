@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "createdAt": "2026-11-19T13:59:07.366Z",
+        "reason": "replica run (no-redesign rule): Roboto is the source site's own font, captured from dino-fakten.de's @font-face and kept verbatim"
+      }
+    ]
+  }
+}

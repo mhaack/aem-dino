@@ -1,0 +1,618 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-19T13:34:08.610Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "index",
+  "url": "https://dino-fakten.de/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-19T13:34:08.610Z",
+  "finalUrl": "https://dino-fakten.de/",
+  "title": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+  "description": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+  "og": {
+    "title": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+    "description": "Mia's Dino-Fakten - Mein kleines Dinosaurier-Lexikon mit allen Infos die Du schon immer über Dino's wissen wolltest.",
+    "image": null,
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "Dino des Monats"
+    },
+    {
+      "tag": "h3",
+      "text": "Kategorien"
+    },
+    {
+      "tag": "h3",
+      "text": "Tags"
+    },
+    {
+      "tag": "h1",
+      "text": "Mia's Dino-Fakten"
+    },
+    {
+      "tag": "h2",
+      "text": "Neueste Dinosaurier"
+    },
+    {
+      "tag": "h3",
+      "text": "Ankylosaurus"
+    },
+    {
+      "tag": "h3",
+      "text": "Coelophysis"
+    },
+    {
+      "tag": "h3",
+      "text": "Chasmosaurus"
+    },
+    {
+      "tag": "h3",
+      "text": "Dracorex"
+    },
+    {
+      "tag": "h3",
+      "text": "Leaellynasaura"
+    },
+    {
+      "tag": "h3",
+      "text": "Nanotyrannus"
+    },
+    {
+      "tag": "h3",
+      "text": "Einiosaurus"
+    },
+    {
+      "tag": "h3",
+      "text": "Sinornithosaurus"
+    }
+  ],
+  "body": [],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Mia's Dino-Fakten",
+      "href": "/"
+    },
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Alle Dinos",
+      "href": "/dinos/"
+    },
+    {
+      "label": "Dino des Monats",
+      "href": "/dino-des-monats/"
+    },
+    {
+      "label": "Fundorte",
+      "href": "/map/"
+    },
+    {
+      "label": "Über mich",
+      "href": "/about/"
+    },
+    {
+      "label": "Hell",
+      "href": null
+    },
+    {
+      "label": "Dunkel",
+      "href": null
+    },
+    {
+      "label": "System",
+      "href": null
+    },
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Alle Dinos",
+      "href": "/dinos/"
+    },
+    {
+      "label": "Dino des Monats",
+      "href": "/dino-des-monats/"
+    },
+    {
+      "label": "Fundorte",
+      "href": "/map/"
+    },
+    {
+      "label": "Über mich",
+      "href": "/about/"
+    },
+    {
+      "label": "sebastien ecosse",
+      "href": "https://www.artstation.com/artwork/DLnDA"
+    },
+    {
+      "label": "Coelophysis bauri",
+      "href": "/dinos/coelophysis/"
+    },
+    {
+      "label": "Dinos54",
+      "href": "/category/dinos/"
+    },
+    {
+      "label": "Dinos54",
+      "href": null
+    },
+    {
+      "label": "Meeressaurier1",
+      "href": "/category/meeressaurier/"
+    },
+    {
+      "label": "Meeressaurier1",
+      "href": null
+    },
+    {
+      "label": "Pterosaurier1",
+      "href": "/category/pterosaurier/"
+    },
+    {
+      "label": "Pterosaurier1",
+      "href": null
+    },
+    {
+      "label": "Herbivore 🌿",
+      "href": "/tags/herbivore/"
+    },
+    {
+      "label": "Jura 🦴",
+      "href": "/tags/jura/"
+    },
+    {
+      "label": "Karnivore 🥩",
+      "href": "/tags/karnivore/"
+    },
+    {
+      "label": "Kreide 🦴",
+      "href": "/tags/kreide/"
+    },
+    {
+      "label": "Omnivore 🍪",
+      "href": "/tags/omnivore/"
+    },
+    {
+      "label": "Piscivore 🐟",
+      "href": "/tags/piscivore/"
+    },
+    {
+      "label": "Trias 🦴",
+      "href": "/tags/trias/"
+    },
+    {
+      "label": "Ankylosaurus",
+      "href": "/dinos/ankylosaurus/"
+    },
+    {
+      "label": "Herbivore 🌿",
+      "href": "/tags/herbivore/"
+    },
+    {
+      "label": "Kreide 🦴",
+      "href": "/tags/kreide/"
+    },
+    {
+      "label": "Coelophysis",
+      "href": "/dinos/coelophysis/"
+    },
+    {
+      "label": "Trias 🦴",
+      "href": "/tags/trias/"
+    },
+    {
+      "label": "Jura 🦴",
+      "href": "/tags/jura/"
+    },
+    {
+      "label": "Karnivore 🥩",
+      "href": "/tags/karnivore/"
+    },
+    {
+      "label": "Chasmosaurus",
+      "href": "/dinos/chasmosaurus/"
+    },
+    {
+      "label": "Herbivore 🌿",
+      "href": "/tags/herbivore/"
+    },
+    {
+      "label": "Kreide 🦴",
+      "href": "/tags/kreide/"
+    },
+    {
+      "label": "Dracorex",
+      "href": "/dinos/dracorex/"
+    },
+    {
+      "label": "Herbivore 🌿",
+      "href": "/tags/herbivore/"
+    },
+    {
+      "label": "Kreide 🦴",
+      "href": "/tags/kreide/"
+    },
+    {
+      "label": "Leaellynasaura",
+      "href": "/dinos/leaellynasaura/"
+    },
+    {
+      "label": "Herbivore 🌿",
+      "href": "/tags/herbivore/"
+    },
+    {
+      "label": "Kreide 🦴",
+      "href": "/tags/kreide/"
+    },
+    {
+      "label": "Nanotyrannus",
+      "href": "/dinos/nanotyrannus/"
+    },
+    {
+      "label": "Karnivore 🥩",
+      "href": "/tags/karnivore/"
+    },
+    {
+      "label": "Kreide 🦴",
+      "href": "/tags/kreide/"
+    },
+    {
+      "label": "Einiosaurus",
+      "href": "/dinos/einiosaurus/"
+    },
+    {
+      "label": "Herbivore 🌿",
+      "href": "/tags/herbivore/"
+    },
+    {
+      "label": "Kreide 🦴",
+      "href": "/tags/kreide/"
+    },
+    {
+      "label": "Sinornithosaurus",
+      "href": "/dinos/sinornithosaurus/"
+    },
+    {
+      "label": "Karnivore 🥩",
+      "href": "/tags/karnivore/"
+    },
+    {
+      "label": "Kreide 🦴",
+      "href": "/tags/kreide/"
+    },
+    {
+      "label": "Impressum",
+      "href": "/impressum/"
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/datenschutz/"
+    },
+    {
+      "label": "RSS",
+      "href": "/rss.xml"
+    },
+    {
+      "label": "Astro",
+      "href": "https://astro.build"
+    },
+    {
+      "label": "Fuwari",
+      "href": "https://github.com/saicaca/fuwari"
+    }
+  ],
+  "links": [
+    "https://dino-fakten.de/",
+    "https://dino-fakten.de/dinos/",
+    "https://dino-fakten.de/dino-des-monats/",
+    "https://dino-fakten.de/map/",
+    "https://dino-fakten.de/about/",
+    "https://www.artstation.com/artwork/DLnDA",
+    "https://dino-fakten.de/dinos/coelophysis/",
+    "https://dino-fakten.de/category/dinos/",
+    "https://dino-fakten.de/category/meeressaurier/",
+    "https://dino-fakten.de/category/pterosaurier/",
+    "https://dino-fakten.de/tags/herbivore/",
+    "https://dino-fakten.de/tags/jura/",
+    "https://dino-fakten.de/tags/karnivore/",
+    "https://dino-fakten.de/tags/kreide/",
+    "https://dino-fakten.de/tags/omnivore/",
+    "https://dino-fakten.de/tags/piscivore/",
+    "https://dino-fakten.de/tags/trias/",
+    "https://dino-fakten.de/dinos/ankylosaurus/",
+    "https://dino-fakten.de/dinos/chasmosaurus/",
+    "https://dino-fakten.de/dinos/dracorex/",
+    "https://dino-fakten.de/dinos/leaellynasaura/",
+    "https://dino-fakten.de/dinos/nanotyrannus/",
+    "https://dino-fakten.de/dinos/einiosaurus/",
+    "https://dino-fakten.de/dinos/sinornithosaurus/",
+    "https://dino-fakten.de/impressum/",
+    "https://dino-fakten.de/datenschutz/",
+    "https://dino-fakten.de/rss.xml",
+    "https://astro.build/",
+    "https://github.com/saicaca/fuwari"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://dino-fakten.de/_astro/hero-banner.Br4D7qVQ_1Ub9EV.webp",
+        "alt": "Dino Fakten Banner Image",
+        "w": 720,
+        "h": 1018
+      },
+      {
+        "src": "https://dino-fakten.de/_astro/logo.DA7imIqP_Z1y8C0K.webp",
+        "alt": "Mia's Dino-Fakten Logo",
+        "w": 720,
+        "h": 720
+      },
+      {
+        "src": "https://dino-fakten.de/_astro/coelophysis_jeff_martz.BqCe0iBP_1rXSgt.webp",
+        "alt": "Coelophysis",
+        "w": 720,
+        "h": 379
+      },
+      {
+        "src": "https://dino-fakten.de/_astro/ankylosaurus_udl.DHFGT-31_2bu58W.webp",
+        "alt": "Ankylosaurus",
+        "w": 720,
+        "h": 222
+      },
+      {
+        "src": "https://dino-fakten.de/_astro/coelophysis_jeff_martz.BqCe0iBP_1rXSgt.webp",
+        "alt": "Coelophysis",
+        "w": 720,
+        "h": 379
+      },
+      {
+        "src": "https://dino-fakten.de/_astro/chasmosaurus_in_the_mountains_by_microcosmicecology_d79v90n-pre.2fKWVVab_Z2aqQoQ.webp",
+        "alt": "Chasmosaurus",
+        "w": 720,
+        "h": 932
+      },
+      {
+        "src": "https://dino-fakten.de/_astro/dracorex_bw.C82wj2MC_ZU8RgV.webp",
+        "alt": "Dracorex",
+        "w": 720,
+        "h": 536
+      },
+      {
+        "src": "https://dino-fakten.de/_astro/leaellynasaura_1.BDKqozNn_1gESHQ.webp",
+        "alt": "Leaellynasaura",
+        "w": 720,
+        "h": 481
+      },
+      {
+        "src": "https://dino-fakten.de/_astro/nanotyrannus-graphic.Bcwi1WCS_NeWIV.webp",
+        "alt": "Nanotyrannus",
+        "w": 720,
+        "h": 405
+      },
+      {
+        "src": "https://dino-fakten.de/_astro/einiosaurus.CNB844Ba_Z2q3ImN.webp",
+        "alt": "Einiosaurus",
+        "w": 720,
+        "h": 405
+      }
+    ],
+    "allImgCount": 11,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--radius-large": "1rem",
+    "--banner-height-home": "65vh",
+    "--banner-height": "35vh",
+    "--primary": "oklch(.57 .14 75)",
+    "--page-bg": "oklch(.95 .01 75)",
+    "--card-bg": "white",
+    "--btn-content": "oklch(.55 .12 75)",
+    "--btn-regular-bg": "oklch(.97 .025 75)",
+    "--btn-regular-bg-hover": "oklch(.9 .05 75)",
+    "--btn-regular-bg-active": "oklch(.85 .08 75)",
+    "--btn-plain-bg-hover": "oklch(.95 .025 75)",
+    "--btn-plain-bg-active": "oklch(.98 .01 75)",
+    "--btn-card-bg-hover": "oklch(.98 .005 75)",
+    "--btn-card-bg-active": "oklch(.9 .03 75)",
+    "--enter-btn-bg": "oklch(.97 .025 75)",
+    "--enter-btn-bg-hover": "oklch(.9 .05 75)",
+    "--enter-btn-bg-active": "oklch(.85 .08 75)",
+    "--deep-text": "oklch(.25 .02 75)",
+    "--title-active": "oklch(.6 .1 75)",
+    "--line-divider": "rgba(0,0,0,.08)",
+    "--line-color": "rgba(0,0,0,.1)",
+    "--meta-divider": "rgba(0,0,0,.2)",
+    "--inline-code-bg": "oklch(.97 .025 75)",
+    "--inline-code-color": "oklch(.55 .12 75)",
+    "--selection-bg": "oklch(.9 .05 75)",
+    "--codeblock-selection": "oklch(.4 .08 75)",
+    "--codeblock-bg": "oklch(.2 .015 75)",
+    "--license-block-bg": "rgba(0,0,0,.03)",
+    "--link-underline": "oklch(.93 .04 75)",
+    "--link-hover": "oklch(.95 .025 75)",
+    "--link-active": "oklch(.9 .05 75)",
+    "--float-panel-bg": "white",
+    "--color-selection-bar": "linear-gradient(to right, oklch(.8 .1 0), oklch(.8 .1 30), oklch(.8 .1 60), oklch(.8 .1 90), oklch(.8 .1 120), oklch(.8 .1 150), oklch(.8 .1 180), oklch(.8 .1 210), oklch(.8 .1 240), oklch(.8 .1 270), oklch(.8 .1 300), oklch(.8 .1 330), oklch(.8 .1 360))",
+    "--display-light-icon": "1",
+    "--display-dark-icon": "0",
+    "--admonitions-color-tip": "oklch(.7 .14 180)",
+    "--admonitions-color-note": "oklch(.7 .14 250)",
+    "--admonitions-color-important": "oklch(.7 .14 310)",
+    "--admonitions-color-warning": "oklch(.7 .14 60)",
+    "--admonitions-color-caution": "oklch(.6 .2 25)",
+    "--hue": "75",
+    "--page-width": "75rem",
+    "--configHue": "75"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 13,
+    "mainTextLen": 3912,
+    "realImageCount": 10,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 3447
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "dino-fakten.de",
+        "path": "/pagefind/pagefind-entry.json",
+        "query": [
+          "ts"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://dino-fakten.de/pagefind/pagefind-entry.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "dino-fakten.de",
+        "path": "/cdn-cgi/rum",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://dino-fakten.de/cdn-cgi/rum",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "api.iconify.design",
+        "path": "/material-symbols.json",
+        "query": [
+          "icons"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://api.iconify.design/material-symbols.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "dino-fakten.de",
+        "path": "/pagefind/pagefind.de_eb8c7b4681.pf_meta",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/octet-stream",
+        "status": 200,
+        "bytes": 552,
+        "hits": 1,
+        "example": "https://dino-fakten.de/pagefind/pagefind.de_eb8c7b4681.pf_meta",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "dino-fakten.de",
+        "path": "/pagefind/wasm.de.pagefind",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/octet-stream",
+        "status": 200,
+        "bytes": 69353,
+        "hits": 1,
+        "example": "https://dino-fakten.de/pagefind/wasm.de.pagefind",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "p.dino-fakten.de",
+        "path": "/p/pv",
+        "query": [
+          "code",
+          "h",
+          "nc",
+          "ref",
+          "t",
+          "url",
+          "w"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://p.dino-fakten.de/p/pv",
+        "sameSite": true
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "static.cloudflareinsights.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [
+      "astro"
+    ],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 1,
+      "thirdPartyScriptHosts": 1,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/index.png",
+  "renderedHtml": "pages/index.html",
+  "slots": {
+    "hero-banner": "#banner img",
+    "intro": {
+      "headline": "h1",
+      "lede": "h1 + div"
+    },
+    "sidebar": [
+      "Dino des Monats",
+      "Kategorien",
+      "Tags"
+    ],
+    "card-grid": {
+      "heading": "Neueste Dinosaurier",
+      "cards": 8,
+      "card": [
+        "title(h3 link)",
+        "tags",
+        "excerpt",
+        "thumbnail?"
+      ]
+    },
+    "footer": "copyright + Impressum/Datenschutz/RSS"
+  }
+}

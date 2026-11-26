@@ -1,0 +1,96 @@
+[live-session] waiting to pace live navigations to dino-fakten.de (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 411 ms
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 61 text nodes — 2 headings, 0 eyebrows, 30 CTAs, 29 body; 8 img
+  build: 53 text nodes — 2 headings, 0 eyebrows, 30 CTAs, 21 body; 8 img
+  editable texts (outermost h*/p/ul/ol): source 10 / build 22
+  attributes (placeholder/aria-label/title): source 25 / build 25; icons: source 32 / build 32
+  accepted (invisible, nothing lost): 16 SAME IMAGE — "#ai:material-symbols:chevron-right-rounded ↔ 0 0 24 24 / 1 shape(s)", "#ai:material-symbols:chevron-right-rounded ↔ 0 0 24 24 / 1 shape(s)", "#ai:material-symbols:chevron-right-rounded ↔ 0 0 24 24 / 1 shape(s)", "#ai:material-symbols:chevron-right-rounded ↔ 0 0 24 24 / 1 shape(s)" …
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 14 text nodes — 0 headings, 0 eyebrows, 11 CTAs, 3 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 0 / build 12; icons: source 0 / build 16
+root "footer" — source: absent (no <footer> / [role="contentinfo"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 8 text nodes — 0 headings, 0 eyebrows, 5 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+
+Findings: 74 (8 structural 🔴)
+Tiers: looks-same 🔴 8 · nothing-lost 🟡 0 · accepted 🟢 16 (owner 0, auto 16) · advisory 66
+  🔴 ICON DIFF [main]: source inline svg #ai:material-symbols:chevron-right-rounded (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "ankylosaurus". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #ai:material-symbols:chevron-right-rounded (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "coelophysis". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #ai:material-symbols:chevron-right-rounded (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "chasmosaurus". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #ai:material-symbols:chevron-right-rounded (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "dracorex". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #ai:material-symbols:chevron-right-rounded (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "leaellynasaura". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #ai:material-symbols:chevron-right-rounded (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "nanotyrannus". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #ai:material-symbols:chevron-right-rounded (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "einiosaurus". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #ai:material-symbols:chevron-right-rounded (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "sinornithosaurus". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟠 EXTRA [header]: build cta "Mia's Dino-Fakten" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Home" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Alle Dinos" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dino des Monats" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fundorte" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Über mich" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Home" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Alle Dinos" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dino des Monats" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fundorte" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Über mich" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Impressum" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Datenschutz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "RSS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Astro" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Fuwari" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [main]: source body "/"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "/"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "/"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "/"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "/"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "/"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "/"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "/"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 ICON MOVED [main]: source inline svg #ai:material-symbols:tag-rounded (18×18) at "/ herbivore 🌿 / kreide 🦴" is at "herbivore 🌿 / kreide 🦴" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #ai:material-symbols:tag-rounded (18×18) at "/ trias 🦴 / jura 🦴 / karnivore 🥩" is at "trias 🦴 / jura 🦴 / karnivore 🥩" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #ai:material-symbols:tag-rounded (18×18) at "/ herbivore 🌿 / kreide 🦴" is at "herbivore 🌿 / kreide 🦴" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #ai:material-symbols:tag-rounded (18×18) at "/ herbivore 🌿 / kreide 🦴" is at "herbivore 🌿 / kreide 🦴" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #ai:material-symbols:tag-rounded (18×18) at "/ herbivore 🌿 / kreide 🦴" is at "herbivore 🌿 / kreide 🦴" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #ai:material-symbols:tag-rounded (18×18) at "/ karnivore 🥩 / kreide 🦴" is at "karnivore 🥩 / kreide 🦴" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #ai:material-symbols:tag-rounded (18×18) at "/ herbivore 🌿 / kreide 🦴" is at "herbivore 🌿 / kreide 🦴" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #ai:material-symbols:tag-rounded (18×18) at "/ karnivore 🥩 / kreide 🦴" is at "karnivore 🥩 / kreide 🦴" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA [header]: build body "Hell" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dunkel" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "System" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="Home" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="Alle Dinos" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="Dino des Monats" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="Fundorte" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="Über mich" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="Suche" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Suche" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Search Panel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="Suche" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Suche" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Light/Dark Mode" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Menu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build image logo.DA7imIqP_Z1y8C0K.webp (35×35) at "mia's dino-fakten" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "hell dunkel system" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "search panel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "hell dunkel system" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "light/dark mode" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "light/dark mode" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "light/dark mode" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "hell" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "dunkel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "system" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "menu" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "home" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "alle dinos" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "dino des monats" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "fundorte" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (18×18) at "über mich" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [footer]: build body "© 2024 Mia's Dino-Fakten. All Rights Reserved." has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [footer]: build body "/ /" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [footer]: build body "Powered by &" has no source source — Build copy with no source — invented/placeholder; confirm intended.

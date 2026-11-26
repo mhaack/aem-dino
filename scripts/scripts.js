@@ -11,6 +11,7 @@ import {
   loadCSS,
   buildBlock,
 } from './aem.js';
+import { applyScheme } from './scheme.js';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
   const innerTT = window.trustedTypes.createPolicy('tt-inner', {
@@ -160,7 +161,9 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
-  document.documentElement.lang = 'en';
+  import('./martech.js').then((m) => m.loadConsent());
+  document.documentElement.lang = 'de';
+  applyScheme();
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {
@@ -185,6 +188,7 @@ async function loadEager(doc) {
  */
 async function loadLazy(doc) {
   loadHeader(doc.querySelector('body > header'));
+  import('../widgets/search/search.js');
 
   const main = doc.querySelector('main');
   await loadSections(main);

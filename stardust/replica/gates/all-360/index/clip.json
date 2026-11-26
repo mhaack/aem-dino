@@ -1,0 +1,47 @@
+{
+ "url": "https://main--5013c7aa--aemcoder.aem.page/",
+ "at": "2026-11-19T14:56:29.873Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 8,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 0,
+  "textNodes": 75,
+  "controls": 54,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 8,
+   "clipper": "p",
+   "path": "article.card.post-card > div.post-text > div.post-excerpt > p",
+   "text": "der ankylosaurus ist einer der bekanntesten gepanzerten dino",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 8,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 75,
+   "controls": 57,
+   "total": 0
+  }
+ }
+}
