@@ -28,8 +28,15 @@
   overflow: hidden;
 }
 
+/* rows run edge to edge of the card; the inset moves into each row's padding */
+.categories .widget-body.categories-list {
+  padding-left: 0;
+  padding-right: 0;
+}
+
 .categories .categories-list a {
   display: block;
+  width: 100%;
 }
 
 /* small gap so each row's background reads as its own row */
@@ -41,17 +48,19 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  box-sizing: border-box;
+  width: 100%;
   height: 2.5rem;
-  padding-left: .75rem;
-  padding-right: .5rem;
-  border-radius: .5rem;
+  padding-left: 1.75rem;
+  padding-right: 1.5rem;
+  border-radius: 0;
   background: var(--btn-plain-bg-active);
   color: var(--list-fg);
   transition: all .15s var(--ease);
 }
 
 .categories .cat:hover {
-  padding-left: 1rem;
+  padding-left: 2rem;
   color: var(--primary);
   background: var(--btn-plain-bg-hover);
 }
