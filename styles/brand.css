@@ -1,0 +1,33 @@
+/* Brand tokens — Mia's Dino-Fakten (Fuwari theme, hue 75).
+   Extracted from https://dino-fakten.de (migration-work/brand.json). The theme palette itself
+   (--primary, --page-bg, --card-bg, --btn-*, --text-*) lives in styles.css :root. */
+:root {
+  /* fonts (Roboto, self-hosted in fonts.css) */
+  --heading-font-family: var(--body-font-family);
+
+  /* colors */
+  --background-color: var(--page-bg);
+  --text-color: rgb(0 0 0);
+  --link-color: var(--primary);
+  --link-hover-color: var(--primary);
+
+  /* prose (Tailwind typography) colors used by article and text pages */
+  --prose-fg: rgb(55 65 81);
+  --prose-strong: rgb(17 24 39);
+
+  /* heading sizes (desktop) */
+  --heading-font-size-xxl: 2.5rem;
+  --heading-font-size-xl: 1.5rem;
+  --heading-font-size-l: 1.125rem;
+
+  /* spacing */
+  --section-padding: 0;
+  --card-padding: 1.5rem 2.25rem 1rem;
+  --card-gap: 1rem;
+}
+
+:root.dark {
+  --text-color: rgb(255 255 255);
+  --prose-fg: rgb(209 213 219);
+  --prose-strong: rgb(255 255 255);
+}

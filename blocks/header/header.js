@@ -239,7 +239,9 @@ function bindBackToTop(root) {
  */
 export default async function decorate(block) {
   const navMeta = getMetadata('nav');
-  const navPath = navMeta ? new URL(navMeta, window.location).pathname : '/nav';
+  // Workspace previews serve pages under /content/: load the workspace nav there too.
+  const base = window.location.pathname.startsWith('/content/') ? '/content' : '';
+  const navPath = navMeta ? new URL(navMeta, window.location).pathname : `${base}/nav`;
   const fragment = await loadFragment(navPath);
 
   const root = document.createElement('div');

@@ -1,0 +1,22 @@
+{
+  "variantName": "dino-of-month",
+  "baseBlock": "custom",
+  "canonicalModel": "teaser",
+  "visualCharacteristics": "Sidebar widget card with a title bar, a featured dino thumbnail and name that link together to the dino page, and a date line.",
+  "contentPattern": "Rows: h3 widget title; image; paragraph with a link to the featured dino; paragraph with the date.",
+  "usage": {
+    "description": "\"Dino des Monats\" widget in the sidebar.",
+    "pagesUsing": [
+      "/index",
+      "/dinos/ankylosaurus/index",
+      "/category/dinos/index",
+      "/dinos/index",
+      "/about/index"
+    ],
+    "reuseCount": 4,
+    "lastUsed": "2026-11-26"
+  },
+  "reuseGuidance": "Use for a single featured item in the sidebar (image, linked name, date). Not for lists of items.",
+  "options": [],
+  "memberVariantIds": []
+}

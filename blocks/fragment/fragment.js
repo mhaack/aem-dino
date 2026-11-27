@@ -34,6 +34,14 @@ export async function loadFragment(path) {
       resetAttributeBase('img', 'src');
       resetAttributeBase('source', 'srcset');
 
+      // Page metadata is not fragment content (the published .plain.html already drops it;
+      // the workspace copy keeps it): remove it, and its section if nothing else is left.
+      main.querySelectorAll(':scope > div > div.metadata').forEach((meta) => {
+        const section = meta.parentElement;
+        meta.remove();
+        if (!section.children.length) section.remove();
+      });
+
       decorateMain(main);
       await loadSections(main);
       return main;

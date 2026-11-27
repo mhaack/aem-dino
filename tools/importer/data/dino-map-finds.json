@@ -1,0 +1,962 @@
+[
+ {
+  "iso3": "FRA",
+  "name": "France",
+  "finds": [
+   {
+    "name": "Compsognathus",
+    "slug": "compsognathus"
+   },
+   {
+    "name": "Iguanodon",
+    "slug": "iguanodon"
+   }
+  ]
+ },
+ {
+  "iso3": "CHE",
+  "name": "Switzerland",
+  "finds": [
+   {
+    "name": "Plateosaurus",
+    "slug": "plateosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "PRT",
+  "name": "Portugal",
+  "finds": [
+   {
+    "name": "Allosaurus",
+    "slug": "allosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "KAZ",
+  "name": "Kazakhstan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "MAR",
+  "name": "Morocco",
+  "finds": [
+   {
+    "name": "Spinosaurus",
+    "slug": "spinosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "NOR",
+  "name": "Norway",
+  "finds": [
+   {
+    "name": "Plateosaurus",
+    "slug": "plateosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "BGD",
+  "name": "Bangladesh",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "BEL",
+  "name": "Belgium",
+  "finds": [
+   {
+    "name": "Ichthyosaurus",
+    "slug": "ichthyosaurus"
+   },
+   {
+    "name": "Iguanodon",
+    "slug": "iguanodon"
+   }
+  ]
+ },
+ {
+  "iso3": "ISR",
+  "name": "Israel",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "LBY",
+  "name": "Libyan Arab Jamahiriya",
+  "finds": [
+   {
+    "name": "Spinosaurus",
+    "slug": "spinosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "MEX",
+  "name": "Mexico",
+  "finds": [
+   {
+    "name": "Lambeosaurus",
+    "slug": "lambeosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "ROU",
+  "name": "Romania",
+  "finds": [
+   {
+    "name": "Iguanodon",
+    "slug": "iguanodon"
+   }
+  ]
+ },
+ {
+  "iso3": "TZA",
+  "name": "United Republic of Tanzania",
+  "finds": [
+   {
+    "name": "Allosaurus",
+    "slug": "allosaurus"
+   },
+   {
+    "name": "Kentrosaurus",
+    "slug": "kentrosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "RUS",
+  "name": "Russian Federation",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "SGP",
+  "name": "Singapore",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "OMN",
+  "name": "Oman",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "KOR",
+  "name": "Republic of Korea",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "ARG",
+  "name": "Argentina",
+  "finds": [
+   {
+    "name": "Amargasaurus",
+    "slug": "amargasaurus"
+   },
+   {
+    "name": "Carnotaurus",
+    "slug": "carnotaurus"
+   },
+   {
+    "name": "Futalognkosaurus",
+    "slug": "futalognkosaurus"
+   },
+   {
+    "name": "Giganotosaurus",
+    "slug": "giganotosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "TKM",
+  "name": "Turkmenistan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "UZB",
+  "name": "Uzbekistan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "KWT",
+  "name": "Kuwait",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "BRN",
+  "name": "Brunei Darussalam",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "IRN",
+  "name": "Iran (Islamic Republic of)",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "ARE",
+  "name": "United Arab Emirates",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "SYR",
+  "name": "Syrian Arab Republic",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "LKA",
+  "name": "Sri Lanka",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "IDN",
+  "name": "Indonesia",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "YEM",
+  "name": "Yemen",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "USA",
+  "name": "United States of America",
+  "finds": [
+   {
+    "name": "Allosaurus",
+    "slug": "allosaurus"
+   },
+   {
+    "name": "Ankylosaurus",
+    "slug": "ankylosaurus"
+   },
+   {
+    "name": "Apatosaurus",
+    "slug": "apatosaurus"
+   },
+   {
+    "name": "Brachiosaurus",
+    "slug": "bachiosuarus"
+   },
+   {
+    "name": "Coelophysis",
+    "slug": "coelophysis"
+   },
+   {
+    "name": "Diabloceratops",
+    "slug": "diabloceratops"
+   },
+   {
+    "name": "Dracorex",
+    "slug": "dracorex"
+   },
+   {
+    "name": "Dromaeosaurus",
+    "slug": "dromaeosaurus"
+   },
+   {
+    "name": "Euoplocephalus",
+    "slug": "euoplocephalus"
+   },
+   {
+    "name": "Edmontosaurus",
+    "slug": "edmontosaurus"
+   },
+   {
+    "name": "Einiosaurus",
+    "slug": "einiosaurus"
+   },
+   {
+    "name": "Iguanodon",
+    "slug": "iguanodon"
+   },
+   {
+    "name": "Kosmoceratops",
+    "slug": "kosmoceratops"
+   },
+   {
+    "name": "Maiasaura",
+    "slug": "maiasaura"
+   },
+   {
+    "name": "Nanotyrannus",
+    "slug": "nanotyrannus"
+   },
+   {
+    "name": "Pachycephalosaurus",
+    "slug": "pachycephalosaurus"
+   },
+   {
+    "name": "Parasaurolophus",
+    "slug": "parasuarolophus"
+   },
+   {
+    "name": "Pentaceratops",
+    "slug": "pentaceratops"
+   },
+   {
+    "name": "Quetzalcoatlus",
+    "slug": "quetzalcoatlus"
+   },
+   {
+    "name": "Stegosaurus",
+    "slug": "stegosaurus"
+   },
+   {
+    "name": "Supersaurus",
+    "slug": "supersaurus"
+   },
+   {
+    "name": "Triceratops",
+    "slug": "triceratops"
+   },
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   },
+   {
+    "name": "Tyrannosaurus Rex",
+    "slug": "tyrannosaurus-rex"
+   },
+   {
+    "name": "Ugrunaaluk",
+    "slug": "ugrunaalug"
+   }
+  ]
+ },
+ {
+  "iso3": "CAN",
+  "name": "Canada",
+  "finds": [
+   {
+    "name": "Albertosaurus",
+    "slug": "albertosaurus"
+   },
+   {
+    "name": "Ankylosaurus",
+    "slug": "ankylosaurus"
+   },
+   {
+    "name": "Apatosaurus",
+    "slug": "apatosaurus"
+   },
+   {
+    "name": "Chasmosaurus",
+    "slug": "chasmosaurus"
+   },
+   {
+    "name": "Corythosaurus",
+    "slug": "corythosaurus"
+   },
+   {
+    "name": "Dromaeosaurus",
+    "slug": "dromaeosaurus"
+   },
+   {
+    "name": "Euoplocephalus",
+    "slug": "euoplocephalus"
+   },
+   {
+    "name": "Edmontosaurus",
+    "slug": "edmontosaurus"
+   },
+   {
+    "name": "Ichthyosaurus",
+    "slug": "ichthyosaurus"
+   },
+   {
+    "name": "Iguanodon",
+    "slug": "iguanodon"
+   },
+   {
+    "name": "Lambeosaurus",
+    "slug": "lambeosaurus"
+   },
+   {
+    "name": "Maiasaura",
+    "slug": "maiasaura"
+   },
+   {
+    "name": "Pachycephalosaurus",
+    "slug": "pachycephalosaurus"
+   },
+   {
+    "name": "Parasaurolophus",
+    "slug": "parasuarolophus"
+   },
+   {
+    "name": "Pentaceratops",
+    "slug": "pentaceratops"
+   },
+   {
+    "name": "Quetzalcoatlus",
+    "slug": "quetzalcoatlus"
+   },
+   {
+    "name": "Styracosaurus",
+    "slug": "styracosaurus"
+   },
+   {
+    "name": "Triceratops",
+    "slug": "triceratops"
+   },
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   },
+   {
+    "name": "Tyrannosaurus Rex",
+    "slug": "tyrannosaurus-rex"
+   }
+  ]
+ },
+ {
+  "iso3": "GRL",
+  "name": "Greenland",
+  "finds": [
+   {
+    "name": "Ichthyosaurus",
+    "slug": "ichthyosaurus"
+   },
+   {
+    "name": "Plateosaurus",
+    "slug": "plateosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "KGZ",
+  "name": "Kyrgyzstan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "GBR",
+  "name": "U.K. of Great Britain and Northern Ireland",
+  "finds": [
+   {
+    "name": "Ichthyosaurus",
+    "slug": "ichthyosaurus"
+   },
+   {
+    "name": "Iguanodon",
+    "slug": "iguanodon"
+   }
+  ]
+ },
+ {
+  "iso3": "BHR",
+  "name": "Bahrain",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "TLS",
+  "name": "Timor-Leste",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "EGY",
+  "name": "Egypt",
+  "finds": [
+   {
+    "name": "Spinosaurus",
+    "slug": "spinosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "DEU",
+  "name": "Germany",
+  "finds": [
+   {
+    "name": "Compsognathus",
+    "slug": "compsognathus"
+   },
+   {
+    "name": "Ichthyosaurus",
+    "slug": "ichthyosaurus"
+   },
+   {
+    "name": "Iguanodon",
+    "slug": "iguanodon"
+   },
+   {
+    "name": "Juravenator",
+    "slug": "juravenator"
+   },
+   {
+    "name": "Plateosaurus",
+    "slug": "plateosaurus"
+   }
+  ]
+ },
+ {
+  "iso3": "IND",
+  "name": "India",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "BTN",
+  "name": "Bhutan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "THA",
+  "name": "Thailand",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "NPL",
+  "name": "Nepal",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "SAU",
+  "name": "Saudi Arabia",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "TWN",
+  "name": "Taiwan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "VNM",
+  "name": "Vietnam",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "JOR",
+  "name": "Jordan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "QAT",
+  "name": "Qatar",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "KHM",
+  "name": "Cambodia",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "GEO",
+  "name": "Georgia",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "PAK",
+  "name": "Pakistan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "PRK",
+  "name": "Democratic People's Republic of Korea",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "MDV",
+  "name": "Maldives",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "LBN",
+  "name": "Lebanon",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "TJK",
+  "name": "Tajikistan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "PHL",
+  "name": "Philippines",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "AZE",
+  "name": "Azerbaijan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "MNG",
+  "name": "Mongolia",
+  "finds": [
+   {
+    "name": "Avimimus",
+    "slug": "avimimus"
+   },
+   {
+    "name": "Homalocephale",
+    "slug": "homalocephale"
+   },
+   {
+    "name": "Iguanodon",
+    "slug": "iguanodon"
+   },
+   {
+    "name": "Oviraptor",
+    "slug": "oviraptor"
+   },
+   {
+    "name": "Pinacosaurus",
+    "slug": "pinacosaurus"
+   },
+   {
+    "name": "Protoceratops",
+    "slug": "protoceratops"
+   },
+   {
+    "name": "Psittacosaurus",
+    "slug": "psittacosaurus"
+   },
+   {
+    "name": "Therizinosaurus",
+    "slug": "therizinosaurus"
+   },
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   },
+   {
+    "name": "Velociraptor",
+    "slug": "velociraptor"
+   }
+  ]
+ },
+ {
+  "iso3": "ESP",
+  "name": "Spain",
+  "finds": [
+   {
+    "name": "Iguanodon",
+    "slug": "iguanodon"
+   }
+  ]
+ },
+ {
+  "iso3": "AUS",
+  "name": "Australia",
+  "finds": [
+   {
+    "name": "Allosaurus",
+    "slug": "allosaurus"
+   },
+   {
+    "name": "Leaellynasaura",
+    "slug": "leaellynasaura"
+   },
+   {
+    "name": "Minmi",
+    "slug": "minmi"
+   },
+   {
+    "name": "Ozraptor",
+    "slug": "ozraptor"
+   }
+  ]
+ },
+ {
+  "iso3": "CHN",
+  "name": "China",
+  "finds": [
+   {
+    "name": "Avimimus",
+    "slug": "avimimus"
+   },
+   {
+    "name": "Coelophysis",
+    "slug": "coelophysis"
+   },
+   {
+    "name": "Incisivosaurus",
+    "slug": "incisivosaurus"
+   },
+   {
+    "name": "Microraptor",
+    "slug": "microraptor"
+   },
+   {
+    "name": "Pinacosaurus",
+    "slug": "pinacosaurus"
+   },
+   {
+    "name": "Sinornithosaurus",
+    "slug": "sinornithosaurus"
+   },
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   },
+   {
+    "name": "Yi ",
+    "slug": "yi"
+   },
+   {
+    "name": "Zhenyuanlong",
+    "slug": "zhenyuanlong"
+   }
+  ]
+ },
+ {
+  "iso3": "IRQ",
+  "name": "Iraq",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "MYS",
+  "name": "Malaysia",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "MMR",
+  "name": "Myanmar",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "AFG",
+  "name": "Afghanistan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "JPN",
+  "name": "Japan",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "LAO",
+  "name": "Lao People's Democratic Republic",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ },
+ {
+  "iso3": "ARM",
+  "name": "Armenia",
+  "finds": [
+   {
+    "name": "Troodon",
+    "slug": "troodon"
+   }
+  ]
+ }
+]

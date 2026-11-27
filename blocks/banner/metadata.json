@@ -1,0 +1,22 @@
+{
+  "variantName": "banner",
+  "baseBlock": "hero",
+  "canonicalModel": "hero",
+  "visualCharacteristics": "Full-width banner image that fades and scales in on load, with a small image-credit pill (icon, name, external-link icon) overlaid on the image.",
+  "contentPattern": "Row 1: banner image. Row 2 (optional): paragraph with a link to the image credit source.",
+  "usage": {
+    "description": "Top banner on the home page and other pages that share the sidebar + main layout; also sets up the page grid and the footer slot.",
+    "pagesUsing": [
+      "/index",
+      "/dinos/ankylosaurus/index",
+      "/category/dinos/index",
+      "/dinos/index",
+      "/about/index"
+    ],
+    "reuseCount": 4,
+    "lastUsed": "2026-11-26"
+  },
+  "reuseGuidance": "Use for a single decorative banner image with an optional credit link. Not for banners with headline text or calls to action.",
+  "options": [],
+  "memberVariantIds": []
+}

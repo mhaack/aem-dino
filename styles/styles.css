@@ -10,6 +10,8 @@
  * governing permissions and limitations under the License.
  */
 
+@import url('brand.css');
+
 /* Foundation — Mia's Dino-Fakten replica (Fuwari theme, hue 75).
    Tokens and reset lifted verbatim from stardust/prototypes/css/canon.css. */
 :root {
@@ -317,4 +319,421 @@ a .prosemirror-editor a:any-link {
 .prosemirror-editor p > a:any-link > :is(strong, em) {
   font-weight: inherit;
   font-style: inherit;
+}
+
+/* stylelint-disable no-descending-specificity -- rules below target distinct elements */
+
+/* ==========================================================================
+   Content cards — sections styled "white" (article, archive, text pages).
+   Values from the source's card-base cards and Tailwind prose
+   (migration-work/source-measurements.json).
+   ========================================================================== */
+main > .section.white {
+  padding: 1.5rem 1.5rem 1rem;
+  border-radius: var(--radius-large);
+  background: var(--card-bg);
+}
+
+main > .section.white.centered {
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+@media (width >= 768px) {
+  main > .section.white {
+    padding: var(--card-padding);
+  }
+
+  main > .section.white.centered {
+    padding: 1.5rem 2rem;
+  }
+}
+
+main > .section.white > div {
+  max-width: none;
+}
+
+/* --- Prose (article body, about, impressum, datenschutz) --- */
+main > .section.white .default-content-wrapper {
+  color: var(--prose-fg);
+  font-size: 1rem;
+  line-height: 1.75rem;
+}
+
+main > .section.white .default-content-wrapper p,
+main > .section.white .default-content-wrapper ul,
+main > .section.white .default-content-wrapper ol {
+  margin: 0 0 1.25rem;
+}
+
+main > .section.white .default-content-wrapper > :last-child {
+  margin-bottom: 0;
+}
+
+main > .section.white .default-content-wrapper strong {
+  color: var(--prose-strong);
+  font-weight: 600;
+}
+
+main > .section.white .default-content-wrapper p a:any-link,
+main > .section.white .default-content-wrapper li a:any-link {
+  position: relative;
+  margin: -.25rem;
+  padding: .25rem;
+  border-radius: .375rem;
+  color: var(--primary);
+  font-weight: 500;
+  text-decoration: underline dashed oklch(93% .04 var(--hue));
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition:
+    background-color .15s var(--ease),
+    text-decoration-color .15s var(--ease);
+}
+
+main > .section.white .default-content-wrapper p a:any-link:hover,
+main > .section.white .default-content-wrapper li a:any-link:hover {
+  background: var(--btn-plain-bg-hover);
+  text-decoration-color: var(--btn-plain-bg-hover);
+}
+
+main > .section.white .default-content-wrapper picture img {
+  margin: 2rem 0;
+  border-radius: .75rem;
+}
+
+main > .section.white .default-content-wrapper p:has(> picture:only-child) picture img {
+  margin: 0;
+}
+
+main > .section.white .default-content-wrapper p:has(> picture:only-child) {
+  margin: 2rem 0;
+}
+
+main > .section.white .default-content-wrapper h1 {
+  margin: 0 0 1.6rem;
+  color: var(--prose-strong);
+  font-size: 1.875rem;
+  font-weight: 800;
+  line-height: 2.25rem;
+}
+
+main > .section.white .default-content-wrapper h2 {
+  margin: 3rem 0 1.5rem;
+  color: var(--prose-strong);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 2rem;
+}
+
+main > .section.white .default-content-wrapper h3 {
+  margin: 2rem 0 .75rem;
+  color: var(--prose-strong);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 2rem;
+}
+
+main > .section.white .default-content-wrapper > :first-child {
+  margin-top: 0;
+}
+
+main > .section.white .default-content-wrapper ul {
+  padding-left: 1.625rem;
+  list-style: disc;
+}
+
+main > .section.white .default-content-wrapper ol {
+  padding-left: 1.625rem;
+  list-style: decimal;
+}
+
+main > .section.white .default-content-wrapper li {
+  margin: .5rem 0;
+  padding-left: .375rem;
+}
+
+/* --- Dino article header card: h1 with accent bar, tag line, cover image --- */
+main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 {
+  position: relative;
+  margin: 0 0 .75rem;
+  color: var(--text-90);
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 2.25rem;
+}
+
+main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 .375rem;
+  margin: 0 0 1.25rem;
+  color: var(--meta-divider);
+  font-size: .875rem;
+  line-height: 1.25rem;
+}
+
+/* the source's tag meta icon: a tinted 2rem box with a "#" glyph */
+main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p::before {
+  content: "#";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin-right: .125rem;
+  border-radius: .375rem;
+  background: var(--btn-regular-bg);
+  color: var(--btn-content);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p a:any-link {
+  margin: -.375rem;
+  padding: .375rem;
+  color: var(--meta-fg);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p a:any-link:hover {
+  background: none;
+  color: var(--primary);
+}
+
+main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper p:has(> picture:only-child) {
+  margin: 0 0 2rem;
+  overflow: hidden;
+  border-radius: .75rem;
+}
+
+main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper p:has(> picture:only-child) img {
+  width: 100%;
+  object-fit: cover;
+}
+
+@media (width >= 768px) {
+  main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 {
+    font-size: 2.5rem;
+    line-height: 2.75rem;
+  }
+
+  main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1::before {
+    content: "";
+    position: absolute;
+    top: .75rem;
+    left: -1.125rem;
+    width: .25rem;
+    height: 1.25rem;
+    border-radius: .375rem;
+    background: var(--primary);
+  }
+}
+
+/* --- Sources card ("Quellen") --- */
+main > .section.white .default-content-wrapper h2#quellen {
+  position: relative;
+  margin: 0 0 .5rem .5rem;
+  color: var(--heading-fg);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+}
+
+main > .section.white .default-content-wrapper h2#quellen::before {
+  content: "";
+  position: absolute;
+  top: 5.5px;
+  left: -1rem;
+  width: .25rem;
+  height: 1rem;
+  border-radius: .375rem;
+  background: var(--primary);
+}
+
+main > .section.white .default-content-wrapper h2#quellen + ul {
+  margin: 0 0 0 1.5rem;
+  padding: 0;
+  color: var(--primary);
+  line-height: 1.5rem;
+}
+
+main > .section.white .default-content-wrapper h2#quellen + ul li {
+  margin: 0 0 .25rem;
+  padding: 0;
+}
+
+main > .section.white .default-content-wrapper h2#quellen + ul a:any-link {
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+/* --- Centered title cards (archive, overview, map, dino of the month) --- */
+main > .section.white.centered .default-content-wrapper {
+  color: inherit;
+}
+
+main > .section.white.centered .default-content-wrapper h1 {
+  margin: 0 0 1.5rem;
+  color: var(--text-90);
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 2.25rem;
+}
+
+main > .section.white.centered .default-content-wrapper h1::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: .25rem;
+  margin: .25rem auto .5rem;
+  border-radius: 9999px;
+  background: var(--primary);
+}
+
+@media (width >= 768px) {
+  main > .section.white.centered .default-content-wrapper h1 {
+    font-size: 2.5rem;
+    line-height: 2.75rem;
+  }
+}
+
+main > .section.white.centered .default-content-wrapper p {
+  margin: 0 0 .5rem;
+  color: var(--heading-fg);
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+/* A–Z jump links (Alle Dinos): the source's btn-regular chips */
+main > .section.white.centered .default-content-wrapper ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+main > .section.white.centered .default-content-wrapper ol li {
+  flex: none;
+  margin: .25rem;
+  padding: 0;
+}
+
+main > .section.white.centered .default-content-wrapper ol a:any-link {
+  display: flex;
+  margin: 0;
+  font-weight: 400;
+  text-decoration: none;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  padding: 0 .75rem;
+  border-radius: .5rem;
+  background: var(--btn-regular-bg);
+  color: var(--btn-content);
+  font-size: .875rem;
+  line-height: 1.25rem;
+  transition: background-color .15s var(--ease);
+}
+
+main > .section.white.centered .default-content-wrapper ol a:any-link:hover {
+  background: var(--btn-regular-bg-hover);
+}
+
+main > .section.white.centered .default-content-wrapper ol a:any-link:active {
+  background: var(--btn-regular-bg-active);
+}
+
+/* Heading-only centered card ("Das ist euer Favorit im …") */
+main > .section.white.centered:not(:has(h1, .block)) {
+  padding: 0 2rem;
+}
+
+main > .section.white.centered:not(:has(h1)) .default-content-wrapper h2 {
+  margin: 1rem 0 .5rem;
+  color: var(--heading-fg);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+}
+
+/* Featured dino card (Dino des Monats): linked title + linked image */
+main > .section.white:has(h2:first-child > a:only-child) {
+  padding: 1.5rem 2rem;
+}
+
+main > .section.white .default-content-wrapper h2:first-child:has(> a:only-child) {
+  margin: 0 0 .75rem;
+  text-align: center;
+}
+
+main > .section.white .default-content-wrapper h2:first-child > a:only-child {
+  color: var(--text-90);
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 2.25rem;
+  text-decoration: none;
+  transition: color .15s var(--ease);
+}
+
+main > .section.white .default-content-wrapper h2:first-child > a:only-child:hover {
+  color: var(--primary);
+}
+
+main > .section.white:has(h2:first-child > a:only-child) .default-content-wrapper p:has(> a > picture) {
+  margin: 0;
+  padding: 0;
+}
+
+main > .section.white:has(h2:first-child > a:only-child) .default-content-wrapper p > a:has(> picture) {
+  display: block;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border-radius: .75rem;
+}
+
+main > .section.white:has(h2:first-child > a:only-child) .default-content-wrapper p > a > picture img {
+  width: 100%;
+  margin: 0;
+  object-fit: cover;
+}
+
+/* --- "Alle Dinos" letter group headers (letter + count) before each post-list --- */
+main > .section .default-content-wrapper:has(> h2 + p:last-child):has(+ .post-list-wrapper) {
+  display: flex;
+  align-items: center;
+  height: 3.75rem;
+}
+
+main > .section .default-content-wrapper:has(> h2 + p:last-child):has(+ .post-list-wrapper) > h2 {
+  flex: none;
+  width: 16.6667%;
+  color: var(--text-75);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 2rem;
+  text-align: center;
+}
+
+main > .section .default-content-wrapper:has(> h2 + p:last-child):has(+ .post-list-wrapper) > p {
+  flex: 1;
+  color: var(--text-50);
+}
+
+@media (width >= 768px) {
+  main > .section .default-content-wrapper:has(> h2 + p:last-child):has(+ .post-list-wrapper) > h2 {
+    width: 8.3333%;
+  }
+}
+
+/* Map card (Fundorte): the source's p-8 card around the dino-map block */
+main > .section.white.dino-map-container {
+  padding: 2rem;
 }

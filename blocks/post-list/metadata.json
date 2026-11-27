@@ -1,0 +1,19 @@
+{
+  "variantName": "post-list",
+  "baseBlock": "cards",
+  "canonicalModel": "cards",
+  "visualCharacteristics": "Section-title card followed by a vertical list of post cards: linked title with chevron, tag line with a tag icon and slash separators, excerpt text, and a cover image linking to the post with a hover shade.",
+  "contentPattern": "First row: h2 listing title. Then one row per post: cover image | h3 with link to the post, paragraph of tag links separated by \" / \", excerpt paragraph.",
+  "usage": {
+    "description": "Latest dinosaurs/posts listing on the home page.",
+    "pagesUsing": [
+      "/index",
+      "/dinos/index"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-11-26"
+  },
+  "reuseGuidance": "Use for any list of article or dino teaser cards with tags and excerpt. Not for grid-style image cards without text.",
+  "options": [],
+  "memberVariantIds": []
+}

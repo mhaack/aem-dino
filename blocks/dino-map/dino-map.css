@@ -1,0 +1,84 @@
+/* dino-map — values from the source map card (dino-fakten.de/map/): selection line
+   text-lg centered, link chips btn-regular, map 600px */
+.dino-map {
+  text-align: center;
+}
+
+.dino-map .dino-map-info {
+  position: relative;
+  margin: 0 0 .5rem;
+  color: var(--heading-fg);
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.dino-map .dino-map-country {
+  font-weight: 700;
+}
+
+.dino-map .dino-map-finds {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin: .5rem 0 0;
+  padding: 0;
+  color: var(--primary);
+  list-style: none;
+}
+
+.dino-map .dino-map-finds li {
+  flex: none;
+  margin: .25rem;
+}
+
+.dino-map .dino-map-finds a:any-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  padding: 0 .75rem;
+  border-radius: .5rem;
+  background: var(--btn-regular-bg);
+  color: var(--btn-content);
+  font-size: .875rem;
+  line-height: 1.25rem;
+  transition: background-color .15s var(--ease);
+}
+
+.dino-map .dino-map-finds a:any-link:hover {
+  background: var(--btn-regular-bg-hover);
+}
+
+.dino-map .dino-map-finds a:any-link:active {
+  background: var(--btn-regular-bg-active);
+}
+
+.dino-map .dino-map-map {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.dino-map .dino-map-marker {
+  display: block;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.dino-map .dino-map-marker img {
+  width: 32px;
+  height: 32px;
+}
+
+.dino-map .dino-map-marker:focus-visible {
+  border-radius: .375rem;
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}

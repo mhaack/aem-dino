@@ -1,0 +1,22 @@
+{
+  "variantName": "tag-list",
+  "baseBlock": "custom",
+  "canonicalModel": "links-list",
+  "visualCharacteristics": "Sidebar widget card with a title bar and a wrapping cloud of tag link pills.",
+  "contentPattern": "Row 1: h3 widget title. Row 2: bulleted list of tag links (or one paragraph per tag link).",
+  "usage": {
+    "description": "\"Tags\" widget in the sidebar.",
+    "pagesUsing": [
+      "/index",
+      "/dinos/ankylosaurus/index",
+      "/category/dinos/index",
+      "/dinos/index",
+      "/about/index"
+    ],
+    "reuseCount": 4,
+    "lastUsed": "2026-11-26"
+  },
+  "reuseGuidance": "Use for a sidebar cloud of tag links. For links with counts use categories.",
+  "options": [],
+  "memberVariantIds": []
+}

@@ -1,0 +1,16 @@
+{
+  "variantName": "cards-facts",
+  "baseBlock": "cards",
+  "canonicalModel": "cards",
+  "visualCharacteristics": {
+    "purpose": "compact summary of key facts as a centered, wrapping row of icon + text chips",
+    "layout": "White card containing a centered, wrapping row of fact chips in the primary colour; each chip is a small inline icon followed by one line of text \"Label: value\"."
+  },
+  "contentPattern": {
+    "structure": "one row per fact, with an optional icon cell (image or :icon: span) followed by a text cell \"Label: value\" (e.g. \"Lebenszeit: vor 70-66 Millionen Jahren\"); the text cell may be the only cell"
+  },
+  "usage": "Dinosaur fact summary (Lebenszeit, Familie, Fundort, Gefunden von, Ernährung, Gewicht, Länge) on all dinosaur profile pages, in a section with style white.",
+  "reuseGuidance": "Use for any short list of icon + one-line key/value facts shown as inline chips. Not for teaser cards with images, headings or excerpts (use post-list).",
+  "options": [],
+  "memberVariantIds": []
+}

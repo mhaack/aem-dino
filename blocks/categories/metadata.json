@@ -1,0 +1,22 @@
+{
+  "variantName": "categories",
+  "baseBlock": "custom",
+  "canonicalModel": "links-list",
+  "visualCharacteristics": "Sidebar widget card with a title bar and a list of category rows, each a full-width link showing the category name and its post count.",
+  "contentPattern": "Row 1: h3 widget title. Then one row per category: paragraph with a category link followed by the post count.",
+  "usage": {
+    "description": "\"Kategorien\" widget in the sidebar.",
+    "pagesUsing": [
+      "/index",
+      "/dinos/ankylosaurus/index",
+      "/category/dinos/index",
+      "/dinos/index",
+      "/about/index"
+    ],
+    "reuseCount": 4,
+    "lastUsed": "2026-11-26"
+  },
+  "reuseGuidance": "Use for a sidebar list of linked categories with counts. For a plain tag cloud use tag-list.",
+  "options": [],
+  "memberVariantIds": []
+}

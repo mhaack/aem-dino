@@ -21,7 +21,9 @@ function stripInstrumentation(el) {
  */
 export default async function decorate(block) {
   const footerMeta = getMetadata('footer');
-  const footerPath = footerMeta ? new URL(footerMeta, window.location).pathname : '/footer';
+  // Workspace previews serve pages under /content/: load the workspace footer there too.
+  const base = window.location.pathname.startsWith('/content/') ? '/content' : '';
+  const footerPath = footerMeta ? new URL(footerMeta, window.location).pathname : `${base}/footer`;
   const fragment = await loadFragment(footerPath);
 
   const root = document.createElement('div');

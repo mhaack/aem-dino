@@ -1,0 +1,11 @@
+{
+  "variantName": "dino-map",
+  "baseBlock": "custom",
+  "canonicalModel": "dino-map",
+  "visualCharacteristics": "Interactive 600px world map (MapLibre, Carto Voyager basemap) with countries that have dinosaur finds tinted amber (darker on hover) and a dinosaur icon marker per country; above the map a centered line shows the selected country and its dinosaurs as link chips.",
+  "contentPattern": "One row per country: cell 1 the country name with its ISO 3166-1 alpha-3 code in brackets, e.g. \"France (FRA)\"; cell 2 links to the dinosaur pages found there, separated by commas.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "The \"Fundorte\" page (/map): where in the world each dinosaur was found.",
+  "reuseGuidance": "Use for the dinosaur finds map only. Add a row to show a new country (its ISO3 code must exist in blocks/dino-map/countries.geojson); add a link to a row to list another dinosaur for that country."
+}

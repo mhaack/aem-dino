@@ -1,0 +1,575 @@
+{
+  "templates": [
+    {
+      "name": "dino-article",
+      "urls": [
+        "https://dino-fakten.de/dinos/albertosaurus/",
+        "https://dino-fakten.de/dinos/allosaurus/",
+        "https://dino-fakten.de/dinos/amargasaurus/",
+        "https://dino-fakten.de/dinos/ankylosaurus/",
+        "https://dino-fakten.de/dinos/apatosaurus/",
+        "https://dino-fakten.de/dinos/avimimus/",
+        "https://dino-fakten.de/dinos/bachiosuarus/",
+        "https://dino-fakten.de/dinos/carnotaurus/",
+        "https://dino-fakten.de/dinos/chasmosaurus/",
+        "https://dino-fakten.de/dinos/coelophysis/",
+        "https://dino-fakten.de/dinos/compsognathus/",
+        "https://dino-fakten.de/dinos/corythosaurus/",
+        "https://dino-fakten.de/dinos/diabloceratops/",
+        "https://dino-fakten.de/dinos/dracorex/",
+        "https://dino-fakten.de/dinos/dromaeosaurus/",
+        "https://dino-fakten.de/dinos/edmontosaurus/",
+        "https://dino-fakten.de/dinos/einiosaurus/",
+        "https://dino-fakten.de/dinos/euoplocephalus/",
+        "https://dino-fakten.de/dinos/futalognkosaurus/",
+        "https://dino-fakten.de/dinos/giganotosaurus/",
+        "https://dino-fakten.de/dinos/homalocephale/",
+        "https://dino-fakten.de/dinos/ichthyosaurus/",
+        "https://dino-fakten.de/dinos/iguanodon/",
+        "https://dino-fakten.de/dinos/incisivosaurus/",
+        "https://dino-fakten.de/dinos/juravenator/",
+        "https://dino-fakten.de/dinos/kentrosaurus/",
+        "https://dino-fakten.de/dinos/kosmoceratops/",
+        "https://dino-fakten.de/dinos/lambeosaurus/",
+        "https://dino-fakten.de/dinos/leaellynasaura/",
+        "https://dino-fakten.de/dinos/maiasaura/",
+        "https://dino-fakten.de/dinos/microraptor/",
+        "https://dino-fakten.de/dinos/minmi/",
+        "https://dino-fakten.de/dinos/nanotyrannus/",
+        "https://dino-fakten.de/dinos/oviraptor/",
+        "https://dino-fakten.de/dinos/ozraptor/",
+        "https://dino-fakten.de/dinos/pachycephalosaurus/",
+        "https://dino-fakten.de/dinos/parasuarolophus/",
+        "https://dino-fakten.de/dinos/pentaceratops/",
+        "https://dino-fakten.de/dinos/pinacosaurus/",
+        "https://dino-fakten.de/dinos/plateosaurus/",
+        "https://dino-fakten.de/dinos/protoceratops/",
+        "https://dino-fakten.de/dinos/psittacosaurus/",
+        "https://dino-fakten.de/dinos/quetzalcoatlus/",
+        "https://dino-fakten.de/dinos/sinornithosaurus/",
+        "https://dino-fakten.de/dinos/spinosaurus/",
+        "https://dino-fakten.de/dinos/stegosaurus/",
+        "https://dino-fakten.de/dinos/styracosaurus/",
+        "https://dino-fakten.de/dinos/supersaurus/",
+        "https://dino-fakten.de/dinos/therizinosaurus/",
+        "https://dino-fakten.de/dinos/triceratops/",
+        "https://dino-fakten.de/dinos/troodon/",
+        "https://dino-fakten.de/dinos/tyrannosaurus-rex/",
+        "https://dino-fakten.de/dinos/ugrunaalug/",
+        "https://dino-fakten.de/dinos/velociraptor/",
+        "https://dino-fakten.de/dinos/yi/",
+        "https://dino-fakten.de/dinos/zhenyuanlong/"
+      ],
+      "description": "Dinosaur profile article: title, facts list, images and body text, in the sidebar + main layout.",
+      "blocks": [
+        {
+          "name": "banner",
+          "instances": [
+            "#banner-wrapper"
+          ]
+        },
+        {
+          "name": "intro",
+          "instances": [
+            "#sidebar > div:first-child > div.card-base"
+          ]
+        },
+        {
+          "name": "dino-of-month",
+          "instances": [
+            "#sidebar widget-layout:has(#dotm)"
+          ]
+        },
+        {
+          "name": "categories",
+          "instances": [
+            "#sidebar widget-layout:has(#categories)"
+          ]
+        },
+        {
+          "name": "tag-list",
+          "instances": [
+            "#sidebar widget-layout:has(#tags)"
+          ]
+        },
+        {
+          "name": "cards-facts",
+          "instances": [
+            "#post-meta"
+          ]
+        }
+      ],
+      "representativeUrl": "https://dino-fakten.de/dinos/ankylosaurus/",
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Banner",
+          "selector": [
+            "#banner-wrapper"
+          ],
+          "style": null,
+          "blocks": [
+            "banner"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Sidebar: profile + Dino des Monats",
+          "selector": [
+            "#sidebar > div:first-child"
+          ],
+          "style": null,
+          "blocks": [
+            "intro",
+            "dino-of-month"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Sidebar: Kategorien + Tags",
+          "selector": [
+            "#sidebar-sticky"
+          ],
+          "style": null,
+          "blocks": [
+            "categories",
+            "tag-list"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4",
+          "name": "Post header card",
+          "selector": [
+            "#post-header"
+          ],
+          "style": "white",
+          "blocks": [],
+          "defaultContent": [
+            "#post-header h1",
+            "#post-header a[href*=\"/tags/\"]",
+            "#post-cover img"
+          ]
+        },
+        {
+          "id": "section-5",
+          "name": "Dino facts card",
+          "selector": [
+            "#post-meta"
+          ],
+          "style": "white",
+          "blocks": [
+            "cards-facts"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-6",
+          "name": "Article body card",
+          "selector": [
+            "#post-container"
+          ],
+          "style": "white",
+          "blocks": [],
+          "defaultContent": [
+            "#post-container"
+          ]
+        },
+        {
+          "id": "section-7",
+          "name": "Sources card (Quellen)",
+          "selector": [
+            "#content-wrapper > div.card-base"
+          ],
+          "style": "white",
+          "blocks": [],
+          "defaultContent": [
+            "#content-wrapper > div.card-base"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "archive-list",
+      "urls": [
+        "https://dino-fakten.de/category/dinos/",
+        "https://dino-fakten.de/category/meeressaurier/",
+        "https://dino-fakten.de/category/pterosaurier/",
+        "https://dino-fakten.de/category/uncategorized/",
+        "https://dino-fakten.de/tags/",
+        "https://dino-fakten.de/tags/herbivore/",
+        "https://dino-fakten.de/tags/jura/",
+        "https://dino-fakten.de/tags/karnivore/",
+        "https://dino-fakten.de/tags/kreide/",
+        "https://dino-fakten.de/tags/omnivore/",
+        "https://dino-fakten.de/tags/piscivore/",
+        "https://dino-fakten.de/tags/trias/"
+      ],
+      "description": "Category and tag archive pages: page title and a list of linked dinosaurs.",
+      "blocks": [
+        {
+          "name": "banner",
+          "instances": [
+            "#banner-wrapper"
+          ]
+        },
+        {
+          "name": "intro",
+          "instances": [
+            "#sidebar > div:first-child > div.card-base"
+          ]
+        },
+        {
+          "name": "dino-of-month",
+          "instances": [
+            "#sidebar widget-layout:has(#dotm)"
+          ]
+        },
+        {
+          "name": "categories",
+          "instances": [
+            "#sidebar widget-layout:has(#categories)"
+          ]
+        },
+        {
+          "name": "tag-list",
+          "instances": [
+            "#sidebar widget-layout:has(#tags)"
+          ]
+        },
+        {
+          "name": "cards-archive",
+          "instances": [
+            "#content-wrapper > div:nth-of-type(2)"
+          ]
+        }
+      ],
+      "representativeUrl": "https://dino-fakten.de/category/dinos/",
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Banner",
+          "selector": [
+            "#banner-wrapper"
+          ],
+          "style": null,
+          "blocks": [
+            "banner"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Sidebar: profile + Dino des Monats",
+          "selector": [
+            "#sidebar > div:first-child"
+          ],
+          "style": null,
+          "blocks": [
+            "intro",
+            "dino-of-month"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Sidebar: Kategorien + Tags",
+          "selector": [
+            "#sidebar-sticky"
+          ],
+          "style": null,
+          "blocks": [
+            "categories",
+            "tag-list"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4",
+          "name": "Archive title card",
+          "selector": [
+            "#content-wrapper > div.card-base.py-6.px-8"
+          ],
+          "style": "white, centered",
+          "blocks": [],
+          "defaultContent": [
+            "#content-wrapper > div.card-base.py-6.px-8"
+          ]
+        },
+        {
+          "id": "section-5",
+          "name": "Alphabetical archive",
+          "selector": [
+            "#content-wrapper > div:nth-of-type(2)"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-archive"
+          ],
+          "defaultContent": []
+        }
+      ]
+    },
+    {
+      "name": "dino-overview",
+      "urls": [
+        "https://dino-fakten.de/dinos/"
+      ],
+      "description": "\"Alle Dinos\" overview: grid of all dinosaurs with image and name.",
+      "blocks": [
+        {
+          "name": "banner",
+          "instances": [
+            "#banner-wrapper"
+          ]
+        },
+        {
+          "name": "intro",
+          "instances": [
+            "#sidebar > div:first-child > div.card-base"
+          ]
+        },
+        {
+          "name": "dino-of-month",
+          "instances": [
+            "#sidebar widget-layout:has(#dotm)"
+          ]
+        },
+        {
+          "name": "categories",
+          "instances": [
+            "#sidebar widget-layout:has(#categories)"
+          ]
+        },
+        {
+          "name": "tag-list",
+          "instances": [
+            "#sidebar widget-layout:has(#tags)"
+          ]
+        },
+        {
+          "name": "post-list",
+          "instances": [
+            "#content-wrapper > div.flex-col:has(h3)"
+          ]
+        }
+      ],
+      "representativeUrl": "https://dino-fakten.de/dinos/",
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Banner",
+          "selector": [
+            "#banner-wrapper"
+          ],
+          "style": null,
+          "blocks": [
+            "banner"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Sidebar: profile + Dino des Monats",
+          "selector": [
+            "#sidebar > div:first-child"
+          ],
+          "style": null,
+          "blocks": [
+            "intro",
+            "dino-of-month"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Sidebar: Kategorien + Tags",
+          "selector": [
+            "#sidebar-sticky"
+          ],
+          "style": null,
+          "blocks": [
+            "categories",
+            "tag-list"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4",
+          "name": "Title card with A-Z jump navigation",
+          "selector": [
+            "#content-wrapper > div.card-base.py-6.px-8"
+          ],
+          "style": "white, centered",
+          "blocks": [],
+          "defaultContent": [
+            "#content-wrapper > div.card-base.py-6.px-8 h1",
+            "#content-wrapper > div.card-base.py-6.px-8 ol"
+          ]
+        },
+        {
+          "id": "section-5",
+          "name": "All dinos grouped by letter",
+          "selector": [
+            "#content-wrapper > div.dino-letter-group",
+            "#content-wrapper > div.h-\\[3\\.75rem\\]",
+            "#content-wrapper > div.flex-col:has(h3)"
+          ],
+          "style": null,
+          "blocks": [
+            "post-list"
+          ],
+          "defaultContent": [
+            "#content-wrapper > div.dino-letter-group h2",
+            "#content-wrapper > div.dino-letter-group p"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "simple-page",
+      "urls": [
+        "https://dino-fakten.de/about/",
+        "https://dino-fakten.de/datenschutz/",
+        "https://dino-fakten.de/dino-des-monats/",
+        "https://dino-fakten.de/impressum/",
+        "https://dino-fakten.de/map/"
+      ],
+      "description": "Simple text pages: about, imprint, privacy, map and dino of the month.",
+      "blocks": [
+        {
+          "name": "banner",
+          "instances": [
+            "#banner-wrapper"
+          ]
+        },
+        {
+          "name": "intro",
+          "instances": [
+            "#sidebar > div:first-child > div.card-base"
+          ]
+        },
+        {
+          "name": "dino-of-month",
+          "instances": [
+            "#sidebar widget-layout:has(#dotm)"
+          ]
+        },
+        {
+          "name": "categories",
+          "instances": [
+            "#sidebar widget-layout:has(#categories)"
+          ]
+        },
+        {
+          "name": "tag-list",
+          "instances": [
+            "#sidebar widget-layout:has(#tags)"
+          ]
+        },
+        {
+          "name": "dino-map",
+          "instances": [
+            "astro-island[opts*=\"DinoMap\"]"
+          ]
+        }
+      ],
+      "representativeUrl": "https://dino-fakten.de/about/",
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Banner",
+          "selector": [
+            "#banner-wrapper"
+          ],
+          "style": null,
+          "blocks": [
+            "banner"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Sidebar: profile + Dino des Monats",
+          "selector": [
+            "#sidebar > div:first-child"
+          ],
+          "style": null,
+          "blocks": [
+            "intro",
+            "dino-of-month"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Sidebar: Kategorien + Tags",
+          "selector": [
+            "#sidebar-sticky"
+          ],
+          "style": null,
+          "blocks": [
+            "categories",
+            "tag-list"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4",
+          "name": "Title card",
+          "selector": [
+            "#content-wrapper > div.card-base:has(h1)"
+          ],
+          "style": "white, centered",
+          "blocks": [],
+          "defaultContent": [
+            "#content-wrapper > div.card-base:has(h1)"
+          ]
+        },
+        {
+          "id": "section-5",
+          "name": "Main text card",
+          "selector": [
+            "#content-wrapper > div:not(.card-base):not(.footer)"
+          ],
+          "style": "white",
+          "blocks": [],
+          "defaultContent": [
+            "#content-wrapper > div:not(.card-base):not(.footer)"
+          ]
+        },
+        {
+          "id": "section-6",
+          "name": "Second card",
+          "selector": [
+            "#content-wrapper > div.card-base:not(:has(h1)):nth-child(2)"
+          ],
+          "style": "white, centered",
+          "blocks": [
+            "dino-map"
+          ],
+          "defaultContent": [
+            "#content-wrapper > div.card-base:not(:has(h1)):nth-child(2)"
+          ]
+        },
+        {
+          "id": "section-7",
+          "name": "Third card",
+          "selector": [
+            "#content-wrapper > div.card-base:not(:has(h1)):nth-child(3)"
+          ],
+          "style": "white",
+          "blocks": [],
+          "defaultContent": [
+            "#content-wrapper > div.card-base:not(:has(h1)):nth-child(3)"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "projectType": "da"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variantName": "cards-archive",
+  "baseBlock": "cards",
+  "canonicalModel": "cards",
+  "visualCharacteristics": {
+    "purpose": "alphabetical archive of all dinos (or the dinos of one tag) drawn as a vertical timeline",
+    "layout": "Groups per first letter in order of first appearance: a letter heading with a count (\"6 Dinos\", \"1 Dino\"), then one timeline entry per dino on a dashed vertical line with a dot: the linked dino name and a line of tags (\"#Karnivore 🥩 #Kreide 🦴\")."
+  },
+  "contentPattern": {
+    "structure": "one row per dino with one cell: a paragraph holding the link to /dinos/<slug>/ and a plain-text tag paragraph (\"#Tag1 #Tag2\"); the tag paragraph is optional. Letter headings and counts are not authored: the block derives them from the first letter of the link text (or the cell text when there is no link)."
+  },
+  "usage": "Alphabetical dino archive on the category and tag archive pages (archive-list template, 12 pages, e.g. /category/dinos/).",
+  "reuseGuidance": "Use for any long alphabetical list of linked entries with a short tag line that should be grouped by first letter. Not for teaser cards with images or excerpts (use post-list) or short fact chips (use cards-facts). The count label is German (Dino/Dinos).",
+  "options": [],
+  "memberVariantIds": []
+}

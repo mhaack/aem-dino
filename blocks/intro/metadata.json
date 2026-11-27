@@ -1,0 +1,22 @@
+{
+  "variantName": "intro",
+  "baseBlock": "custom",
+  "canonicalModel": "text",
+  "visualCharacteristics": "White card with the page title, a short coloured accent rule below it, and a lede paragraph.",
+  "contentPattern": "One cell: an h1 page title followed by one or more lede paragraphs.",
+  "usage": {
+    "description": "Intro card at the top of the main column on the home page.",
+    "pagesUsing": [
+      "/index",
+      "/dinos/ankylosaurus/index",
+      "/category/dinos/index",
+      "/dinos/index",
+      "/about/index"
+    ],
+    "reuseCount": 4,
+    "lastUsed": "2026-11-26"
+  },
+  "reuseGuidance": "Use for a page title plus short introduction in a card. Not for long body text.",
+  "options": [],
+  "memberVariantIds": []
+}

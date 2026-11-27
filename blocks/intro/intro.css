@@ -36,3 +36,20 @@
     line-height: 2.75rem;
   }
 }
+
+/* Sidebar profile card (every page but home): the source's profile widget
+   (h2 1.5rem/2rem, accent, muted lede), stacked with the sidebar widgets */
+.intro-container:not(.post-list-container) .intro .intro-card {
+  margin-bottom: 0;
+}
+
+.intro-container:not(.post-list-container) .intro .intro-title :is(h1, h2, h3) {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  color: var(--text-color, #000);
+}
+
+.intro-container:not(.post-list-container) .intro .intro-lede p {
+  margin-bottom: .625rem;
+  color: var(--muted-fg);
+}
