@@ -1,0 +1,175 @@
+/*
+ * Dino Hero: hero image as a big rounded banner, title + tag pills overlaid
+ * bottom-left on a gradient scrim. Playful, kid-friendly styling for
+ * "Mia's Dino-Fakten"; colours stay in the site palette (hue 75) plus a few
+ * friendly accent hues for the tag pills.
+ */
+.dino-hero {
+  --dino-hero-radius: 2rem;
+
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: var(--dino-hero-radius);
+  background: var(--btn-regular-bg);
+  box-shadow: 0 .5rem 0 oklch(85% .08 var(--hue) / 60%);
+}
+
+.dark .dino-hero {
+  box-shadow: 0 .5rem 0 oklch(35% .05 var(--hue) / 70%);
+}
+
+.dino-hero .dino-hero-image picture,
+.dino-hero .dino-hero-image img {
+  display: block;
+  width: 100%;
+}
+
+.dino-hero .dino-hero-image img {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  min-height: 18rem;
+  object-fit: cover;
+}
+
+/* Overlay: title + tags, bottom-left, over a scrim that fades up into the image */
+.dino-hero .dino-hero-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .875rem;
+  padding: 6rem 2.5rem 2.25rem;
+  background: linear-gradient(
+    to top,
+    rgb(0 0 0 / 78%) 0%,
+    rgb(0 0 0 / 50%) 45%,
+    rgb(0 0 0 / 0%) 100%
+  );
+  color: #fff;
+}
+
+.dino-hero .dino-hero-title {
+  margin: 0;
+  max-width: 100%;
+  color: #fff;
+  font-family: ui-rounded, "Arial Rounded MT Bold", var(--body-font-family);
+  font-size: clamp(2.25rem, 1.25rem + 3.5vw, 4rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -.01em;
+  overflow-wrap: anywhere;
+  text-shadow:
+    0 .2rem 0 oklch(45% .13 var(--hue)),
+    0 .25rem 1rem rgb(0 0 0 / 45%);
+}
+
+/* Tag pills */
+.dino-hero .dino-hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 0;
+}
+
+.dino-hero .dino-hero-tag {
+  --chip-h: 145;
+
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  padding: .375rem 1rem;
+  border: 2px solid rgb(255 255 255 / 70%);
+  border-radius: 999px;
+  background: oklch(92% .1 var(--chip-h));
+  color: oklch(32% .1 var(--chip-h));
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  text-decoration: none;
+  box-shadow: 0 .2rem 0 oklch(55% .12 var(--chip-h) / 60%);
+  transition: transform .15s var(--ease), box-shadow .15s var(--ease);
+}
+
+.dino-hero .dino-hero-tag:nth-of-type(4n + 2) { --chip-h: 75; }
+.dino-hero .dino-hero-tag:nth-of-type(4n + 3) { --chip-h: 230; }
+.dino-hero .dino-hero-tag:nth-of-type(4n + 4) { --chip-h: 350; }
+
+.dino-hero .dino-hero-tag:hover,
+.dino-hero .dino-hero-tag:focus-visible {
+  transform: translateY(-2px) rotate(-2deg);
+  box-shadow: 0 .35rem 0 oklch(55% .12 var(--chip-h) / 60%);
+}
+
+.dino-hero .dino-hero-tag:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+/* No image authored: the overlay becomes a colourful banner of its own */
+.dino-hero.no-image .dino-hero-overlay {
+  position: static;
+  padding: 2.5rem;
+  background: linear-gradient(135deg, oklch(62% .15 var(--hue)), oklch(60% .14 145deg));
+}
+
+/* Extra authored content (e.g. an image credit) sits below the banner */
+.dino-hero .dino-hero-extra {
+  padding: .75rem 1.5rem;
+  color: var(--meta-fg);
+  font-size: .875rem;
+}
+
+.dino-hero .dino-hero-extra a {
+  color: var(--primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dino-hero .dino-hero-tag {
+    transition: none;
+  }
+
+  .dino-hero .dino-hero-tag:hover,
+  .dino-hero .dino-hero-tag:focus-visible {
+    transform: none;
+  }
+}
+
+/* Mobile: taller crop so the overlay has room; smaller title and pills */
+@media (width < 600px) {
+  .dino-hero {
+    --dino-hero-radius: 1.5rem;
+  }
+
+  .dino-hero .dino-hero-image img {
+    aspect-ratio: 4 / 3;
+    min-height: 16rem;
+  }
+
+  .dino-hero .dino-hero-overlay {
+    gap: .625rem;
+    padding: 4rem 1.25rem 1.25rem;
+    background: linear-gradient(
+      to top,
+      rgb(0 0 0 / 82%) 0%,
+      rgb(0 0 0 / 55%) 55%,
+      rgb(0 0 0 / 0%) 100%
+    );
+  }
+
+  .dino-hero .dino-hero-title {
+    font-size: 2.25rem;
+  }
+
+  .dino-hero .dino-hero-tag {
+    padding: .25rem .875rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .dino-hero.no-image .dino-hero-overlay {
+    padding: 1.75rem 1.25rem;
+  }
+}
