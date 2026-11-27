@@ -88,3 +88,112 @@
 ) img {
   opacity: 0;
 }
+
+/* ==========================================================================
+   Game-cover theme (body.game-cover, see styles.css): the fact chips become a
+   neon HUD stats panel — a framed panel of neon-outlined stat cards in a
+   responsive wrapping grid, glowing icon rings, monospace uppercase readouts.
+   Cards cycle cyan / pink / yellow. Other pages are unaffected.
+   ========================================================================== */
+body.game-cover .cards-facts > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  align-items: stretch;
+  gap: .875rem;
+  padding: 1rem;
+  border: 2px solid var(--gc-cyan);
+  border-radius: .75rem;
+  background: var(--gc-bg);
+  color: var(--gc-text);
+  box-shadow:
+    0 0 .75rem rgb(0 229 255 / 45%),
+    inset 0 0 1.5rem rgb(0 229 255 / 10%);
+}
+
+body.game-cover .cards-facts .cards-facts-item {
+  --hud: var(--gc-cyan);
+
+  gap: .875rem;
+  min-width: 0;
+  margin: 0;
+  padding: .75rem 1rem;
+  border: 2px solid var(--hud);
+  border-radius: .5rem;
+  background: var(--gc-card);
+  box-shadow:
+    0 0 .625rem color-mix(in srgb, var(--hud) 55%, transparent),
+    inset 0 0 .75rem color-mix(in srgb, var(--hud) 15%, transparent);
+}
+
+body.game-cover .cards-facts .cards-facts-item:nth-child(3n + 2) {
+  --hud: var(--gc-pink);
+}
+
+body.game-cover .cards-facts .cards-facts-item:nth-child(3n + 3) {
+  --hud: var(--gc-yellow);
+}
+
+/* icon badge: a glowing neon ring; the glyph takes the neon via currentcolor */
+body.game-cover .cards-facts .cards-facts-icon {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0;
+  border-radius: 50%;
+  background: var(--gc-bg);
+  color: var(--hud);
+  box-shadow:
+    0 0 0 2px var(--hud),
+    0 0 .75rem color-mix(in srgb, var(--hud) 75%, transparent);
+}
+
+body.game-cover .cards-facts .cards-facts-text {
+  min-width: 0;
+  color: var(--gc-text);
+  font-family: var(--gc-mono-font);
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+body.game-cover .cards-facts .cards-facts-text a {
+  color: var(--hud);
+}
+
+@keyframes cards-facts-hud-pulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 .625rem color-mix(in srgb, var(--hud) 55%, transparent),
+      inset 0 0 .75rem color-mix(in srgb, var(--hud) 15%, transparent);
+  }
+
+  50% {
+    box-shadow:
+      0 0 1.125rem color-mix(in srgb, var(--hud) 80%, transparent),
+      inset 0 0 1rem color-mix(in srgb, var(--hud) 25%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body.game-cover .cards-facts .cards-facts-item {
+    animation: cards-facts-hud-pulse 3s ease-in-out infinite;
+  }
+
+  body.game-cover .cards-facts .cards-facts-item:nth-child(3n + 2) {
+    animation-delay: -1s;
+  }
+
+  body.game-cover .cards-facts .cards-facts-item:nth-child(3n + 3) {
+    animation-delay: -2s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.game-cover .cards-facts .cards-facts-item {
+    animation: none;
+  }
+}

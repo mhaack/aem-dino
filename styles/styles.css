@@ -737,3 +737,97 @@ main > .section .default-content-wrapper:has(> h2 + p:last-child):has(+ .post-li
 main > .section.white.dino-map-container {
   padding: 2rem;
 }
+
+/* ==========================================================================
+   Page theme: neon "game cover" (dino detail pages, e.g. Tyrannosaurus Rex).
+   Turned on per page with page metadata `theme: game-cover`, which puts
+   .game-cover on <body>. Everything here is gated on body.game-cover, so no
+   other page changes. The palette is defined once here and reused by the
+   themed blocks (dino-hero, cards-facts).
+   ========================================================================== */
+body.game-cover {
+  /* palette */
+  --gc-bg: #141216;
+  --gc-card: #1c1a1f;
+  --gc-pink: #ff2d95;
+  --gc-cyan: #00e5ff;
+  --gc-yellow: #d4ff00;
+  --gc-text: #f5f5f5;
+  --gc-text-soft: #cfcfd6;
+  --gc-edge: #2e2b33;
+  --gc-display-font: "Roboto Condensed", "Arial Narrow", "Helvetica Neue", impact, var(--body-font-family);
+  --gc-mono-font: ui-monospace, "SFMono-Regular", menlo, monospace;
+
+  /* the site's tokens, re-pointed at the palette so the whole page reads dark */
+  --page-bg: var(--gc-bg);
+  --card-bg: var(--gc-card);
+  --primary: var(--gc-pink);
+  --title-active: var(--gc-yellow);
+  --heading-fg: var(--gc-text);
+  --text-color: var(--gc-text);
+  --text-90: rgb(245 245 245 / 94%);
+  --text-75: rgb(245 245 245 / 82%);
+  --text-50: rgb(245 245 245 / 64%);
+  --plain-fg: rgb(245 245 245 / 82%);
+  --list-fg: var(--gc-text-soft);
+  --muted-fg: var(--gc-text-soft);
+  --meta-fg: var(--gc-text-soft);
+  --prose-fg: var(--gc-text-soft);
+  --prose-strong: var(--gc-text);
+  --link-color: var(--gc-cyan);
+  --link-hover-color: var(--gc-yellow);
+  --deep-text: var(--gc-bg);
+  --btn-content: var(--gc-cyan);
+  --btn-regular-bg: var(--gc-edge);
+  --btn-regular-bg-hover: #3a3640;
+  --btn-regular-bg-active: #46424d;
+  --btn-plain-bg-hover: var(--gc-edge);
+  --btn-plain-bg-active: #242128;
+  --btn-card-bg-hover: #242128;
+  --btn-card-bg-active: var(--gc-edge);
+  --float-panel-bg: var(--gc-card);
+  --meta-divider: rgb(245 245 245 / 30%);
+  --dash: rgb(245 245 245 / 16%);
+  --field-bg: rgb(245 245 245 / 7%);
+  --field-bg-hover: rgb(245 245 245 / 12%);
+  --field-icon: rgb(245 245 245 / 45%);
+
+  background: var(--page-bg);
+  color: var(--gc-text);
+  color-scheme: dark;
+}
+
+/* the page canvas behind <body> (overscroll, short pages) */
+html:has(body.game-cover) {
+  background: #141216;
+}
+
+/* the surrounding "white" content cards become charcoal cards with light text */
+body.game-cover main > .section.white {
+  border: 1px solid var(--gc-edge);
+  background: var(--gc-card);
+  color: var(--gc-text);
+}
+
+body.game-cover main > .section.white .default-content-wrapper {
+  color: var(--gc-text-soft);
+}
+
+body.game-cover main > .section.white .default-content-wrapper :is(h1, h2, h3, strong) {
+  color: var(--gc-text);
+}
+
+body.game-cover main > .section.white .default-content-wrapper :is(p, li) a:any-link {
+  color: var(--gc-cyan);
+  text-decoration-color: rgb(0 229 255 / 40%);
+}
+
+body.game-cover main > .section.white .default-content-wrapper :is(p, li) a:any-link:hover {
+  color: var(--gc-yellow);
+  text-decoration-color: var(--gc-yellow);
+}
+
+/* the sidebar profile lede is a fixed grey in the intro block; lift it on charcoal */
+body.game-cover .intro .intro-lede p {
+  color: var(--gc-text-soft);
+}

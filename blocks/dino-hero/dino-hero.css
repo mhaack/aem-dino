@@ -1,0 +1,247 @@
+/*
+ * Dino Hero: neon "game cover". The cover image in a heavy neon frame, the title
+ * (condensed italic, tilted, outlined, neon glow) and "mission-tag" chips overlaid
+ * bottom-left. Mobile-first.
+ *
+ * Colours come from the game-cover palette defined once in styles.css
+ * (body.game-cover --gc-*); the fallbacks are the same values, so the block
+ * still renders as designed on a page without the theme.
+ */
+.dino-hero {
+  --dh-bg: var(--gc-bg, #141216);
+  --dh-card: var(--gc-card, #1c1a1f);
+  --dh-pink: var(--gc-pink, #ff2d95);
+  --dh-cyan: var(--gc-cyan, #00e5ff);
+  --dh-yellow: var(--gc-yellow, #d4ff00);
+  --dh-text: var(--gc-text, #f5f5f5);
+
+  position: relative;
+  color: var(--dh-text);
+}
+
+/* --- Media: framed cover image --- */
+.dino-hero .dino-hero-media {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid var(--dh-cyan);
+  border-radius: 1rem;
+  background: var(--dh-bg);
+  box-shadow:
+    0 0 0 3px var(--dh-bg),
+    0 0 0 6px var(--dh-pink),
+    0 0 1.25rem rgb(0 229 255 / 55%),
+    0 0 2.75rem rgb(255 45 149 / 40%);
+}
+
+.dino-hero .dino-hero-media picture,
+.dino-hero .dino-hero-media img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+.dino-hero .dino-hero-media img {
+  height: auto;
+  aspect-ratio: 4 / 5;
+  min-height: 22rem;
+  object-fit: cover;
+}
+
+/* --- Overlay: title above, tags pinned bottom-left, on a scrim --- */
+.dino-hero .dino-hero-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 5rem 1.25rem 1.25rem;
+  background: linear-gradient(
+    to top,
+    rgb(20 18 22 / 92%) 0%,
+    rgb(20 18 22 / 60%) 50%,
+    rgb(20 18 22 / 0%) 100%
+  );
+}
+
+.dino-hero .dino-hero-title {
+  margin: 0 0 -.25rem .25rem;
+  max-width: 100%;
+  color: var(--dh-yellow);
+  font-family: var(--gc-display-font, "Roboto Condensed", "Arial Narrow", impact, sans-serif);
+  font-size: clamp(2.5rem, 9vw, 5rem);
+  font-stretch: condensed;
+  font-style: italic;
+  font-weight: 900;
+  line-height: .95;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+  transform: rotate(-3deg) skewX(-4deg);
+  transform-origin: left bottom;
+  -webkit-text-stroke: 2px var(--dh-bg);
+  text-shadow:
+    3px 3px 0 var(--dh-bg),
+    0 0 .375rem rgb(255 45 149 / 90%),
+    0 0 1.25rem rgb(255 45 149 / 65%),
+    0 0 2.5rem rgb(0 229 255 / 45%);
+}
+
+/* --- Tags: neon "mission-tag" chips --- */
+.dino-hero .dino-hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dino-hero .dino-hero-tags li {
+  --chip: var(--dh-cyan);
+
+  display: flex;
+}
+
+.dino-hero .dino-hero-tags li:nth-child(even) {
+  --chip: var(--dh-pink);
+}
+
+.dino-hero .dino-hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  padding: .3125rem .75rem;
+  border: 2px solid var(--chip);
+  border-radius: .3125rem;
+  background: var(--dh-bg);
+  color: var(--chip);
+  font-family: var(--gc-mono-font, ui-monospace, "SFMono-Regular", menlo, monospace);
+  font-size: .8125rem;
+  font-weight: 700;
+  line-height: 1.25rem;
+  letter-spacing: .08em;
+  text-decoration: none;
+  text-transform: uppercase;
+  text-shadow: 0 0 .375rem color-mix(in srgb, var(--chip) 70%, transparent);
+  box-shadow:
+    0 0 .5rem color-mix(in srgb, var(--chip) 60%, transparent),
+    inset 0 0 .5rem color-mix(in srgb, var(--chip) 20%, transparent);
+}
+
+.dino-hero .dino-hero-tag:hover,
+.dino-hero .dino-hero-tag:focus-visible {
+  background: color-mix(in srgb, var(--chip) 18%, var(--dh-bg));
+  color: var(--dh-text);
+  box-shadow:
+    0 0 .875rem var(--chip),
+    inset 0 0 .75rem color-mix(in srgb, var(--chip) 35%, transparent);
+}
+
+.dino-hero .dino-hero-tag:focus-visible {
+  outline: 2px solid var(--dh-yellow);
+  outline-offset: 2px;
+}
+
+/* --- No image authored: the overlay stands alone on a framed charcoal panel --- */
+.dino-hero.no-image .dino-hero-overlay {
+  position: static;
+  padding: 2.5rem 1.25rem 1.5rem;
+  border: 3px solid var(--dh-cyan);
+  border-radius: 1rem;
+  background: var(--dh-card);
+  box-shadow: 0 0 0 3px var(--dh-bg), 0 0 0 6px var(--dh-pink), 0 0 1.25rem rgb(0 229 255 / 55%);
+}
+
+/* --- Extra authored content (e.g. an image credit), below the cover --- */
+.dino-hero .dino-hero-extra {
+  margin-top: 1rem;
+  color: var(--dh-text);
+  font-size: .875rem;
+}
+
+.dino-hero .dino-hero-extra a {
+  color: var(--dh-cyan);
+}
+
+/* --- Wider screens: landscape cover, more room --- */
+@media (width >= 768px) {
+  .dino-hero .dino-hero-media img {
+    aspect-ratio: 16 / 9;
+    min-height: 24rem;
+  }
+
+  .dino-hero .dino-hero-overlay {
+    gap: 1.25rem;
+    padding: 7rem 2.25rem 2rem;
+  }
+
+  .dino-hero .dino-hero-tag {
+    font-size: .875rem;
+  }
+}
+
+/* --- Glow pulse: only for visitors who have not asked for reduced motion --- */
+@keyframes dino-hero-title-pulse {
+  0%,
+  100% {
+    text-shadow:
+      3px 3px 0 var(--dh-bg),
+      0 0 .375rem rgb(255 45 149 / 90%),
+      0 0 1.25rem rgb(255 45 149 / 65%),
+      0 0 2.5rem rgb(0 229 255 / 45%);
+  }
+
+  50% {
+    text-shadow:
+      3px 3px 0 var(--dh-bg),
+      0 0 .5rem rgb(255 45 149 / 100%),
+      0 0 1.75rem rgb(255 45 149 / 85%),
+      0 0 3.5rem rgb(0 229 255 / 70%);
+  }
+}
+
+@keyframes dino-hero-frame-pulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 3px var(--dh-bg),
+      0 0 0 6px var(--dh-pink),
+      0 0 1.25rem rgb(0 229 255 / 55%),
+      0 0 2.75rem rgb(255 45 149 / 40%);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 3px var(--dh-bg),
+      0 0 0 6px var(--dh-pink),
+      0 0 1.75rem rgb(0 229 255 / 80%),
+      0 0 3.75rem rgb(255 45 149 / 60%);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dino-hero .dino-hero-title {
+    animation: dino-hero-title-pulse 3s ease-in-out infinite;
+  }
+
+  .dino-hero .dino-hero-media {
+    animation: dino-hero-frame-pulse 3s ease-in-out infinite;
+  }
+
+  .dino-hero .dino-hero-tag {
+    transition: background-color .15s ease, color .15s ease, box-shadow .15s ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dino-hero .dino-hero-title,
+  .dino-hero .dino-hero-media {
+    animation: none;
+  }
+
+  .dino-hero .dino-hero-tag {
+    transition: none;
+  }
+}
