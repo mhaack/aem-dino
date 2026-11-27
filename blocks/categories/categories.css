@@ -32,20 +32,26 @@
   display: block;
 }
 
+/* small gap so each row's background reads as its own row */
+.categories .categories-list a + a {
+  margin-top: .25rem;
+}
+
 .categories .cat {
   display: flex;
   align-items: center;
   justify-content: space-between;
   height: 2.5rem;
-  padding-left: .5rem;
+  padding-left: .75rem;
   padding-right: .5rem;
   border-radius: .5rem;
+  background: var(--btn-plain-bg-active);
   color: var(--list-fg);
   transition: all .15s var(--ease);
 }
 
 .categories .cat:hover {
-  padding-left: .75rem;
+  padding-left: 1rem;
   color: var(--primary);
   background: var(--btn-plain-bg-hover);
 }
