@@ -107,3 +107,81 @@
 .dino-of-month .dotm-name p:hover {
   color: var(--primary);
 }
+
+/* Kid-friendly look on the dinosaur pages (palette and scope: styles.css) */
+:root:has(main .cards-facts) .dino-of-month .widget {
+  padding-bottom: 1.25rem;
+}
+
+:root:has(main .cards-facts) .dino-of-month .widget-title :is(h2, h3, h4) {
+  margin-top: 1.25rem;
+  color: var(--kid-ink);
+  font-size: 1.25rem;
+  font-weight: 900;
+}
+
+:root:has(main .cards-facts) .dino-of-month .widget-title :is(h2, h3, h4)::before {
+  top: 6px;
+  border-radius: 9999px;
+  background: var(--kid-purple);
+}
+
+:root:has(main .cards-facts) .dino-of-month .dotm {
+  gap: .75rem;
+}
+
+:root:has(main .cards-facts) .dino-of-month .dotm-link {
+  border-radius: 1.25rem;
+}
+
+:root:has(main .cards-facts) .dino-of-month .thumb,
+:root:has(main .cards-facts) .dino-of-month .thumb::after {
+  border-radius: 1.25rem;
+}
+
+:root:has(main .cards-facts) .dino-of-month .thumb {
+  box-shadow: var(--kid-shadow);
+}
+
+:root:has(main .cards-facts) .dino-of-month .dotm-link:hover .thumb::after {
+  background: rgb(109 40 217 / 12%);
+}
+
+/* the month as a little purple pill */
+:root:has(main .cards-facts) .dino-of-month .date p {
+  padding: .25rem .875rem;
+  border-radius: 9999px;
+  background: var(--kid-purple-soft);
+  color: var(--kid-purple);
+  font-size: .9375rem;
+  font-weight: 800;
+}
+
+:root:has(main .cards-facts) .dino-of-month .dotm-name p {
+  color: var(--kid-ink);
+  font-size: 1.125rem;
+  font-weight: 800;
+}
+
+:root:has(main .cards-facts) .dino-of-month .dotm-name p:hover {
+  color: var(--kid-purple);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:has(main .cards-facts) .dino-of-month .thumb {
+    transition: transform .3s var(--kid-bounce), box-shadow .2s ease;
+  }
+
+  :root:has(main .cards-facts) .dino-of-month .thumb img {
+    transition: transform .4s ease;
+  }
+
+  :root:has(main .cards-facts) .dino-of-month .dotm-link:hover .thumb {
+    transform: translateY(-4px) rotate(-1.5deg);
+    box-shadow: var(--kid-shadow-hover);
+  }
+
+  :root:has(main .cards-facts) .dino-of-month .dotm-link:hover .thumb img {
+    transform: scale(1.06);
+  }
+}

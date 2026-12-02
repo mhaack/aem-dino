@@ -737,3 +737,288 @@ main > .section .default-content-wrapper:has(> h2 + p:last-child):has(+ .post-li
 main > .section.white.dino-map-container {
   padding: 2rem;
 }
+
+/* ==========================================================================
+   Kid-friendly look — dinosaur pages only.
+   Scoped with :root:has(main .cards-facts): the fact block appears on every
+   dinosaur page and nowhere else, so no content or metadata change is needed
+   and all other pages keep the standard look.
+   Rounded Nunito type, bright colours that all pass WCAG AA for text in both
+   colour schemes, big rounded corners, roomy spacing and bouncy hovers
+   (movement only when the visitor has not asked for reduced motion).
+   ========================================================================== */
+:root:has(main .cards-facts) {
+  /* palette — light scheme */
+  --kid-ink: #1f2544;
+  --kid-text: #343a55;
+  --kid-muted: #4f5672;
+  --kid-page: #fff6e5;
+  --kid-card: #fff;
+  --kid-on-accent: #fff;
+  --kid-orange: #9a4507;
+  --kid-orange-soft: #ffedd5;
+  --kid-green: #26692a;
+  --kid-green-soft: #e2f5d3;
+  --kid-blue: #1d4ed8;
+  --kid-blue-soft: #dce9ff;
+  --kid-pink: #be185d;
+  --kid-pink-soft: #fde4f1;
+  --kid-purple: #6d28d9;
+  --kid-purple-soft: #ece6ff;
+  --kid-yellow: #ffd43b;
+  --kid-yellow-soft: #fff3bf;
+  --kid-rainbow: linear-gradient(90deg, var(--kid-orange) 0 25%, var(--kid-green) 25% 50%, var(--kid-blue) 50% 75%, var(--kid-pink) 75%);
+  --kid-radius: 1.25rem;
+  --kid-shadow: 0 .25rem 0 rgb(31 37 68 / 8%), 0 .75rem 1.75rem rgb(31 37 68 / 8%);
+  --kid-shadow-hover: 0 .375rem 0 rgb(31 37 68 / 10%), 0 1.25rem 2.25rem rgb(31 37 68 / 16%);
+  --kid-bounce: cubic-bezier(.34, 1.56, .64, 1);
+
+  /* the site's tokens, pointed at the playful palette */
+  --body-font-family: nunito, ui-rounded, "Arial Rounded MT Bold", roboto, roboto-fallback, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --radius-large: 2rem;
+  --page-bg: var(--kid-page);
+  --card-bg: var(--kid-card);
+  --primary: var(--kid-orange);
+  --title-active: var(--kid-orange);
+  --heading-fg: var(--kid-ink);
+  --text-color: var(--kid-ink);
+  --text-90: var(--kid-ink);
+  --text-75: var(--kid-text);
+  --text-50: var(--kid-muted);
+  --plain-fg: var(--kid-text);
+  --list-fg: var(--kid-text);
+  --muted-fg: var(--kid-muted);
+  --meta-fg: var(--kid-muted);
+  --prose-fg: var(--kid-text);
+  --prose-strong: var(--kid-ink);
+  --btn-content: var(--kid-orange);
+  --btn-regular-bg: var(--kid-orange-soft);
+  --btn-regular-bg-hover: #fed7aa;
+  --btn-regular-bg-active: #fdba74;
+  --btn-plain-bg-hover: var(--kid-yellow-soft);
+  --btn-plain-bg-active: #ffe58a;
+}
+
+/* palette — dark scheme: light accents on the site's dark surfaces */
+:root.dark:has(main .cards-facts) {
+  --kid-ink: #f7f8ff;
+  --kid-text: #dde1ef;
+  --kid-muted: #b9bfd6;
+  --kid-page: oklch(16% .014 var(--hue));
+  --kid-card: oklch(23% .015 var(--hue));
+  --kid-on-accent: oklch(16% .014 var(--hue));
+  --kid-orange: #fdba74;
+  --kid-orange-soft: rgb(253 186 116 / 16%);
+  --kid-green: #86efac;
+  --kid-green-soft: rgb(134 239 172 / 14%);
+  --kid-blue: #93c5fd;
+  --kid-blue-soft: rgb(147 197 253 / 16%);
+  --kid-pink: #f9a8d4;
+  --kid-pink-soft: rgb(249 168 212 / 15%);
+  --kid-purple: #c4b5fd;
+  --kid-purple-soft: rgb(196 181 253 / 16%);
+  --kid-yellow-soft: rgb(255 212 59 / 16%);
+  --kid-shadow: 0 .25rem 0 rgb(0 0 0 / 30%), 0 .75rem 1.75rem rgb(0 0 0 / 35%);
+  --kid-shadow-hover: 0 .375rem 0 rgb(0 0 0 / 35%), 0 1.25rem 2.25rem rgb(0 0 0 / 45%);
+  --btn-regular-bg-hover: rgb(253 186 116 / 26%);
+  --btn-regular-bg-active: rgb(253 186 116 / 34%);
+  --btn-plain-bg-active: rgb(255 212 59 / 24%);
+}
+
+/* --- Cards: big rounded corners, soft lifted shadow, roomy padding --- */
+:root:has(main .cards-facts) .card,
+:root:has(main .cards-facts) main > .section.white {
+  box-shadow: var(--kid-shadow);
+}
+
+:root:has(main .cards-facts) main > .section.white {
+  padding: 1.75rem 1.5rem;
+}
+
+:root:has(main .cards-facts) main:has(.banner) > .section.white {
+  margin-bottom: 1.5rem;
+}
+
+@media (width >= 768px) {
+  :root:has(main .cards-facts) main > .section.white {
+    padding: 2.25rem 2.75rem;
+  }
+}
+
+/* --- Reading text: larger, airy, friendly --- */
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper {
+  font-size: 1.1875rem;
+  line-height: 1.85;
+}
+
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper p,
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper ul,
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper ol {
+  margin-bottom: 1.5rem;
+}
+
+/* bold words get a yellow highlighter stroke */
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper strong {
+  padding: 0 .125em;
+  border-radius: .25em;
+  background: linear-gradient(transparent 55%, var(--kid-yellow-soft) 55%);
+  color: var(--kid-ink);
+  font-weight: 800;
+}
+
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper :is(h1, h2, h3) {
+  color: var(--kid-ink);
+  font-weight: 900;
+  letter-spacing: -.01em;
+}
+
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper p a:any-link,
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper li a:any-link {
+  border-radius: .5rem;
+  color: var(--kid-blue);
+  font-weight: 700;
+  text-decoration: underline solid color-mix(in srgb, var(--kid-blue) 45%, transparent);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 5px;
+}
+
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper p a:any-link:hover,
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper li a:any-link:hover {
+  background: var(--kid-blue-soft);
+  text-decoration-color: var(--kid-blue);
+}
+
+:root:has(main .cards-facts) main a:any-link:focus-visible {
+  outline: 3px solid var(--kid-blue);
+  outline-offset: 3px;
+  border-radius: .5rem;
+}
+
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper li::marker {
+  color: var(--kid-orange);
+  font-weight: 900;
+}
+
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper picture img {
+  border-radius: 1.5rem;
+}
+
+/* --- Dino header card: big friendly title, rainbow underline, tag pills, cover --- */
+:root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 {
+  margin-bottom: 1.25rem;
+  font-size: 2.25rem;
+  line-height: 1.15;
+}
+
+:root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1::after {
+  content: "";
+  display: block;
+  width: 6rem;
+  height: .4375rem;
+  margin-top: .75rem;
+  border-radius: 9999px;
+  background: var(--kid-rainbow);
+}
+
+:root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p {
+  gap: .625rem;
+  margin-bottom: 1.75rem;
+}
+
+:root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p::before {
+  border-radius: 50%;
+  background: var(--kid-yellow);
+  color: #3b2f00;
+  font-weight: 900;
+}
+
+:root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p a:any-link {
+  margin: 0;
+  padding: .375rem 1rem;
+  border: 2px solid currentcolor;
+  border-radius: 9999px;
+  background: var(--kid-green-soft);
+  color: var(--kid-green);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.25rem;
+  text-decoration: none;
+}
+
+:root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p a:any-link:nth-of-type(3n + 2) {
+  background: var(--kid-orange-soft);
+  color: var(--kid-orange);
+}
+
+:root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p a:any-link:nth-of-type(3n + 3) {
+  background: var(--kid-blue-soft);
+  color: var(--kid-blue);
+}
+
+:root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p a:any-link:hover {
+  background: color-mix(in srgb, currentcolor 20%, var(--kid-card));
+  color: var(--kid-ink);
+  box-shadow: var(--kid-shadow);
+}
+
+:root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper p:has(> picture:only-child) {
+  border-radius: 1.75rem;
+  box-shadow: var(--kid-shadow);
+}
+
+@media (width >= 768px) {
+  :root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 {
+    font-size: 3rem;
+  }
+
+  :root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1::before {
+    top: .875rem;
+    border-radius: 9999px;
+    background: var(--kid-yellow);
+  }
+}
+
+/* --- Sources card ("Quellen") --- */
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper h2#quellen {
+  font-size: 1.375rem;
+}
+
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper h2#quellen::before {
+  border-radius: 9999px;
+  background: var(--kid-pink);
+}
+
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper h2#quellen + ul {
+  color: var(--kid-blue);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+:root:has(main .cards-facts) main > .section.white .default-content-wrapper h2#quellen + ul li {
+  margin-bottom: .5rem;
+}
+
+/* --- Buttons (header nav, search, scheme toggle) --- */
+:root:has(main .cards-facts) .btn-plain {
+  border-radius: 9999px;
+  font-weight: 700;
+}
+
+/* --- Motion: bouncy lifts, only without a reduced-motion preference --- */
+@media (prefers-reduced-motion: no-preference) {
+  :root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p a:any-link {
+    transition: transform .25s var(--kid-bounce), box-shadow .2s ease, background-color .2s ease, color .2s ease;
+  }
+
+  :root:has(main .cards-facts) main > .section.white:has(h1 + p a[href*="/tags/"]) .default-content-wrapper h1 + p a:any-link:hover {
+    transform: translateY(-3px) rotate(-3deg);
+  }
+
+  :root:has(main .cards-facts) .btn-plain:hover {
+    transform: translateY(-2px);
+  }
+
+  :root:has(main .cards-facts) .btn-plain:active {
+    transform: scale(.95);
+  }
+}

@@ -82,3 +82,86 @@
   background: var(--primary);
   color: var(--deep-text);
 }
+
+/* Kid-friendly look on the dinosaur pages (palette and scope: styles.css):
+   each category a colourful rounded row with a bright count badge. */
+:root:has(main .cards-facts) .categories .widget {
+  padding-bottom: 1.25rem;
+}
+
+:root:has(main .cards-facts) .categories .widget-title :is(h2, h3, h4) {
+  margin-top: 1.25rem;
+  color: var(--kid-ink);
+  font-size: 1.25rem;
+  font-weight: 900;
+}
+
+:root:has(main .cards-facts) .categories .widget-title :is(h2, h3, h4)::before {
+  top: 6px;
+  border-radius: 9999px;
+  background: var(--kid-green);
+}
+
+:root:has(main .cards-facts) .categories .categories-list a {
+  --kid-accent: var(--kid-green);
+  --kid-accent-soft: var(--kid-green-soft);
+
+  border-radius: 1rem;
+}
+
+:root:has(main .cards-facts) .categories .categories-list a + a {
+  margin-top: .5rem;
+}
+
+:root:has(main .cards-facts) .categories .categories-list a:nth-child(3n + 2) {
+  --kid-accent: var(--kid-orange);
+  --kid-accent-soft: var(--kid-orange-soft);
+}
+
+:root:has(main .cards-facts) .categories .categories-list a:nth-child(3n + 3) {
+  --kid-accent: var(--kid-blue);
+  --kid-accent-soft: var(--kid-blue-soft);
+}
+
+:root:has(main .cards-facts) .categories .cat {
+  height: 3rem;
+  padding: 0 .625rem 0 1rem;
+  border-radius: 1rem;
+  background: var(--kid-accent-soft);
+  color: var(--kid-ink);
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+:root:has(main .cards-facts) .categories .cat:hover {
+  padding-left: 1rem;
+  background: color-mix(in srgb, var(--kid-accent) 22%, var(--kid-card));
+  color: var(--kid-ink);
+}
+
+:root:has(main .cards-facts) .categories .count {
+  min-width: 2.25rem;
+  height: 2rem;
+  padding: 0 .5rem;
+  border-radius: 9999px;
+  background: var(--kid-accent);
+  color: var(--kid-on-accent);
+  font-size: .9375rem;
+  font-weight: 900;
+}
+
+:root:has(main .cards-facts).dark .categories .count {
+  background: var(--kid-accent);
+  color: var(--kid-on-accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:has(main .cards-facts) .categories .cat {
+    transition: transform .25s var(--kid-bounce), background-color .2s ease, box-shadow .2s ease;
+  }
+
+  :root:has(main .cards-facts) .categories .cat:hover {
+    transform: translateX(4px) rotate(-1deg);
+    box-shadow: var(--kid-shadow);
+  }
+}

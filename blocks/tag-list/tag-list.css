@@ -69,3 +69,94 @@
 .dark .tag-list .tags-list a {
   color: rgb(255 255 255 / 75%);
 }
+
+/* Kid-friendly look on the dinosaur pages (palette and scope: styles.css):
+   tags as bright rounded pills, cycling five colours. */
+:root:has(main .cards-facts) .tag-list .widget {
+  padding-bottom: 1.25rem;
+}
+
+:root:has(main .cards-facts) .tag-list .widget-title :is(h2, h3, h4) {
+  margin-top: 1.25rem;
+  color: var(--kid-ink);
+  font-size: 1.25rem;
+  font-weight: 900;
+}
+
+:root:has(main .cards-facts) .tag-list .widget-title :is(h2, h3, h4)::before {
+  top: 6px;
+  border-radius: 9999px;
+  background: var(--kid-pink);
+}
+
+:root:has(main .cards-facts) .tag-list .tags-list ul {
+  gap: .625rem;
+}
+
+:root:has(main .cards-facts) .tag-list .tags-list li {
+  --kid-accent: var(--kid-green);
+  --kid-accent-soft: var(--kid-green-soft);
+}
+
+:root:has(main .cards-facts) .tag-list .tags-list li:nth-child(5n + 2) {
+  --kid-accent: var(--kid-orange);
+  --kid-accent-soft: var(--kid-orange-soft);
+}
+
+:root:has(main .cards-facts) .tag-list .tags-list li:nth-child(5n + 3) {
+  --kid-accent: var(--kid-blue);
+  --kid-accent-soft: var(--kid-blue-soft);
+}
+
+:root:has(main .cards-facts) .tag-list .tags-list li:nth-child(5n + 4) {
+  --kid-accent: var(--kid-pink);
+  --kid-accent-soft: var(--kid-pink-soft);
+}
+
+:root:has(main .cards-facts) .tag-list .tags-list li:nth-child(5n + 5) {
+  --kid-accent: var(--kid-purple);
+  --kid-accent-soft: var(--kid-purple-soft);
+}
+
+:root:has(main .cards-facts) .tag-list .tags-list a {
+  height: 2.375rem;
+  padding: 0 1rem;
+  border: 2px solid var(--kid-accent);
+  border-radius: 9999px;
+  background: var(--kid-accent-soft);
+  color: var(--kid-accent);
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+:root:has(main .cards-facts) .tag-list .tags-list a:hover {
+  background: color-mix(in srgb, var(--kid-accent) 22%, var(--kid-card));
+  color: var(--kid-ink);
+  box-shadow: var(--kid-shadow);
+}
+
+:root:has(main .cards-facts) .tag-list .tags-list a:active {
+  background: color-mix(in srgb, var(--kid-accent) 32%, var(--kid-card));
+}
+
+:root:has(main .cards-facts).dark .tag-list .tags-list a {
+  color: var(--kid-accent);
+}
+
+:root:has(main .cards-facts).dark .tag-list .tags-list a:hover {
+  color: var(--kid-ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:has(main .cards-facts) .tag-list .tags-list a {
+    transition: transform .25s var(--kid-bounce), background-color .2s ease, box-shadow .2s ease, color .2s ease;
+  }
+
+  :root:has(main .cards-facts) .tag-list .tags-list a:hover {
+    transform: translateY(-3px) rotate(-3deg);
+  }
+
+  :root:has(main .cards-facts) .tag-list .tags-list li:nth-child(even) a:hover {
+    transform: translateY(-3px) rotate(3deg);
+  }
+}

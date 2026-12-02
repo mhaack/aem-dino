@@ -53,3 +53,28 @@
   margin-bottom: .625rem;
   color: var(--muted-fg);
 }
+
+/* Kid-friendly look on the dinosaur pages (palette and scope: styles.css) */
+:root:has(main .cards-facts) .intro .intro-card {
+  padding: 1.5rem 1rem 1.25rem;
+}
+
+:root:has(main .cards-facts) .intro .intro-title :is(h1, h2, h3) {
+  color: var(--kid-ink);
+  font-weight: 900;
+  letter-spacing: -.01em;
+}
+
+:root:has(main .cards-facts) .intro .accent {
+  width: 4rem;
+  height: .375rem;
+  margin-bottom: .75rem;
+  background: var(--kid-rainbow);
+}
+
+:root:has(main .cards-facts) .intro .intro-lede p,
+:root:has(main .cards-facts) .intro-container:not(.post-list-container) .intro .intro-lede p {
+  color: var(--kid-muted);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}

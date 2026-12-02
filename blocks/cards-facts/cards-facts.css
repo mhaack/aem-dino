@@ -88,3 +88,107 @@
 ) img {
   opacity: 0;
 }
+
+/* Kid-friendly look on the dinosaur pages (palette and scope: styles.css):
+   the facts become a grid of colourful rounded cards with a bright icon badge. */
+:root:has(main .cards-facts) .cards-facts > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  align-items: stretch;
+  gap: 1rem;
+  color: var(--kid-ink);
+}
+
+:root:has(main .cards-facts) .cards-facts .cards-facts-item {
+  --kid-accent: var(--kid-orange);
+  --kid-accent-soft: var(--kid-orange-soft);
+
+  gap: 1rem;
+  min-width: 0;
+  margin: 0;
+  padding: 1rem 1.25rem 1rem 1rem;
+  border: 2px solid color-mix(in srgb, var(--kid-accent) 30%, transparent);
+  border-radius: 1.5rem;
+  background: var(--kid-accent-soft);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+:root:has(main .cards-facts) .cards-facts .cards-facts-item:nth-child(5n + 2) {
+  --kid-accent: var(--kid-green);
+  --kid-accent-soft: var(--kid-green-soft);
+}
+
+:root:has(main .cards-facts) .cards-facts .cards-facts-item:nth-child(5n + 3) {
+  --kid-accent: var(--kid-blue);
+  --kid-accent-soft: var(--kid-blue-soft);
+}
+
+:root:has(main .cards-facts) .cards-facts .cards-facts-item:nth-child(5n + 4) {
+  --kid-accent: var(--kid-pink);
+  --kid-accent-soft: var(--kid-pink-soft);
+}
+
+:root:has(main .cards-facts) .cards-facts .cards-facts-item:nth-child(5n + 5) {
+  --kid-accent: var(--kid-purple);
+  --kid-accent-soft: var(--kid-purple-soft);
+}
+
+:root:has(main .cards-facts) .cards-facts .cards-facts-item:hover {
+  border-color: var(--kid-accent);
+  box-shadow: var(--kid-shadow-hover);
+}
+
+:root:has(main .cards-facts) .cards-facts .cards-facts-icon {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  margin: 0;
+  border-radius: 50%;
+  background: var(--kid-accent);
+  color: var(--kid-on-accent);
+  box-shadow: var(--kid-shadow);
+}
+
+:root:has(main .cards-facts) .cards-facts .cards-facts-icon > *,
+:root:has(main .cards-facts) .cards-facts .cards-facts-icon img,
+:root:has(main .cards-facts) .cards-facts .cards-facts-icon svg {
+  width: 1.625rem;
+  height: 1.625rem;
+}
+
+:root:has(main .cards-facts) .cards-facts .cards-facts-text {
+  min-width: 0;
+  color: var(--kid-ink);
+  overflow-wrap: anywhere;
+}
+
+@media (width < 600px) {
+  :root:has(main .cards-facts) .cards-facts > ul {
+    grid-template-columns: 1fr;
+    gap: .75rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:has(main .cards-facts) .cards-facts .cards-facts-item {
+    transition: transform .25s var(--kid-bounce), box-shadow .2s ease, border-color .2s ease;
+  }
+
+  :root:has(main .cards-facts) .cards-facts .cards-facts-item:hover {
+    transform: translateY(-4px) rotate(-1deg);
+  }
+
+  :root:has(main .cards-facts) .cards-facts .cards-facts-item:nth-child(even):hover {
+    transform: translateY(-4px) rotate(1deg);
+  }
+
+  :root:has(main .cards-facts) .cards-facts .cards-facts-icon {
+    transition: transform .35s var(--kid-bounce);
+  }
+
+  :root:has(main .cards-facts) .cards-facts .cards-facts-item:hover .cards-facts-icon {
+    transform: scale(1.1) rotate(-8deg);
+  }
+}

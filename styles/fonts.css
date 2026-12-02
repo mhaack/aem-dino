@@ -22,3 +22,13 @@
   font-display: swap;
   src: url('../fonts/roboto-latin-700-normal.woff2') format('woff2');
 }
+
+/* Nunito (SIL OFL 1.1), self-hosted latin subset, variable weight 400–900.
+   The rounded, kid-friendly face used on the dinosaur pages (see styles.css). */
+@font-face {
+  font-family: Nunito;
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('../fonts/nunito-latin-variable.woff2') format('woff2');
+}
